@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>해외직구 관세 계산기 | 일본 직구 총비용·관부가세 한 번에 (2026년 기준)</title>
+<meta name="description" content="관세계산기, 일본 관세 계산기: 엔화 물품가격, 국제배송비, 품목 관세율을 입력하면 면세 한도 150달러, 관세, 부가가치세, 총 결제액을 한 번에 계산합니다. 2026년 기준.">
+<meta name="naver-site-verification" content="b3bb3d50d66009fc574448fe3ae9400ff2d1ae4a" />
+<meta property="og:title" content="해외직구 관세 계산기 | 일본 직구 총비용·관부가세 한 번에">
+<meta property="og:description" content="일본 직구 총비용을 엔화 그대로 계산하세요. 면세 한도 150달러, 관세, 부가세, 총 결제액을 한 번에 보여줍니다.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://marginfit-hysw.vercel.app/customs.html">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"해외직구 총비용 계산기","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}
+</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;color:#111827;background:#f8fafc;line-height:1.6}
+header{background:#0f172a;color:#fff;padding:24px 16px 0;text-align:center}
+header h1{margin:0 0 8px;font-size:26px;line-height:1.3}
+header p{margin:0 0 16px;color:#cbd5e1;font-size:15px}
+nav{display:flex;max-width:720px;margin:0 auto;gap:8px;padding:0 16px}
+nav a{flex:1;padding:13px 8px;border-radius:12px 12px 0 0;background:#1e293b;color:#cbd5e1;font-size:16px;font-weight:700;cursor:pointer;text-decoration:none;text-align:center}
+nav a.active{background:#fff;color:#111827}
+main{max-width:720px;margin:0 auto;padding:0 16px 48px}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:0 0 16px 16px;border-top:0;padding:20px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.card.plain{border-radius:16px;border-top:1px solid #e5e7eb;margin-top:16px}
+label{display:block;font-weight:700;margin:16px 0 6px;font-size:15px}
+input,select{width:100%;padding:13px 14px;border:1.5px solid #d1d5db;border-radius:10px;font-size:17px}
+input:focus,select:focus{outline:none;border-color:#2563eb}
+.hint{font-size:13px;color:#6b7280;margin-top:6px}
+.quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.quick button{border:1px solid #d1d5db;background:#fff;border-radius:999px;padding:8px 13px;font-size:14px;cursor:pointer}
+.quick button:hover{border-color:#2563eb;color:#2563eb}
+.calc-btn{width:100%;margin-top:20px;padding:15px;background:#2563eb;color:#fff;border:0;border-radius:12px;font-size:18px;font-weight:800;cursor:pointer}
+.result{background:#eff6ff;border:1px solid #bfdbfe}
+.big{font-size:34px;font-weight:900;color:#1d4ed8;margin:4px 0}
+.big small{font-size:16px;color:#374151;font-weight:700}
+.badge{display:inline-block;padding:6px 12px;border-radius:999px;font-weight:800;font-size:15px;margin:6px 0}
+.badge.free{background:#dcfce7;color:#166534}
+.badge.tax{background:#fee2e2;color:#991b1b}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
+td,th{padding:9px 4px;border-bottom:1px solid #e5e7eb}
+td:last-child,th:last-child{text-align:right}
+th{font-size:13px;color:#6b7280;text-align:right}
+th:first-child,td:first-child{text-align:left}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tr.total td{font-size:17px;color:#1d4ed8}
+.note{font-size:13px;color:#6b7280;background:#f9fafb;border:1px solid #e5e7eb;border-radius:10px;padding:12px;margin-top:12px}
+.warn{font-size:14px;background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:12px;margin-top:12px}
+h2{font-size:20px;margin:0 0 10px}
+h3{font-size:16px;margin:18px 0 6px}
+ul,ol{padding-left:20px}
+a{color:#2563eb}
+footer{text-align:center;color:#6b7280;font-size:13px;padding:24px 16px}
+footer a{margin:0 8px}
+.share{margin-top:12px;width:100%;padding:11px;border:1px solid #d1d5db;background:#fff;border-radius:10px;cursor:pointer;font-size:15px}
+@media(max-width:480px){header h1{font-size:22px}.big{font-size:30px}nav a{font-size:14px}}
+</style>
+</head>
+<body>
+<header>
+<h1>해외직구 관세 계산기 | 일본 직구 총비용·관부가세 한 번에 (2026년 기준)</h1>
+<p>엔화 물품가격 그대로 입력하면 면세 한도 150달러, 관세, 부가세, 총 결제액을 한 번에 보여줍니다 · 2026년 기준</p>
+<nav>
+<a href="/">연봉 실수령액</a>
+<a href="/retirement.html">퇴직금·실업급여</a>
+<a href="/customs.html" class="active">해외직구 총비용</a>
+</nav>
+</header>
+<main>
+<div class="card">
+<label for="origin">발송 국가 / 방식</label>
+<select id="origin">
+<option value="japan" selected>일본</option>
+<option value="us-express">미국 특송</option>
+<option value="us-mail">미국 우편</option>
+<option value="other">기타 국가</option>
+</select>
+<p class="hint">면세 한도: 일반 국가 150달러 이하, 미국 특송 200달러 이하, 미국 우편 150달러 이하. 면세 여부는 물품가격만으로 판단합니다. 국제배송비는 한도 판단에 들어가지 않습니다.</p>
+
+<label for="currency">물품가격 통화</label>
+<select id="currency">
+<option value="JPY" selected>엔화 (¥)</option>
+<option value="USD">달러 ($)</option>
+</select>
+
+<label for="price">물품가격</label>
+<input id="price" type="text" inputmode="numeric" value="30,000">
+<div class="quick">
+<button type="button" data-price="10000">¥10,000</button>
+<button type="button" data-price="20000">¥20,000</button>
+<button type="button" data-price="30000">¥30,000</button>
+<button type="button" data-price="50000">¥50,000</button>
+</div>
+<p class="hint">물품가격만 입력하세요. 배송비는 아래에 따로 입력합니다.</p>
+
+<label for="jpyRate">엔화 환율 (1엔 = ?원)</label>
+<input id="jpyRate" type="number" inputmode="decimal" step="0.01" min="0" value="8.20">
+<p class="hint">기본값 8.20원입니다. 실제 결제 환율로 바꿔 입력하세요.</p>
+
+<label for="usdRate">달러 환율 (1달러 = ?원)</label>
+<input id="usdRate" type="text" inputmode="numeric" value="1,470">
+<p class="hint">기본값 1,470원입니다. 과세환율은 관세청 주간 고시 환율과 다를 수 있습니다. 실제 세액은 신고일 기준 과세환율로 다시 계산될 수 있습니다.</p>
+
+<label for="category">품목</label>
+<select id="category">
+<option value="clothing" selected>의류 — 관세 13%</option>
+<option value="shoes">신발 — 관세 13%</option>
+<option value="bag">가방 — 관세 8%</option>
+<option value="cosmetics">화장품 — 관세 6.5%</option>
+<option value="electronics">전자제품 (노트북·스마트폰 등) — 관세 0%, 부가세만</option>
+<option value="food">식품·건강기능식품 — 관세 8%</option>
+<option value="other">기타 — 관세 8%</option>
+</select>
+<p class="hint">품목분류에 따라 관세율이 달라질 수 있습니다. 전자제품은 관세가 0%라도 부가가치세 10%는 붙습니다.</p>
+
+<label for="shipping">국제배송비 (원)</label>
+<input id="shipping" type="text" inputmode="numeric" value="20,000">
+
+<label for="insurance">보험료 (원)</label>
+<input id="insurance" type="text" inputmode="numeric" value="0">
+
+<label for="agent">구매대행 수수료 (원)</label>
+<input id="agent" type="text" inputmode="numeric" value="0">
+
+<button class="calc-btn" id="calcBtn" type="button">총비용 계산하기</button>
+</div>
+
+<div class="card plain result">
+<h2>계산 결과</h2>
+<div id="exemptBadge" class="badge free">면세</div>
+<div>총 결제액</div>
+<div class="big"><span id="totalPay">-</span> <small>원</small></div>
+<div id="dutyLine" style="color:#374151"></div>
+<div id="cutLine" style="color:#374151;margin-top:6px"></div>
+<table>
+<tr><td>물품가격 (원화)</td><td class="num" id="priceKrw">-</td></tr>
+<tr><td>물품가격 (달러 환산)</td><td class="num" id="priceUsd">-</td></tr>
+<tr><td>면세 한도</td><td class="num" id="threshold">-</td></tr>
+<tr><td>과세가격 (물품 + 배송 + 보험)</td><td class="num" id="taxBase">-</td></tr>
+<tr><td>관세</td><td class="num" id="duty">-</td></tr>
+<tr><td>부가가치세 (10%)</td><td class="num" id="vat">-</td></tr>
+<tr class="total"><td>총 세액 (관세 + 부가세)</td><td class="num" id="totalTax">-</td></tr>
+<tr><td>국제배송비</td><td class="num" id="shipOut">-</td></tr>
+<tr><td>보험료 + 구매대행 수수료</td><td class="num" id="extraOut">-</td></tr>
+<tr class="total"><td>총 결제액</td><td class="num" id="totalPay2">-</td></tr>
+</table>
+<button class="share" id="shareBtn" type="button">결과 링크 복사하기</button>
+<div class="warn"><b>합산과세 주의:</b> 같은 날 같은 판매자에게서 여러 건을 나눠 사도, 합쳐서 면세 한도를 넘으면 합산 과세될 수 있습니다. 나눠 산다고 무조건 면세되는 것은 아닙니다.</div>
+<div class="note">계산 기준일: 2026-12-10. 과세가격 = 물품가격(원화) + 국제배송비 + 보험료. 관세 = 과세가격 × 품목 관세율 (10원 미만 절사). 부가가치세 = (과세가격 + 관세) × 10%. 총 세액이 10,000원 미만이면 0원입니다. 품목분류, 원산지, FTA, 신고일 환율에 따라 실제 세액이 달라질 수 있습니다. 정확한 세액은 관세청 예상세액 조회로 확인하세요.</div>
+</div>
+
+<section class="card plain">
+<h2>이 계산기가 다른 관세계산기와 다른 점</h2>
+<ul>
+<li><b>일본 특화:</b> 엔화 가격을 그대로 입력하고, 엔화 환율과 달러 환율을 따로 넣어 총 결제액을 원화로 바로 보여줍니다. 일본 직구에 맞춰진 계산기입니다.</li>
+<li><b>150달러 컷을 바로 보여줍니다:</b> 면세면 한도까지 엔화로 얼마나 더 살 수 있는지, 초과면 달러로 얼마나 넘었는지 바로 계산합니다.</li>
+<li><b>합산과세 경고:</b> 나눠 사기 전에 같은 날 같은 판매자 여러 건은 합산 과세될 수 있다는 점을 결과 바로 아래에 표시합니다.</li>
+<li><b>총 결제액까지:</b> 관세·부가세만 보여주는 계산기와 달리, 물품가격 + 배송비 + 보험료 + 대행 수수료 + 세액을 합친 총 결제액을 보여줍니다.</li>
+</ul>
+<h3>품목별 관세율 (2026-12-10 기준)</h3>
+<table>
+<tr><td>의류</td><td class="num">13%</td></tr>
+<tr><td>신발</td><td class="num">13%</td></tr>
+<tr><td>가방</td><td class="num">8%</td></tr>
+<tr><td>화장품</td><td class="num">6.5%</td></tr>
+<tr><td>전자제품 (노트북·스마트폰 등)</td><td class="num">0% (부가세만)</td></tr>
+<tr><td>식품·건강기능식품</td><td class="num">8%</td></tr>
+<tr><td>기타</td><td class="num">8%</td></tr>
+</table>
+<p class="hint">품목분류에 따라 달라질 수 있습니다. 정확한 품목분류는 관세청에서 확인하세요.</p>
+</section>
+
+<section class="card plain">
+<h2>자주 묻는 질문</h2>
+<h3>왜 전자제품은 관세가 0%인데 부가세를 내나요?</h3>
+<p>관세율이 0%인 품목도, 면세 한도를 넘으면 부가가치세 10%는 붙습니다. 관세와 부가가치세는 별개입니다. 전자제품은 관세는 0원이지만, (과세가격 + 관세) × 10%의 부가세는 내야 합니다.</p>
+<h3>나눠 사면 면세되나요?</h3>
+<p>반드시 그렇지는 않습니다. 같은 날 같은 판매자에게서 여러 건을 사면 합산 과세될 수 있습니다. 합친 물품가격이 면세 한도를 넘으면 세금이 붙습니다. 판매자와 날짜를 나눠도, 통관 시점에 합산되는 경우가 있으니 주의하세요.</p>
+<h3>환율은 왜 직접 입력하나요?</h3>
+<p>환율은 매일 바뀌고, 카드사 결제 환율과 관세청 과세환율도 다릅니다. 이 계산기는 입력한 환율로 총 결제액을 추정합니다. 실제 세액은 신고일 기준 관세청 주간 고시 과세환율로 다시 계산될 수 있습니다.</p>
+<h3>면세 한도는 물품가격만 보나요?</h3>
+<p>네. 면세 여부 판단은 물품가격만으로 합니다. 국제배송비는 한도 판단에 들어가지 않지만, 한도를 넘으면 과세가격에는 배송비와 보험료가 포함됩니다.</p>
+<p><a href="/">연봉 실수령액 계산기</a> · <a href="/retirement.html">퇴직금·실업급여 계산기</a> · <a href="/about.html">사이트 소개</a> · <a href="/privacy.html">개인정보처리방침</a></p>
+</section>
+</main>
+<footer>© 2026 해외직구 총비용 계산기 · 계산 결과는 추정치입니다.</footer>
+<script>
+const RATES = {clothing:0.13, shoes:0.13, bag:0.08, cosmetics:0.065, electronics:0, food:0.08, other:0.08};
+const CAT_LABEL = {clothing:'의류 13%', shoes:'신발 13%', bag:'가방 8%', cosmetics:'화장품 6.5%', electronics:'전자제품 0%', food:'식품·건강기능식품 8%', other:'기타 8%'};
+const fmt = n => Math.round(n).toLocaleString('ko-KR');
+const fmtUsd = n => '$' + n.toLocaleString('en-US',{minimumFractionDigits:2, maximumFractionDigits:2});
+const parseNum = s => Number(String(s||'').replace(/[^0-9]/g,'')) || 0;
+const parseRate = s => parseFloat(String(s||'').replace(/[^0-9.]/g,'')) || 0;
+function formatInput(el){
+  const v = parseNum(el.value);
+  el.value = v ? v.toLocaleString('ko-KR') : '';
+}
+function calc(){
+  const origin = document.getElementById('origin').value;
+  const currency = document.getElementById('currency').value;
+  const price = parseNum(document.getElementById('price').value);
+  const jpyRate = parseRate(document.getElementById('jpyRate').value) || 8.20;
+  const usdRate = parseRate(document.getElementById('usdRate').value) || 1470;
+  const shipping = parseNum(document.getElementById('shipping').value);
+  const insurance = parseNum(document.getElementById('insurance').value);
+  const agent = parseNum(document.getElementById('agent').value);
+  const category = document.getElementById('category').value;
+  const rate = RATES[category];
+  const threshold = origin === 'us-express' ? 200 : 150;
+  const priceKrw = currency === 'JPY' ? Math.round(price * jpyRate) : Math.round(price * usdRate);
+  const priceUsd = usdRate ? priceKrw / usdRate : 0;
+  const exempt = priceUsd <= threshold;
+  let taxBase = 0, duty = 0, vat = 0, totalTax = 0, smallTaxNote = '';
+  if(!exempt){
+    taxBase = priceKrw + shipping + insurance;
+    duty = Math.floor(taxBase * rate / 10) * 10;
+    vat = Math.floor((taxBase + duty) * 0.10);
+    totalTax = duty + vat;
+    if(totalTax < 10000){ smallTaxNote = ' 총 세액이 10,000원 미만이라 0원으로 처리됩니다.'; totalTax = 0; }
+  }
+  const totalPay = priceKrw + shipping + insurance + agent + totalTax;
+  const badge = document.getElementById('exemptBadge');
+  if(exempt){
+    badge.textContent = '면세 — 세금 0원';
+    badge.className = 'badge free';
+  } else {
+    badge.textContent = '과세 — 세금 ' + fmt(totalTax) + '원';
+    badge.className = 'badge tax';
+  }
+  document.getElementById('totalPay').textContent = fmt(totalPay);
+  document.getElementById('totalPay2').textContent = fmt(totalPay) + '원';
+  document.getElementById('priceKrw').textContent = fmt(priceKrw) + '원';
+  document.getElementById('priceUsd').textContent = fmtUsd(priceUsd);
+  document.getElementById('threshold').textContent = '$' + threshold.toLocaleString('en-US');
+  document.getElementById('taxBase').textContent = exempt ? '면세 (0원)' : fmt(taxBase) + '원';
+  document.getElementById('duty').textContent = fmt(duty) + '원 (' + CAT_LABEL[category] + ')';
+  document.getElementById('vat').textContent = fmt(vat) + '원';
+  document.getElementById('totalTax').textContent = fmt(totalTax) + '원';
+  document.getElementById('shipOut').textContent = fmt(shipping) + '원';
+  document.getElementById('extraOut').textContent = fmt(insurance + agent) + '원';
+  if(exempt){
+    const remainUsd = threshold - priceUsd;
+    const remainKrw = remainUsd * usdRate;
+    const remainJpy = jpyRate ? remainKrw / jpyRate : 0;
+    document.getElementById('dutyLine').textContent = '면세 한도 ' + fmtUsd(threshold) + '까지 ' + fmtUsd(remainUsd) + ' 남았습니다.';
+    document.getElementById('cutLine').textContent = '150달러 컷: 엔화로 약 ¥' + fmt(remainJpy) + ' (약 ' + fmt(remainKrw) + '원) 더 사도 면세 한도 안입니다.';
+  } else {
+    const overUsd = priceUsd - threshold;
+    document.getElementById('dutyLine').textContent = '면세 한도 ' + fmtUsd(threshold) + '를 ' + fmtUsd(overUsd) + ' 초과했습니다.' + smallTaxNote;
+    document.getElementById('cutLine').textContent = '과세가격 ' + fmt(taxBase) + '원 × ' + CAT_LABEL[category] + ' 관세율로 계산했습니다.';
+  }
+  const url = new URL(location.href);
+  url.searchParams.set('origin', origin);
+  url.searchParams.set('cur', currency);
+  url.searchParams.set('price', price);
+  url.searchParams.set('jpy', jpyRate);
+  url.searchParams.set('usd', usdRate);
+  url.searchParams.set('ship', shipping);
+  url.searchParams.set('ins', insurance);
+  url.searchParams.set('agent', agent);
+  url.searchParams.set('cat', category);
+  history.replaceState(null,'',url);
+}
+document.getElementById('calcBtn').addEventListener('click', calc);
+['origin','currency','category','jpyRate','usdRate'].forEach(id=>document.getElementById(id).addEventListener('input', calc));
+['price','shipping','insurance','agent'].forEach(id=>{
+  const el=document.getElementById(id);
+  el.addEventListener('input', ()=>{ formatInput(el); calc(); });
+  el.addEventListener('blur', ()=>formatInput(el));
+});
+document.getElementById('usdRate').addEventListener('input', e=>{ /* keep raw number, no comma formatting for rate */ });
+document.querySelectorAll('.quick button').forEach(b=>b.addEventListener('click',()=>{
+  document.getElementById('currency').value='JPY';
+  document.getElementById('price').value = Number(b.dataset.price).toLocaleString('ko-KR'); calc();
+}));
+document.getElementById('shareBtn').addEventListener('click', async ()=>{
+  try{ await navigator.clipboard.writeText(location.href); alert('결과 링크를 복사했어요.'); }
+  catch(e){ prompt('이 링크를 복사하세요', location.href); }
+});
+(function(){
+  const p=new URLSearchParams(location.search);
+  if(p.get('origin')) document.getElementById('origin').value=p.get('origin');
+  if(p.get('cur')) document.getElementById('currency').value=p.get('cur');
+  if(p.get('price')) document.getElementById('price').value=Number(p.get('price')).toLocaleString('ko-KR');
+  if(p.get('jpy')) document.getElementById('jpyRate').value=p.get('jpy');
+  if(p.get('usd')) document.getElementById('usdRate').value=p.get('usd');
+  if(p.get('ship')) document.getElementById('shipping').value=Number(p.get('ship')).toLocaleString('ko-KR');
+  if(p.get('ins')) document.getElementById('insurance').value=Number(p.get('ins')).toLocaleString('ko-KR');
+  if(p.get('agent')) document.getElementById('agent').value=Number(p.get('agent')).toLocaleString('ko-KR');
+  if(p.get('cat')) document.getElementById('category').value=p.get('cat');
+  calc();
+})();
+</script>
+</body>
+</html>

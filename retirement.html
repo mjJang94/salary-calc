@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>퇴직금 계산기 | 실업급여까지 한 번에 계산 (2026년 기준)</title>
+<meta name="description" content="퇴직금 계산기 269,100/월, 실업급여계산기 100,200/월 수요. 퇴직금과 실업급여를 한 번에 계산합니다. 퇴직 전 3개월 평균임금과 재직기간을 입력하면 1일 평균임금, 퇴직금, 1일 구직급여, 소정급여일수, 퇴사하면 총 얼마인지 2026년 기준으로 보여줍니다.">
+<meta name="naver-site-verification" content="b3bb3d50d66009fc574448fe3ae9400ff2d1ae4a" />
+<meta property="og:title" content="퇴직금 계산기 | 실업급여까지 한 번에 계산">
+<meta property="og:description" content="퇴직금 + 실업급여, 퇴사하면 총 얼마? 2026년 상한 68,100원·하한 66,048원 기준으로 계산합니다.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://marginfit-hysw.vercel.app/retirement.html">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"퇴직금·실업급여 통합 계산기","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}
+</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;color:#111827;background:#f8fafc;line-height:1.6}
+header{background:#0f172a;color:#fff;padding:24px 16px 0;text-align:center}
+header h1{margin:0 0 8px;font-size:26px;line-height:1.3}
+header p{margin:0 0 16px;color:#cbd5e1;font-size:15px}
+nav{display:flex;max-width:720px;margin:0 auto;gap:8px;padding:0 16px}
+nav a{flex:1;padding:13px 8px;border:0;border-radius:12px 12px 0 0;background:#1e293b;color:#cbd5e1;font-size:16px;font-weight:700;cursor:pointer;text-decoration:none;text-align:center}
+nav a.active{background:#fff;color:#111827}
+main{max-width:720px;margin:0 auto;padding:0 16px 48px}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:0 0 16px 16px;border-top:0;padding:20px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.card.plain{border-radius:16px;border-top:1px solid #e5e7eb;margin-top:16px}
+label{display:block;font-weight:700;margin:16px 0 6px;font-size:15px}
+input,select{width:100%;padding:13px 14px;border:1.5px solid #d1d5db;border-radius:10px;font-size:17px}
+input:focus,select:focus{outline:none;border-color:#2563eb}
+.hint{font-size:13px;color:#6b7280;margin-top:6px}
+.quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.quick button{border:1px solid #d1d5db;background:#fff;border-radius:999px;padding:8px 13px;font-size:14px;cursor:pointer}
+.quick button:hover{border-color:#2563eb;color:#2563eb}
+.calc-btn{width:100%;margin-top:20px;padding:15px;background:#2563eb;color:#fff;border:0;border-radius:12px;font-size:18px;font-weight:800;cursor:pointer}
+.result{background:#eff6ff;border:1px solid #bfdbfe}
+.big{font-size:34px;font-weight:900;color:#1d4ed8;margin:4px 0}
+.big small{font-size:16px;color:#374151;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
+td,th{padding:9px 4px;border-bottom:1px solid #e5e7eb}
+td:last-child,th:last-child{text-align:right}
+th{font-size:13px;color:#6b7280;text-align:right}
+th:first-child,td:first-child{text-align:left}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tr.total td{font-size:17px;color:#1d4ed8}
+.note{font-size:13px;color:#6b7280;background:#f9fafb;border:1px solid #e5e7eb;border-radius:10px;padding:12px;margin-top:12px}
+.warning{font-size:14px;color:#92400e;background:#fef3c7;border:1px solid #fcd34d;border-radius:10px;padding:12px;margin-top:12px}
+h2{font-size:20px;margin:0 0 10px}
+h3{font-size:16px;margin:18px 0 6px}
+ul,ol{padding-left:20px}
+a{color:#2563eb}
+footer{text-align:center;color:#6b7280;font-size:13px;padding:24px 16px}
+footer a{margin:0 8px}
+.share{margin-top:12px;width:100%;padding:11px;border:1px solid #d1d5db;background:#fff;border-radius:10px;cursor:pointer;font-size:15px}
+.hidden{display:none}
+@media(max-width:480px){header h1{font-size:22px}.big{font-size:30px}nav a{font-size:14px}}
+</style>
+</head>
+<body>
+<header>
+<h1>퇴직금 계산기 | 실업급여까지 한 번에 계산 (2026년 기준)</h1>
+<p>퇴사하면 총 얼마? 퇴직금 + 실업급여를 한 번에 계산합니다</p>
+<nav>
+<a href="/">연봉 실수령액</a>
+<a href="/retirement.html" class="active">퇴직금·실업급여</a>
+<a href="/customs.html">해외직구 총비용</a>
+</nav>
+</header>
+<main>
+<section>
+<div class="card">
+<label for="monthly">월평균 급여 (퇴직 전 3개월 평균, 세전)</label>
+<input id="monthly" type="text" inputmode="numeric" value="3,500,000">
+<div class="quick">
+<button type="button" data-monthly="2500000">250만원</button>
+<button type="button" data-monthly="3500000">350만원</button>
+<button type="button" data-monthly="4500000">450만원</button>
+<button type="button" data-monthly="6000000">600만원</button>
+</div>
+<p class="hint">상여금·수당이 있으면 퇴직 전 3개월 임금총액을 3으로 나눈 금액을 입력하세요. 금액은 입력할 때 자동으로 천단위 콤마가 들어갑니다.</p>
+
+<label for="startDate">입사일</label>
+<input id="startDate" type="date" value="2021-01-01">
+
+<label for="endDate">퇴사일 (마지막 근무일)</label>
+<input id="endDate" type="date" value="2026-12-31">
+
+<label for="age">퇴사 당시 만 나이</label>
+<input id="age" type="number" inputmode="numeric" value="35" min="18" max="70">
+<p class="hint">소정급여일수는 퇴사 당시 나이(50세 미만 / 50세 이상)와 고용보험 가입기간으로 정해집니다.</p>
+
+<label for="weeklyHours">주 소정근로시간</label>
+<select id="weeklyHours">
+<option value="40" selected>40시간 (주 5일)</option>
+<option value="30">30시간</option>
+<option value="20">20시간</option>
+<option value="14">15시간 미만</option>
+</select>
+<p class="hint">주 15시간 미만 근무자, 계속근로기간 1년 미만인 경우 퇴직금이 발생하지 않습니다.</p>
+
+<label for="dailyHours">1일 소정근로시간 (실업급여 기준)</label>
+<select id="dailyHours">
+<option value="8" selected>8시간</option>
+<option value="6">6시간</option>
+<option value="4">4시간</option>
+</select>
+
+<label for="resignType">퇴사 사유</label>
+<select id="resignType">
+<option value="involuntary" selected>비자발적 — 권고사직·계약만료·해고 등</option>
+<option value="voluntary">자발적 퇴사</option>
+</select>
+<p class="hint">자발적 퇴사는 원칙적으로 실업급여를 받을 수 없습니다. 정당한 사유가 있으면 고용센터 확인이 필요합니다.</p>
+
+<label for="periodOverride">고용보험 가입기간 (자동 계산을 바꾸고 싶을 때만)</label>
+<select id="periodOverride">
+<option value="auto" selected>자동 — 입사일·퇴사일로 계산</option>
+<option value="lt1">1년 미만</option>
+<option value="1-3">1년 이상 ~ 3년 미만</option>
+<option value="3-5">3년 이상 ~ 5년 미만</option>
+<option value="5-10">5년 이상 ~ 10년 미만</option>
+<option value="ge10">10년 이상</option>
+</select>
+
+<button class="calc-btn" id="calcBtn" type="button">퇴직금 + 실업급여 계산하기</button>
+</div>
+
+<div class="card plain result" id="resultCard">
+<h2>계산 결과 — 퇴사하면 총 얼마?</h2>
+<div>퇴직금 + 실업급여 합계</div>
+<div class="big"><span id="totalAll">-</span> <small>원</small></div>
+<div id="totalNote" style="color:#374151"></div>
+<div id="warnings"></div>
+<table>
+<tr><td>1일 평균임금</td><td class="num" id="dailyWage">-</td></tr>
+<tr><td>총 재직일수</td><td class="num" id="workDays">-</td></tr>
+<tr><td>계속근로기간</td><td class="num" id="workYears">-</td></tr>
+<tr><td>퇴직금</td><td class="num" id="severance">-</td></tr>
+<tr><td>1일 구직급여 (60% 적용 전)</td><td class="num" id="benefitRaw">-</td></tr>
+<tr><td>1일 구직급여 (상·하한 적용 후)</td><td class="num" id="benefitDaily">-</td></tr>
+<tr><td>소정급여일수</td><td class="num" id="benefitDays">-</td></tr>
+<tr><td>실업급여 총액</td><td class="num" id="benefitTotal">-</td></tr>
+<tr class="total"><td>합계</td><td class="num" id="totalAll2">-</td></tr>
+</table>
+<button class="share" id="shareBtn" type="button">결과 링크 복사하기</button>
+<div class="note">계산 기준일: 2026-12-10 · 2026년 기준. 퇴직금 = 1일 평균임금 × 30일 × (총 재직일수 ÷ 365일). 1일 평균임금은 퇴직 전 3개월 임금총액 ÷ 퇴직 전 3개월 총일수이며, 이 계산기에서는 월평균 급여 × 3개월 ÷ 92일로 간편 계산합니다. 실제 3개월 총일수는 퇴직일에 따라 89~92일입니다. 실업급여 1일 구직급여 = 1일 평균임금 × 60%, 2026년 상한 68,100원·하한 66,048원(8시간 기준, 최저임금 10,320원 × 8시간 × 80%)을 적용합니다. 1일 소정근로시간이 8시간이 아니면 하한을 시간에 비례해 조정합니다. 퇴직금에는 퇴직소득세가 별도로 부과될 수 있으며, 이 계산기의 합계는 세전 기준입니다. 정확한 금액은 고용노동부·고용24에서 확인하세요.</div>
+</div>
+</section>
+
+<section class="card plain">
+<h2>계산 방법</h2>
+<h3>퇴직금</h3>
+<p>퇴직금 = 1일 평균임금 × 30일 × (총 재직일수 ÷ 365일)입니다. 1일 평균임금은 퇴직 전 3개월 동안 받은 임금총액을 그 3개월의 총일수로 나눈 금액입니다. 이 계산기는 월평균 급여 × 3개월 ÷ 92일로 간편 계산하므로, 실제 퇴직 전 3개월이 89일·90일·91일인 경우와 수천 원~수만 원 차이가 날 수 있습니다. 계속근로기간이 1년 미만이거나 주 소정근로시간이 15시간 미만이면 퇴직금이 발생하지 않습니다.</p>
+<h3>실업급여</h3>
+<p>1일 구직급여 = 기초일액(1일 평균임금) × 60%입니다. 2026년에는 1일 상한 68,100원, 하한 66,048원(8시간 기준)이 적용됩니다. 1일 소정근로시간이 6시간이면 하한은 49,536원, 4시간이면 33,024원으로 비례 조정됩니다. 소정급여일수는 퇴사 당시 나이와 고용보험 가입기간으로 정해집니다.</p>
+<table>
+<thead><tr><th>고용보험 가입기간</th><th class="num">50세 미만</th><th class="num">50세 이상</th></tr></thead>
+<tbody>
+<tr><td>1년 미만</td><td class="num">120일</td><td class="num">120일</td></tr>
+<tr><td>1년 이상 ~ 3년 미만</td><td class="num">150일</td><td class="num">180일</td></tr>
+<tr><td>3년 이상 ~ 5년 미만</td><td class="num">180일</td><td class="num">210일</td></tr>
+<tr><td>5년 이상 ~ 10년 미만</td><td class="num">210일</td><td class="num">240일</td></tr>
+<tr><td>10년 이상</td><td class="num">240일</td><td class="num">270일</td></tr>
+</tbody>
+</table>
+<p>실업급여를 받으려면 퇴사 전 18개월 동안 고용보험 피보험단위기간이 180일 이상이어야 하고, 퇴사 후 12개월 안에 신청해야 하며, 7일의 대기기간이 있습니다. 자발적 퇴사는 원칙적으로 실업급여 대상이 아닙니다.</p>
+<h3>왜 다른 사이트와 결과가 다를까요?</h3>
+<p>퇴직금·실업급여 계산기는 3개월 총일수를 89일·90일·91일·92일 중 무엇으로 보는지, 상여금을 3개월 평균에 어떻게 반영하는지, 퇴직소득세를 표시하는지에 따라 결과가 달라집니다. 실업급여는 2026년 상·하한이 좁아서 월급이 달라도 1일 금액이 거의 같아지는 경우가 많습니다. 이 계산기는 기준 날짜와 가정을 결과 아래에 그대로 표시합니다.</p>
+<p>관련 계산기: <a href="/">연봉 실수령액 계산기</a> · <a href="/customs.html">해외직구 총비용 계산기</a></p>
+</section>
+
+<section class="card plain">
+<h2>자주 묻는 질문</h2>
+<h3>왜 월급이 달라도 실업급여가 거의 같나요?</h3>
+<p>2026년 실업급여는 1일 상한 68,100원과 하한 66,048원으로 범위가 2,052원뿐입니다. 1일 평균임금 × 60%가 이 범위를 벗어나면 상한 또는 하한으로 잘리기 때문에, 월급이 300만원이든 500만원이든 1일 구직급여가 68,100원으로 같아지는 경우가 많습니다. 실업급여 총액의 차이는 주로 소정급여일수(가입기간·나이)에서 납니다.</p>
+<h3>퇴직금에 세금이 붙나요?</h3>
+<p>네, 퇴직금에는 퇴직소득세가 별도로 부과될 수 있습니다. 이 계산기의 퇴직금과 합계는 세전 기준이며, 실제 실수령액은 근속연수 공제와 세율에 따라 달라집니다. 퇴직소득세는 별도 계산이 필요합니다.</p>
+<h3>퇴직일 1일 차이가 왜 중요한가요?</h3>
+<p>세 가지 이유가 있습니다. 첫째, 계속근로기간이 1년·3년·5년·10년 경계를 넘으면 소정급여일수가 바뀝니다. 둘째, 계속근로기간이 1년을 채우지 못하면 퇴직금이 0원이 됩니다. 셋째, 퇴직 전 3개월의 총일수가 퇴직일에 따라 89~92일로 달라져 1일 평균임금이 바뀝니다. 퇴직일을 하루 미루는 것만으로 금액이 달라질 수 있으니, 퇴직 전에 시뮬레이션해 보는 것이 좋습니다.</p>
+<h3>자발적 퇴사인데 실업급여를 받을 수 있는 경우가 있나요?</h3>
+<p>원칙적으로는 받을 수 없습니다. 다만 임금 체불, 직장 내 괴롭힘, 통근 곤란 등 정당한 사유가 인정되면 예외가 있을 수 있습니다. 이 계산기에서는 자발적 퇴사를 선택하면 실업급여를 0원으로 표시합니다. 해당 여부는 고용센터·고용24에서 확인하세요.</p>
+<p><a href="/about.html">사이트 소개</a> · <a href="/privacy.html">개인정보처리방침</a></p>
+</section>
+</main>
+<footer>© 2026 연봉 실수령액 계산기 · 계산 결과는 추정치입니다.</footer>
+<script>
+const fmt = n => Math.round(n).toLocaleString('ko-KR');
+const parseNum = s => Number(String(s||'').replace(/[^0-9]/g,'')) || 0;
+function formatInput(el){
+  const v = parseNum(el.value);
+  el.value = v ? v.toLocaleString('ko-KR') : '';
+}
+function daysBetween(startStr, endStr){
+  const s = new Date(startStr + 'T00:00:00');
+  const e = new Date(endStr + 'T00:00:00');
+  if(isNaN(s) || isNaN(e)) return 0;
+  return Math.floor((e - s) / 86400000) + 1;
+}
+function periodBucket(years){
+  if(years < 1) return 'lt1';
+  if(years < 3) return '1-3';
+  if(years < 5) return '3-5';
+  if(years < 10) return '5-10';
+  return 'ge10';
+}
+function benefitDaysFor(age, bucket){
+  const table = {
+    'lt1': [120, 120],
+    '1-3': [150, 180],
+    '3-5': [180, 210],
+    '5-10': [210, 240],
+    'ge10': [240, 270]
+  };
+  const row = table[bucket] || [120, 120];
+  return age >= 50 ? row[1] : row[0];
+}
+function calc(){
+  const monthly = parseNum(document.getElementById('monthly').value);
+  const startStr = document.getElementById('startDate').value;
+  const endStr = document.getElementById('endDate').value;
+  const age = Number(document.getElementById('age').value || 0);
+  const weeklyHours = Number(document.getElementById('weeklyHours').value || 40);
+  const dailyHours = Number(document.getElementById('dailyHours').value || 8);
+  const resignType = document.getElementById('resignType').value;
+  const override = document.getElementById('periodOverride').value;
+
+  const workDays = daysBetween(startStr, endStr);
+  const workYears = workDays / 365;
+  const dailyWage = monthly * 3 / 92;
+
+  const warnings = [];
+  let severance = 0;
+  if(workDays > 0 && workYears < 1){
+    warnings.push('계속근로기간이 1년 미만이라 퇴직금이 발생하지 않습니다.');
+  } else if(weeklyHours < 15){
+    warnings.push('주 소정근로시간이 15시간 미만이라 퇴직금이 발생하지 않습니다.');
+  } else if(workDays > 0){
+    severance = dailyWage * 30 * (workDays / 365);
+  }
+
+  const bucket = override === 'auto' ? periodBucket(workYears) : override;
+  const days = benefitDaysFor(age, bucket);
+
+  const cap = 68100;
+  const floor8 = 66048;
+  const floor = Math.round(floor8 * dailyHours / 8);
+  const raw = dailyWage * 0.6;
+  let dailyBenefit = Math.round(Math.min(cap, Math.max(floor, raw)));
+  let benefitTotal = dailyBenefit * days;
+  if(resignType === 'voluntary'){
+    warnings.push('자발적 퇴사는 원칙적으로 실업급여 대상이 아닙니다. 정당한 사유가 있으면 고용센터·고용24에서 확인하세요.');
+    dailyBenefit = 0;
+    benefitTotal = 0;
+  }
+
+  const total = severance + benefitTotal;
+
+  document.getElementById('dailyWage').textContent = fmt(dailyWage) + '원';
+  document.getElementById('workDays').textContent = fmt(workDays) + '일';
+  document.getElementById('workYears').textContent = workYears.toFixed(2) + '년';
+  document.getElementById('severance').textContent = fmt(severance) + '원';
+  document.getElementById('benefitRaw').textContent = fmt(raw) + '원';
+  document.getElementById('benefitDaily').textContent = fmt(dailyBenefit) + '원';
+  document.getElementById('benefitDays').textContent = fmt(days) + '일';
+  document.getElementById('benefitTotal').textContent = fmt(benefitTotal) + '원';
+  document.getElementById('totalAll').textContent = fmt(total);
+  document.getElementById('totalAll2').textContent = fmt(total) + '원';
+  document.getElementById('totalNote').textContent = '퇴직금 ' + fmt(severance) + '원 + 실업급여 ' + fmt(benefitTotal) + '원 (세전 기준)';
+  const wEl = document.getElementById('warnings');
+  wEl.innerHTML = warnings.map(w => '<div class="warning">' + w + '</div>').join('');
+
+  const url = new URL(location.href);
+  url.searchParams.set('monthly', monthly);
+  url.searchParams.set('start', startStr);
+  url.searchParams.set('end', endStr);
+  url.searchParams.set('age', age);
+  url.searchParams.set('weekly', weeklyHours);
+  url.searchParams.set('hours', dailyHours);
+  url.searchParams.set('type', resignType);
+  url.searchParams.set('period', override);
+  history.replaceState(null, '', url);
+}
+document.getElementById('calcBtn').addEventListener('click', calc);
+['monthly'].forEach(id => {
+  const el = document.getElementById(id);
+  el.addEventListener('input', () => { formatInput(el); calc(); });
+  el.addEventListener('blur', () => formatInput(el));
+});
+['startDate','endDate','age','weeklyHours','dailyHours','resignType','periodOverride'].forEach(id => {
+  document.getElementById(id).addEventListener('input', calc);
+  document.getElementById(id).addEventListener('change', calc);
+});
+document.querySelectorAll('.quick button').forEach(b => b.addEventListener('click', () => {
+  document.getElementById('monthly').value = Number(b.dataset.monthly).toLocaleString('ko-KR'); calc();
+}));
+document.getElementById('shareBtn').addEventListener('click', async () => {
+  try{ await navigator.clipboard.writeText(location.href); alert('결과 링크를 복사했어요.'); }
+  catch(e){ prompt('이 링크를 복사하세요', location.href); }
+});
+(function(){
+  const p = new URLSearchParams(location.search);
+  if(p.get('monthly')) document.getElementById('monthly').value = Number(p.get('monthly')).toLocaleString('ko-KR');
+  if(p.get('start')) document.getElementById('startDate').value = p.get('start');
+  if(p.get('end')) document.getElementById('endDate').value = p.get('end');
+  if(p.get('age')) document.getElementById('age').value = p.get('age');
+  if(p.get('weekly')) document.getElementById('weeklyHours').value = p.get('weekly');
+  if(p.get('hours')) document.getElementById('dailyHours').value = p.get('hours');
+  if(p.get('type')) document.getElementById('resignType').value = p.get('type');
+  if(p.get('period')) document.getElementById('periodOverride').value = p.get('period');
+  calc();
+})();
+</script>
+</body>
+</html>
