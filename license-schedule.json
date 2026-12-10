@@ -14,7 +14,8 @@
      "pracReg": "3.23~4.13",
      "pracRegExtra": "",
      "pracExam": "4.18~5.6",
-     "pracPass": "6.5"
+     "pracPass": "6.5",
+     "pracPass2": "6.12"
     },
     {
      "seq": 2,
@@ -25,7 +26,8 @@
      "pracReg": "6.22~7.13",
      "pracRegExtra": "",
      "pracExam": "7.18~8.5",
-     "pracPass": "9.4"
+     "pracPass": "9.4",
+     "pracPass2": "9.11"
     },
     {
      "seq": 3,
@@ -36,7 +38,8 @@
      "pracReg": "9.21~10.19",
      "pracRegExtra": "",
      "pracExam": "10.24~11.15",
-     "pracPass": "12.11"
+     "pracPass": "12.11",
+     "pracPass2": "12.18"
     }
    ]
   },
@@ -52,7 +55,8 @@
      "pracReg": "2.2~3.9",
      "pracRegExtra": "",
      "pracExam": "3.14~4.1",
-     "pracPass": "4.10"
+     "pracPass": "4.10",
+     "pracPass2": "4.17"
     },
     {
      "seq": 80,
@@ -63,7 +67,8 @@
      "pracReg": "7.27~8.24",
      "pracRegExtra": "",
      "pracExam": "8.29~9.16",
-     "pracPass": "10.2"
+     "pracPass": "10.2",
+     "pracPass2": "10.8"
     }
    ]
   },
@@ -117,7 +122,8 @@
      "pracReg": "2.2~3.9",
      "pracRegExtra": "",
      "pracExam": "3.14~4.5",
-     "pracPass": "4.10"
+     "pracPass": "4.10",
+     "pracPass2": "4.17"
     },
     {
      "seq": 2,
@@ -128,7 +134,8 @@
      "pracReg": "4.27~5.25",
      "pracRegExtra": "",
      "pracExam": "5.30~6.14",
-     "pracPass": "6.26"
+     "pracPass": "6.26",
+     "pracPass2": "7.3"
     },
     {
      "seq": 3,
@@ -139,7 +146,8 @@
      "pracReg": "7.27~8.24",
      "pracRegExtra": "",
      "pracExam": "8.29~9.16",
-     "pracPass": "10.2"
+     "pracPass": "10.2",
+     "pracPass2": "10.8"
     },
     {
      "seq": 4,
@@ -150,7 +158,8 @@
      "pracReg": "10.12~11.9",
      "pracRegExtra": "",
      "pracExam": "11.14~12.5",
-     "pracPass": "12.11"
+     "pracPass": "12.11",
+     "pracPass2": "12.18"
     }
    ]
   }
