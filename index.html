@@ -58,8 +58,10 @@ footer a{margin:0 8px}
 .share{margin-top:12px;width:100%;padding:11px;border:1px solid #d1d5db;background:#fff;color:#111827;border-radius:10px;cursor:pointer;font-size:15px}
 .table-link{display:inline-block;margin-bottom:12px;padding:9px 14px;border:1px solid #bfdbfe;background:#eff6ff;color:#1d4ed8;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none}
 .table-wrap{overflow-x:auto;margin-top:12px}
-.table-wrap table{min-width:520px}
-@media(max-width:480px){.table-wrap table{min-width:440px;font-size:14px}.table-wrap td,.table-wrap th{padding:7px 3px}.hide-mobile{display:none}}
+.table-wrap table{min-width:820px}
+.table-wrap th:first-child,.table-wrap td:first-child{position:sticky;left:0;background:#fff;z-index:1;box-shadow:1px 0 0 #e5e7eb}
+.table-wrap thead th:first-child{z-index:2}
+@media(max-width:480px){.table-wrap table{min-width:760px;font-size:14px}.table-wrap td,.table-wrap th{padding:7px 4px}}
 .table-wrap thead th{position:sticky;top:0;background:#fff}
 .jump{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 .jump button{border:1px solid #d1d5db;background:#fff;color:#111827;border-radius:999px;padding:7px 12px;font-size:14px;cursor:pointer}
@@ -133,7 +135,7 @@ footer a{margin:0 8px}
 <!-- ============ 연봉별 실수령액 표 (계산기 바로 아래, 함께 노출) ============ -->
 <section class="card plain" id="salaryTable">
 <h2>연봉별 실수령액 표</h2>
-<p>연봉 2,000만원부터 2억원까지, 100만원 단위로 미리 계산한 표입니다. 모든 금액은 천단위 콤마로 표시합니다. 위 계산기의 공제대상가족 수와 월 비과세액을 바꾸면 아래 표도 같이 다시 계산됩니다.</p>
+<p>연봉 2,000만원부터 2억원까지, 100만원 단위로 미리 계산한 표입니다. 실수령액부터 지방소득세까지 모든 금액은 월 기준이며, 천단위 콤마로 표시합니다. 모바일에서는 연봉 열이 고정되고 나머지 열이 가로로 스크롤됩니다. 위 계산기의 공제대상가족 수와 월 비과세액을 바꾸면 아래 표도 같이 다시 계산됩니다.</p>
 
 <div class="jump">
 <button type="button" data-jump="30000000">3,000만원</button>
@@ -146,7 +148,7 @@ footer a{margin:0 8px}
 
 <div class="table-wrap">
 <table>
-<thead><tr><th>연봉</th><th class="num">월급</th><th class="num">월 실수령액</th><th class="num hide-mobile">월 공제액</th><th class="num">실수령률</th></tr></thead>
+<thead><tr><th>연봉</th><th class="num">실수령액</th><th class="num">공제액계</th><th class="num">국민연금</th><th class="num">건강보험</th><th class="num">장기요양</th><th class="num">고용보험</th><th class="num">소득세</th><th class="num">지방소득세</th></tr></thead>
 <tbody id="salaryTableBody"></tbody>
 </table>
 </div>
@@ -240,8 +242,7 @@ function renderTable(){
   let html = '';
   for(let annual=20000000; annual<=200000000; annual+=1000000){
     const r = calcForAnnual(annual, family, nontax);
-    const rate = r.monthlyGross ? (r.takeHome/r.monthlyGross*100).toFixed(1) : '0.0';
-    html += '<tr id="row-'+annual+'"><td>'+(annual/10000).toLocaleString('ko-KR')+'만원</td><td class="num">'+fmt(r.monthlyGross)+'원</td><td class="num">'+fmt(r.takeHome)+'원</td><td class="num hide-mobile">'+fmt(r.totalDeduct)+'원</td><td class="num">'+rate+'%</td></tr>';
+    html += '<tr id="row-'+annual+'"><td>'+(annual/10000).toLocaleString('ko-KR')+'만원</td><td class="num">'+fmt(r.takeHome)+'원</td><td class="num">'+fmt(r.totalDeduct)+'원</td><td class="num">'+fmt(r.pension)+'원</td><td class="num">'+fmt(r.health)+'원</td><td class="num">'+fmt(r.longterm)+'원</td><td class="num">'+fmt(r.employment)+'원</td><td class="num">'+fmt(r.incomeTax)+'원</td><td class="num">'+fmt(r.localTax)+'원</td></tr>';
   }
   tbody.innerHTML = html;
 }
