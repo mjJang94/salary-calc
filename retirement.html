@@ -13,10 +13,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light">
 <title>퇴직금 계산기 | 실업급여까지 한 번에 계산 (2026년 기준)</title>
-<meta name="description" content="퇴직금과 실업급여를 한 번에 계산하세요. 퇴직 전 3개월 평균임금과 재직기간을 입력하면 2026년 기준으로 퇴직금, 1일 구직급여, 소정급여일수, 퇴사하면 총 얼마인지 보여줍니다.">
+<meta name="description" content="퇴직금과 실업급여를 한 번에 계산하세요. 퇴직 전 3개월 평균임금과 재직기간을 입력하면 2026년 기준으로 퇴직금, 퇴직소득세·세후 실수령액, 1일 구직급여, 소정급여일수, 퇴사하면 총 얼마인지 보여줍니다.">
 <meta name="naver-site-verification" content="b3bb3d50d66009fc574448fe3ae9400ff2d1ae4a" />
 <meta property="og:title" content="퇴직금 계산기 | 실업급여까지 한 번에 계산">
-<meta property="og:description" content="퇴직금 + 실업급여, 퇴사하면 총 얼마? 2026년 상한 68,100원·하한 66,048원 기준으로 계산합니다.">
+<meta property="og:description" content="퇴직금 + 실업급여, 세후 실수령액은 얼마? 퇴직소득세까지 계산합니다. 2026년 상한 68,100원·하한 66,048원 기준.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://marginfit-hysw.vercel.app/retirement.html">
 <meta name="twitter:card" content="summary_large_image">
@@ -67,7 +67,7 @@
       "name": "퇴직금에 세금이 붙나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "네, 퇴직금에는 퇴직소득세가 별도로 부과될 수 있습니다. 이 계산기의 퇴직금과 합계는 세전 기준이며, 실제 실수령액은 근속연수 공제와 세율에 따라 달라집니다."
+        "text": "네, 퇴직금에는 퇴직소득세가 부과됩니다. 이 계산기는 근속연수공제·환산급여공제를 거쳐 퇴직소득세와 지방소득세를 계산하고 세후 실수령액을 함께 보여줍니다. 실업급여(구직급여)는 비과세라 세금이 붙지 않습니다."
       }
     },
     {
@@ -217,7 +217,7 @@ footer a{margin:0 8px}
 
 <div class="card plain result" id="resultCard">
 <h2>계산 결과 — 퇴사하면 총 얼마?</h2>
-<div>퇴직금 + 실업급여 합계</div>
+<div>퇴직금 + 실업급여 합계 (세후 실수령)</div>
 <div class="big"><span id="totalAll">-</span> <small>원</small></div>
 <div id="totalNote" style="color:#374151"></div>
 <div id="warnings"></div>
@@ -230,10 +230,19 @@ footer a{margin:0 8px}
 <tr><td>1일 구직급여 (상·하한 적용 후)</td><td class="num" id="benefitDaily">-</td></tr>
 <tr><td>소정급여일수</td><td class="num" id="benefitDays">-</td></tr>
 <tr><td>실업급여 총액</td><td class="num" id="benefitTotal">-</td></tr>
-<tr class="total"><td>합계</td><td class="num" id="totalAll2">-</td></tr>
+<tr><td>근속연수 (세법상, 1년 미만 올림)</td><td class="num" id="taxYears">-</td></tr>
+<tr><td>근속연수공제</td><td class="num" id="serviceDeduction">-</td></tr>
+<tr><td>환산급여</td><td class="num" id="convertedPay">-</td></tr>
+<tr><td>환산급여공제</td><td class="num" id="convertedDeduction">-</td></tr>
+<tr><td>퇴직소득 과세표준</td><td class="num" id="retireTaxBase">-</td></tr>
+<tr><td>퇴직소득세</td><td class="num" id="retireIncomeTax">-</td></tr>
+<tr><td>지방소득세 (퇴직소득세의 10%)</td><td class="num" id="retireLocalTax">-</td></tr>
+<tr><td>퇴직소득세 합계</td><td class="num" id="retireTaxTotal">-</td></tr>
+<tr><td>세후 퇴직금</td><td class="num" id="afterTaxSeverance">-</td></tr>
+<tr class="total"><td>합계 (세후 실수령)</td><td class="num" id="totalAll2">-</td></tr>
 </table>
 <button class="share" id="shareBtn" type="button">결과 링크 복사하기</button>
-<div class="note">계산 기준일: 2026-12-10 · 2026년 기준. 퇴직금 = 1일 평균임금 × 30일 × (총 재직일수 ÷ 365일). 1일 평균임금은 퇴직 전 3개월 임금총액 ÷ 퇴직 전 3개월 총일수이며, 이 계산기에서는 월평균 급여 × 3개월 ÷ 92일로 간편 계산합니다. 실제 3개월 총일수는 퇴직일에 따라 89~92일입니다. 실업급여 1일 구직급여 = 1일 평균임금 × 60%, 2026년 상한 68,100원·하한 66,048원(8시간 기준, 최저임금 10,320원 × 8시간 × 80%)을 적용합니다. 1일 소정근로시간이 8시간이 아니면 하한을 시간에 비례해 조정합니다. 퇴직금에는 퇴직소득세가 별도로 부과될 수 있으며, 이 계산기의 합계는 세전 기준입니다. 정확한 금액은 고용노동부·고용24에서 확인하세요.</div>
+<div class="note">계산 기준일: 2026-12-10 · 2026년 기준. 퇴직금 = 1일 평균임금 × 30일 × (총 재직일수 ÷ 365일). 1일 평균임금은 퇴직 전 3개월 임금총액 ÷ 퇴직 전 3개월 총일수이며, 이 계산기에서는 월평균 급여 × 3개월 ÷ 92일로 간편 계산합니다. 실제 3개월 총일수는 퇴직일에 따라 89~92일입니다. 실업급여 1일 구직급여 = 1일 평균임금 × 60%, 2026년 상한 68,100원·하한 66,048원(8시간 기준, 최저임금 10,320원 × 8시간 × 80%)을 적용합니다. 1일 소정근로시간이 8시간이 아니면 하한을 시간에 비례해 조정합니다. 퇴직소득세는 근속연수공제·환산급여공제·종합소득세율(6~45%)로 계산해 위 표에 표시합니다(10원 미만 절사). 실업급여(구직급여)는 비과세라 세금이 붙지 않습니다. 정확한 금액은 홈택스 퇴직소득 모의계산에서 확인하세요.</div>
 </div>
 </section>
 
@@ -255,8 +264,52 @@ footer a{margin:0 8px}
 </table>
 <p>실업급여를 받으려면 퇴사 전 18개월 동안 고용보험 피보험단위기간이 180일 이상이어야 하고, 퇴사 후 12개월 안에 신청해야 하며, 7일의 대기기간이 있습니다. 자발적 퇴사는 원칙적으로 실업급여 대상이 아닙니다.</p>
 <h3>왜 다른 사이트와 결과가 다를까요?</h3>
-<p>퇴직금·실업급여 계산기는 3개월 총일수를 89일·90일·91일·92일 중 무엇으로 보는지, 상여금을 3개월 평균에 어떻게 반영하는지, 퇴직소득세를 표시하는지에 따라 결과가 달라집니다. 실업급여는 2026년 상·하한이 좁아서 월급이 달라도 1일 금액이 거의 같아지는 경우가 많습니다. 이 계산기는 기준 날짜와 가정을 결과 아래에 그대로 표시합니다.</p>
+<p>퇴직금·실업급여 계산기는 3개월 총일수를 89일·90일·91일·92일 중 무엇으로 보는지, 상여금을 3개월 평균에 어떻게 반영하는지, 퇴직소득세를 표시하는지에 따라 결과가 달라집니다. 이 계산기는 퇴직소득세까지 계산해 세후 실수령액을 보여줍니다. 실업급여는 2026년 상·하한이 좁아서 월급이 달라도 1일 금액이 거의 같아지는 경우가 많습니다. 이 계산기는 기준 날짜와 가정을 결과 아래에 그대로 표시합니다.</p>
 <p>관련 계산기: <a href="/">연봉 실수령액 계산기</a> · <a href="/customs.html">해외직구 총비용 계산기</a></p>
+</section>
+
+<section class="card plain">
+<h2>퇴직소득세 계산 방법 (2026년 기준)</h2>
+<p>퇴직소득은 근로소득과 합치지 않고 따로 세금을 매깁니다(분류과세). 여러 해 동안 쌓인 소득을 한 해에 받는 만큼, 근속연수로 나눠 1년치로 바꾼 뒤 세율을 적용하고 다시 근속연수를 곱하는 방식입니다(연분연승). 계산 기준일: 2026-12-11 · 소득세법 제48조·제55조, 국세청 「퇴직소득세 계산방법」 기준.</p>
+<h3>1. 근속연수공제 — 2023년 1월 1일 이후 퇴직 기준</h3>
+<table>
+<thead><tr><th>근속연수</th><th class="num">공제액</th></tr></thead>
+<tbody>
+<tr><td>5년 이하</td><td class="num">100만원 × 근속연수</td></tr>
+<tr><td>5년 초과 ~ 10년</td><td class="num">500만원 + 200만원 × (근속연수 − 5)</td></tr>
+<tr><td>10년 초과 ~ 20년</td><td class="num">1,500만원 + 250만원 × (근속연수 − 10)</td></tr>
+<tr><td>20년 초과</td><td class="num">4,000만원 + 300만원 × (근속연수 − 20)</td></tr>
+</tbody>
+</table>
+<p class="hint">근속연수는 1년 미만 기간을 1년으로 올려 셉니다. 예: 6년 1일 근무하면 7년으로 계산합니다.</p>
+<h3>2. 환산급여와 환산급여공제</h3>
+<p>환산급여 = (퇴직금 − 근속연수공제) ÷ 근속연수 × 12</p>
+<table>
+<thead><tr><th>환산급여</th><th class="num">공제액</th></tr></thead>
+<tbody>
+<tr><td>800만원 이하</td><td class="num">환산급여 전액</td></tr>
+<tr><td>800만원 초과 ~ 7,000만원</td><td class="num">800만원 + 초과분 × 60%</td></tr>
+<tr><td>7,000만원 초과 ~ 1억원</td><td class="num">4,520만원 + 초과분 × 55%</td></tr>
+<tr><td>1억원 초과 ~ 3억원</td><td class="num">6,170만원 + 초과분 × 45%</td></tr>
+<tr><td>3억원 초과</td><td class="num">1억 5,170만원 + 초과분 × 35%</td></tr>
+</tbody>
+</table>
+<h3>3. 세율 적용과 연분연승</h3>
+<p>과세표준 = 환산급여 − 환산급여공제, 여기에 종합소득세 기본세율(6~45%, 8단계)을 적용한 뒤 ÷ 12 × 근속연수를 곱하면 퇴직소득세가 됩니다. 지방소득세는 퇴직소득세의 10%입니다.</p>
+<h3>계산 예시 — 퇴직금 5,000만원, 근속 10년</h3>
+<table>
+<tbody>
+<tr><td>근속연수공제</td><td class="num">1,500만원</td></tr>
+<tr><td>환산급여</td><td class="num">(5,000만 − 1,500만) × 12 ÷ 10 = 4,200만원</td></tr>
+<tr><td>환산급여공제</td><td class="num">800만 + (4,200만 − 800만) × 60% = 2,840만원</td></tr>
+<tr><td>퇴직소득 과세표준</td><td class="num">1,360만원</td></tr>
+<tr><td>퇴직소득세</td><td class="num">1,360만 × 6% ÷ 12 × 10 = 68만원</td></tr>
+<tr><td>지방소득세</td><td class="num">6만 8,000원</td></tr>
+<tr><td>퇴직소득세 합계</td><td class="num">74만 8,000원</td></tr>
+<tr><td>세후 퇴직금</td><td class="num">4,925만 2,000원</td></tr>
+</tbody>
+</table>
+<p class="hint">같은 퇴직금이라도 근속이 길수록 세금이 크게 줄어듭니다. 퇴직금 3,000만원·근속 3년이면 세금 약 141만원이지만, 퇴직금 1억원·근속 20년이면 세금 약 123만원입니다. 비과세 퇴직소득·세액공제·외국납부세액은 반영하지 않은 추정치이며, 실제 세액은 홈택스 모의계산으로 확인하세요.</p>
 </section>
 
 <section class="card plain">
@@ -264,7 +317,7 @@ footer a{margin:0 8px}
 <h3>왜 월급이 달라도 실업급여가 거의 같나요?</h3>
 <p>2026년 실업급여는 1일 상한 68,100원과 하한 66,048원으로 범위가 2,052원뿐입니다. 1일 평균임금 × 60%가 이 범위를 벗어나면 상한 또는 하한으로 잘리기 때문에, 월급이 300만원이든 500만원이든 1일 구직급여가 68,100원으로 같아지는 경우가 많습니다. 실업급여 총액의 차이는 주로 소정급여일수(가입기간·나이)에서 납니다.</p>
 <h3>퇴직금에 세금이 붙나요?</h3>
-<p>네, 퇴직금에는 퇴직소득세가 별도로 부과될 수 있습니다. 이 계산기의 퇴직금과 합계는 세전 기준이며, 실제 실수령액은 근속연수 공제와 세율에 따라 달라집니다. 퇴직소득세는 별도 계산이 필요합니다.</p>
+<p>네, 퇴직금에는 퇴직소득세가 부과됩니다. 이 계산기는 근속연수공제와 환산급여공제를 거쳐 퇴직소득세·지방소득세를 계산하고, 세후 퇴직금과 세후 합계를 바로 보여줍니다. 퇴직금을 IRP·연금계좌로 받아 연금으로 수령하면 퇴직소득세의 30%를 감면받을 수 있습니다(연금 수령 시 과세). 정확한 세액은 홈택스 &gt; 모의계산 &gt; 퇴직소득 지급명세서에서 다시 확인하세요.</p>
 <h3>퇴직일 1일 차이가 왜 중요한가요?</h3>
 <p>세 가지 이유가 있습니다. 첫째, 계속근로기간이 1년·3년·5년·10년 경계를 넘으면 소정급여일수가 바뀝니다. 둘째, 계속근로기간이 1년을 채우지 못하면 퇴직금이 0원이 됩니다. 셋째, 퇴직 전 3개월의 총일수가 퇴직일에 따라 89~92일로 달라져 1일 평균임금이 바뀝니다. 퇴직일을 하루 미루는 것만으로 금액이 달라질 수 있으니, 퇴직 전에 시뮬레이션해 보는 것이 좋습니다.</p>
 <h3>자발적 퇴사인데 실업급여를 받을 수 있는 경우가 있나요?</h3>
@@ -303,6 +356,49 @@ function benefitDaysFor(age, bucket){
   };
   const row = table[bucket] || [120, 120];
   return age >= 50 ? row[1] : row[0];
+}
+function serviceDeduction(y){
+  if(y <= 5) return y * 1000000;
+  if(y <= 10) return 5000000 + 2000000 * (y - 5);
+  if(y <= 20) return 15000000 + 2500000 * (y - 10);
+  return 40000000 + 3000000 * (y - 20);
+}
+function convertedDeduction(c){
+  if(c <= 8000000) return c;
+  if(c <= 70000000) return 8000000 + (c - 8000000) * 0.6;
+  if(c <= 100000000) return 45200000 + (c - 70000000) * 0.55;
+  if(c <= 300000000) return 61700000 + (c - 100000000) * 0.45;
+  return 151700000 + (c - 300000000) * 0.35;
+}
+function incomeTaxOnBase(b){
+  const t = [[14000000, 0.06, 0], [50000000, 0.15, 1260000], [88000000, 0.24, 5760000], [150000000, 0.35, 15440000], [300000000, 0.38, 19940000], [500000000, 0.40, 25940000], [1000000000, 0.42, 35940000], [Infinity, 0.45, 65940000]];
+  for(const row of t){ if(b <= row[0]) return Math.max(0, b * row[1] - row[2]); }
+  return 0;
+}
+function taxYears(startStr, endStr){
+  // 세법상 근속연수: 달력 기준 만근속연수 + 1년 미만 기간은 1년으로 올림.
+  // 일수/365 올림은 경계에서 1년을 더 세는 오류가 있어(2021-01-01~2026-12-31은 5년 364일이라 6년이지 7년이 아님) 달력으로 계산한다.
+  const s = new Date(startStr + 'T00:00:00');
+  const e = new Date(endStr + 'T00:00:00');
+  if(isNaN(s) || isNaN(e) || e < s) return 0;
+  let y = e.getFullYear() - s.getFullYear();
+  if(e.getMonth() < s.getMonth() || (e.getMonth() === s.getMonth() && e.getDate() < s.getDate())) y -= 1;
+  const anniv = new Date(s); anniv.setFullYear(s.getFullYear() + y);
+  if(e > anniv) y += 1;
+  return Math.max(1, y);
+}
+function retirementTax(severance, workDays, yearsArg){
+  if(!severance || severance <= 0 || !workDays || workDays <= 0) return {years: 0, deduction: 0, converted: 0, convDeduction: 0, base: 0, income: 0, local: 0, total: 0, after: 0};
+  const years = yearsArg || Math.ceil(workDays / 365 - 1e-9);
+  const deduction = serviceDeduction(years);
+  const base1 = Math.max(0, severance - deduction);
+  const converted = base1 * 12 / years;
+  const convDeduction = convertedDeduction(converted);
+  const base = Math.max(0, converted - convDeduction);
+  const income = Math.floor(incomeTaxOnBase(base) * years / 12 / 10) * 10;
+  const local = Math.floor(income * 0.1 / 10) * 10;
+  const total = income + local;
+  return {years: years, deduction: deduction, converted: converted, convDeduction: convDeduction, base: base, income: income, local: local, total: total, after: severance - total};
 }
 function calc(){
   const monthly = parseNum(document.getElementById('monthly').value);
@@ -343,7 +439,10 @@ function calc(){
     benefitTotal = 0;
   }
 
-  const total = severance + benefitTotal;
+  const tax = retirementTax(severance, workDays, taxYears(startStr, endStr));
+  const afterTaxSeverance = tax.after;
+  const total = afterTaxSeverance + benefitTotal;
+  const preTaxTotal = severance + benefitTotal;
 
   document.getElementById('dailyWage').textContent = fmt(dailyWage) + '원';
   document.getElementById('workDays').textContent = fmt(workDays) + '일';
@@ -353,9 +452,18 @@ function calc(){
   document.getElementById('benefitDaily').textContent = fmt(dailyBenefit) + '원';
   document.getElementById('benefitDays').textContent = fmt(days) + '일';
   document.getElementById('benefitTotal').textContent = fmt(benefitTotal) + '원';
+  document.getElementById('taxYears').textContent = tax.years ? fmt(tax.years) + '년' : '-';
+  document.getElementById('serviceDeduction').textContent = fmt(tax.deduction) + '원';
+  document.getElementById('convertedPay').textContent = fmt(tax.converted) + '원';
+  document.getElementById('convertedDeduction').textContent = fmt(tax.convDeduction) + '원';
+  document.getElementById('retireTaxBase').textContent = fmt(tax.base) + '원';
+  document.getElementById('retireIncomeTax').textContent = fmt(tax.income) + '원';
+  document.getElementById('retireLocalTax').textContent = fmt(tax.local) + '원';
+  document.getElementById('retireTaxTotal').textContent = fmt(tax.total) + '원';
+  document.getElementById('afterTaxSeverance').textContent = fmt(afterTaxSeverance) + '원';
   document.getElementById('totalAll').textContent = fmt(total);
   document.getElementById('totalAll2').textContent = fmt(total) + '원';
-  document.getElementById('totalNote').textContent = '퇴직금 ' + fmt(severance) + '원 + 실업급여 ' + fmt(benefitTotal) + '원 (세전 기준)';
+  document.getElementById('totalNote').textContent = '세전 합계 ' + fmt(preTaxTotal) + '원 − 퇴직소득세 ' + fmt(tax.total) + '원 = 세후 실수령 ' + fmt(total) + '원 (실업급여는 비과세)';
   const wEl = document.getElementById('warnings');
   wEl.innerHTML = warnings.map(w => '<div class="warning">' + w + '</div>').join('');
 
