@@ -1,0 +1,203 @@
+{
+ "updated": "2026-12-10",
+ "source": "한국산업인력공단 국가자격 시험일정 조회 서비스 (공공데이터포털 Open API)",
+ "grades": [
+  {
+   "grade": "기사",
+   "rounds": [
+    {
+     "seq": 1,
+     "docReg": "1.12~1.15",
+     "docRegExtra": "1.24~1.25",
+     "docExam": "1.30~3.3",
+     "docPass": "3.11",
+     "pracReg": "3.23~4.13",
+     "pracRegExtra": "",
+     "pracExam": "4.18~5.6",
+     "pracPass": "6.5"
+    },
+    {
+     "seq": 2,
+     "docReg": "4.20~4.23",
+     "docRegExtra": "5.3~5.4",
+     "docExam": "5.9~5.29",
+     "docPass": "6.10",
+     "pracReg": "6.22~7.13",
+     "pracRegExtra": "",
+     "pracExam": "7.18~8.5",
+     "pracPass": "9.4"
+    },
+    {
+     "seq": 3,
+     "docReg": "7.20~7.23",
+     "docRegExtra": "8.1~8.2",
+     "docExam": "8.7~9.1",
+     "docPass": "9.9",
+     "pracReg": "9.21~10.19",
+     "pracRegExtra": "",
+     "pracExam": "10.24~11.15",
+     "pracPass": "12.11"
+    }
+   ]
+  },
+  {
+   "grade": "기능장",
+   "rounds": [
+    {
+     "seq": 79,
+     "docReg": "1.6~1.9",
+     "docRegExtra": "1.18~1.19",
+     "docExam": "1.24",
+     "docPass": "1.30",
+     "pracReg": "2.2~3.9",
+     "pracRegExtra": "",
+     "pracExam": "3.14~4.1",
+     "pracPass": "4.10"
+    },
+    {
+     "seq": 80,
+     "docReg": "6.8~6.11",
+     "docRegExtra": "6.21~6.22",
+     "docExam": "6.27",
+     "docPass": "7.15",
+     "pracReg": "7.27~8.24",
+     "pracRegExtra": "",
+     "pracExam": "8.29~9.16",
+     "pracPass": "10.2"
+    }
+   ]
+  },
+  {
+   "grade": "기술사",
+   "rounds": [
+    {
+     "seq": 138,
+     "docReg": "1.6~1.9",
+     "docRegExtra": "2.1~2.2",
+     "docExam": "2.7",
+     "docPass": "3.25",
+     "pracReg": "3.3~4.27",
+     "pracRegExtra": "",
+     "pracExam": "5.2~5.16",
+     "pracPass": "5.29"
+    },
+    {
+     "seq": 139,
+     "docReg": "4.13~4.16",
+     "docRegExtra": "5.10~5.11",
+     "docExam": "5.16",
+     "docPass": "6.24",
+     "pracReg": "6.8~7.27",
+     "pracRegExtra": "",
+     "pracExam": "8.1~8.15",
+     "pracPass": "8.28"
+    },
+    {
+     "seq": 140,
+     "docReg": "7.13~7.16",
+     "docRegExtra": "8.16~8.17",
+     "docExam": "8.22",
+     "docPass": "10.7",
+     "pracReg": "8.31~11.9",
+     "pracRegExtra": "",
+     "pracExam": "11.14~11.28",
+     "pracPass": "12.11"
+    }
+   ]
+  },
+  {
+   "grade": "기능사",
+   "rounds": [
+    {
+     "seq": 1,
+     "docReg": "1.6~1.9",
+     "docRegExtra": "1.14~1.15",
+     "docExam": "1.20~1.24",
+     "docPass": "1.30",
+     "pracReg": "2.2~3.9",
+     "pracRegExtra": "",
+     "pracExam": "3.14~4.5",
+     "pracPass": "4.10"
+    },
+    {
+     "seq": 2,
+     "docReg": "3.16~3.20",
+     "docRegExtra": "3.29~3.30",
+     "docExam": "4.4~4.9",
+     "docPass": "4.22",
+     "pracReg": "4.27~5.25",
+     "pracRegExtra": "",
+     "pracExam": "5.30~6.14",
+     "pracPass": "6.26"
+    },
+    {
+     "seq": 3,
+     "docReg": "6.8~6.11",
+     "docRegExtra": "6.21~6.22",
+     "docExam": "6.27~7.2",
+     "docPass": "7.15",
+     "pracReg": "7.27~8.24",
+     "pracRegExtra": "",
+     "pracExam": "8.29~9.16",
+     "pracPass": "10.2"
+    },
+    {
+     "seq": 4,
+     "docReg": "8.24~8.27",
+     "docRegExtra": "9.10~9.11",
+     "docExam": "9.16~9.21",
+     "docPass": "10.7",
+     "pracReg": "10.12~11.9",
+     "pracRegExtra": "",
+     "pracExam": "11.14~12.5",
+     "pracPass": "12.11"
+    }
+   ]
+  }
+ ],
+ "sangsi": [
+  {
+   "grade": "기능사",
+   "seq": 40,
+   "docReg": "12.8",
+   "docExam": "12.14~12.18",
+   "docPass": "12.14",
+   "pracReg": "",
+   "pracExam": "",
+   "pracPass": ""
+  },
+  {
+   "grade": "기능사",
+   "seq": 41,
+   "docReg": "12.15~12.16",
+   "docExam": "12.21~12.23",
+   "docPass": "12.21",
+   "pracReg": "",
+   "pracExam": "",
+   "pracPass": ""
+  }
+ ],
+ "sangsiPrac": [
+  {
+   "grade": "기능사",
+   "seq": 107,
+   "pracReg": "11.27",
+   "pracExam": "12.7~12.16",
+   "pracPass": "12.22"
+  }
+ ],
+ "special": [
+  {
+   "grade": "기능사",
+   "seq": 201,
+   "docReg": "7.28~7.29",
+   "docRegExtra": "",
+   "docExam": "8.22",
+   "docPass": "9.2",
+   "pracReg": "9.17~9.18",
+   "pracRegExtra": "",
+   "pracExam": "10.3",
+   "pracPass": "10.15"
+  }
+ ]
+}

@@ -82,9 +82,14 @@
 header{background:#0f172a;color:#fff;padding:24px 16px 0;text-align:center}
 header h1{margin:0 0 8px;font-size:26px;line-height:1.3}
 header p{margin:0 0 16px;color:#cbd5e1;font-size:15px}
-nav{display:flex;max-width:720px;margin:0 auto;gap:8px;padding:0 16px}
-nav a{flex:1;padding:13px 8px;border-radius:12px 12px 0 0;background:#1e293b;color:#cbd5e1;font-size:16px;font-weight:700;cursor:pointer;text-decoration:none;text-align:center}
-nav a.active{background:#fff;color:#111827}
+nav{display:block;max-width:720px;margin:0 auto;padding:0 16px}
+.nav-top{display:flex;gap:8px}
+.nav-top a{flex:1;padding:13px 8px;border:0;border-radius:12px 12px 0 0;background:#1e293b;color:#cbd5e1;font-size:16px;font-weight:700;cursor:pointer;text-decoration:none;text-align:center}
+.nav-top a.active{background:#fff;color:#111827}
+.nav-sub{display:flex;gap:6px;overflow-x:auto;background:#fff;border-radius:12px 12px 0 0;padding:10px 12px;scrollbar-width:none}
+.nav-sub::-webkit-scrollbar{display:none}
+.nav-sub a{flex:0 0 auto;padding:8px 14px;border:1px solid #e5e7eb;border-radius:999px;color:#374151;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;background:#f9fafb}
+.nav-sub a.active{background:#2563eb;border-color:#2563eb;color:#fff}
 main{max-width:720px;margin:0 auto;padding:0 16px 48px}
 .card{background:#fff;border:1px solid #e5e7eb;border-radius:0 0 16px 16px;border-top:0;padding:20px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
 .card.plain{border-radius:16px;border-top:1px solid #e5e7eb;margin-top:16px}
@@ -126,10 +131,16 @@ footer a{margin:0 8px}
 <h1>해외직구 관세 계산기 | 일본 직구 총비용·관부가세 한 번에 (2026년 기준)</h1>
 <p>물품가격을 엔화나 달러로 입력하면 면세 한도 150달러, 관세, 부가세, 총 결제액을 한 번에 보여줍니다 · 2026년 기준</p>
 <nav>
-<a href="/">연봉 실수령액</a>
-<a href="/retirement.html">퇴직금·실업급여</a>
-<a href="/customs.html" class="active">해외직구 총비용</a>
-<a href="/subsidies.html">정부지원금</a>
+<div class="nav-top">
+<a href="/" class="active">계산기</a>
+<a href="/subsidies.html">생활</a>
+</div>
+<div class="nav-sub">
+<a href="/">연봉</a>
+<a href="/retirement.html">퇴직</a>
+<a href="/customs.html" class="active">해외직구비용 계산기</a>
+<a href="/loan.html">대출이자</a>
+</div>
 </nav>
 </header>
 <main>
