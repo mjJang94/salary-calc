@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://salary-calc.vercel.app/sitemap.xml
