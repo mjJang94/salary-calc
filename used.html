@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>중고거래 실수령액 계산기 | 당근·중고나라·번개장터 수수료 비교 (2026년 기준)</title>
+<meta name="description" content="판매가를 넣으면 당근, 중고나라, 번개장터 수수료와 실수령액을 바로 비교합니다. 안심결제·안전결제 수수료율, 2만원 면제, 번개머니 환급까지 2026년 12월 11일 기준.">
+<meta name="naver-site-verification" content="b3bb3d50d66009fc574448fe3ae9400ff2d1ae4a" />
+<meta property="og:title" content="중고거래 실수령액 계산기 - 당근·중고나라·번개장터 수수료 비교">
+<meta property="og:description" content="같은 판매가, 플랫폼마다 손에 남는 돈이 다릅니다. 수수료와 실수령액을 한 번에 비교하세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://marginfit-hysw.vercel.app/used.html">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://marginfit-hysw.vercel.app/used.html">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"중고거래 실수령액 계산기","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://marginfit-hysw.vercel.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "중고거래 실수령액 계산기",
+      "item": "https://marginfit-hysw.vercel.app/used.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "중고거래 수수료는 누가 내나요?",
+      "acceptedAnswer": {
+        "text": "플랫폼마다 부담 주체가 다릅니다. 당근 직거래는 판매자·구매자 모두 0원, 당근 안심결제(바로구매)는 구매자가 판매가의 3.3%를 냅니다. 중고나라는 안심결제 이용 시 판매자 2.5%, 구매자 3.5%를 각각 냅니다(2만원 이하 거래는 면제). 번개장터는 판매자가 6%를 내고 구매자는 0원입니다. 수수료율은 2026년 12월 11일 기준이며 바뀔 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "당근으로 팔면 수수료가 정말 0원인가요?",
+      "acceptedAnswer": {
+        "text": "개인 간 직거래는 판매자·구매자 모두 수수료가 없습니다. 당근페이 안심결제나 바로구매로 거래해도 판매자가 내는 수수료는 0원이고, 구매자가 판매가의 3.3%를 안심결제 이용료로 냅니다. 다만 비즈프로필로 판매하는 사업자는 별도 수수료(3.3%)가 적용됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "중고나라 2만원 이하 거래는 정말 수수료가 없나요?",
+      "acceptedAnswer": {
+        "text": "네, 상품 금액이 2만원 이하(정확히 2만원 포함)이면 안심결제 판매자·구매자 수수료가 모두 면제됩니다. 2만원을 초과하면 초과분에만 요율이 붙는 것이 아니라 전체 상품 금액에 판매자 2.5%, 구매자 3.5%가 적용됩니다. 예를 들어 3만원 상품은 판매자 750원, 구매자 1,050원의 수수료가 붙습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "번개장터 번개머니로 정산받으면 얼마나 돌려받나요?",
+      "acceptedAnswer": {
+        "text": "번개장터는 판매자에게 판매 금액의 6%를 거래 중개 서비스 이용 수수료로 부과합니다. 정산 방식을 번개머니로 선택하면 판매 금액의 2.5%를 번개머니로 돌려받아, 실질 부담은 3.5% 수준이 됩니다. 계좌로 정산받으면 환급이 없어 6%를 그대로 부담합니다. 수수료는 10원 미만 절사로 계산됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "배송비는 수수료 계산에 포함되나요?",
+      "acceptedAnswer": {
+        "text": "이 계산기는 상품 판매가를 기준으로 수수료를 계산하고, 배송비는 누가 부담하는지에 따라 실수령액에서 빼거나 구매자 총 지불액에 더합니다. 배송비가 판매가에 포함돼 결제되는 경우 실제 정산은 플랫폼·결제 방식에 따라 달라질 수 있으니, 거래 전 결제 화면에 표시된 수수료를 다시 확인하세요."
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{color-scheme:light}html{color-scheme:light}button{color:#111827;font:inherit}input,select{color:#111827;background-color:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;color:#111827;background:#f8fafc;line-height:1.6}
+header{background:#0f172a;color:#fff;padding:24px 16px 0;text-align:center}
+header h1{margin:0 0 8px;font-size:26px;line-height:1.3}
+header p{margin:0 0 16px;color:#cbd5e1;font-size:15px;word-break:keep-all}
+nav{display:block;max-width:720px;margin:0 auto;padding:0 16px}
+.nav-top{display:flex;gap:0}
+.nav-top a{flex:1;padding:13px 8px;border:0;border-radius:0;background:#1e293b;color:#cbd5e1;font-size:16px;font-weight:700;cursor:pointer;text-decoration:none;text-align:center}
+.nav-top a.active{background:#fff;color:#111827}
+.nav-sub{display:flex;flex-wrap:wrap;gap:6px;overflow-x:auto;background:#fff;border-radius:0;padding:10px 12px;scrollbar-width:none}
+.nav-sub::-webkit-scrollbar{display:none}
+.nav-sub a{flex:0 0 auto;padding:8px 14px;border:1px solid #e5e7eb;border-radius:999px;color:#374151;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;background:#f9fafb}
+.nav-sub a.active{background:#2563eb;border-color:#2563eb;color:#fff}
+main{max-width:720px;margin:0 auto;padding:0 16px 48px}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:0 0 16px 16px;border-top:0;padding:20px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.card.plain{border-radius:16px;border-top:1px solid #e5e7eb;margin-top:16px}
+label{display:block;font-weight:700;margin:16px 0 6px;font-size:15px}
+input,select{width:100%;padding:13px 14px;border:1.5px solid #d1d5db;border-radius:10px;font-size:17px;background-color:#fff}
+input:focus,select:focus{outline:none;border-color:#2563eb}
+select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236b7280' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:12px 8px;padding-right:36px}
+.field-row{display:flex;align-items:center;gap:10px;margin:14px 0 6px}
+.field-row label{flex:0 0 auto;margin:0;font-size:15px;white-space:nowrap}
+.field-row select,.field-row input{flex:1;min-width:0;max-width:220px;margin-left:auto}
+.hint{font-size:13px;color:#6b7280;margin-top:6px}
+.quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.quick button{border:1px solid #d1d5db;background:#fff;color:#111827;border-radius:999px;padding:8px 13px;font-size:14px;cursor:pointer}
+.quick button:hover{border-color:#2563eb;color:#2563eb}
+.calc-btn{width:100%;margin-top:20px;padding:15px;background:#2563eb;color:#fff;border:0;border-radius:12px;font-size:18px;font-weight:800;cursor:pointer}
+.result{background:#eff6ff;border:1px solid #bfdbfe}
+.big{font-size:34px;font-weight:900;color:#1d4ed8;margin:4px 0}
+.big small{font-size:16px;color:#374151;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
+td,th{padding:9px 4px;border-bottom:1px solid #e5e7eb}
+td:last-child,th:last-child{text-align:right}
+th{font-size:13px;color:#6b7280;text-align:right}
+th:first-child,td:first-child{text-align:left}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tr.total td{font-size:17px;color:#1d4ed8}
+tr.best td{font-weight:800;color:#1d4ed8}
+.note{font-size:13px;color:#6b7280;background:#f9fafb;border:1px solid #e5e7eb;border-radius:10px;padding:12px;margin-top:12px}
+.warn{font-size:14px;color:#92400e;background:#fef3c7;border:1px solid #fcd34d;border-radius:10px;padding:12px;margin-top:12px}
+.warn b{color:#92400e}
+h2{font-size:20px;margin:0 0 10px}
+h3{font-size:16px;margin:18px 0 6px}
+ul,ol{padding-left:20px}
+a{color:#2563eb}
+footer{text-align:center;color:#6b7280;font-size:13px;padding:24px 16px}
+footer a{margin:0 8px}
+.table-wrap{overflow-x:auto;margin-top:12px}
+.table-wrap table{min-width:560px}
+@media(max-width:480px){header h1{font-size:22px}.big{font-size:30px}.nav-top a{font-size:14px}.nav-sub a{font-size:13px;padding:7px 12px}.field-row label{font-size:14px}}
+@media(max-width:752px){nav{margin:0 -16px;max-width:none;padding:0}}</style>
+</head>
+<body>
+<header>
+<h1>중고거래 실수령액 계산기</h1>
+<p>같은 판매가, 플랫폼마다 손에 남는 돈이 다릅니다 · 당근·중고나라·번개장터 수수료 비교 · 2026년 기준</p>
+<nav>
+<div class="nav-top">
+<a href="/" class="active">계산기</a>
+<a href="/subsidies.html">생활</a>
+</div>
+<div class="nav-sub">
+<a href="/">연봉</a>
+<a href="/retirement.html">퇴직</a>
+<a href="/customs.html">해외직구비용 계산기</a>
+<a href="/loan.html">대출이자</a>
+<a href="/juhyu.html">주휴수당</a>
+<a href="/used.html" class="active">중고거래</a>
+</div>
+</nav>
+</header>
+<main>
+<div class="card">
+<label for="price">판매가 (상품 가격)</label>
+<input id="price" type="text" inputmode="numeric" value="100,000">
+<div class="quick">
+<button type="button" data-price="10000">1만원</button>
+<button type="button" data-price="30000">3만원</button>
+<button type="button" data-price="50000">5만원</button>
+<button type="button" data-price="100000">10만원</button>
+<button type="button" data-price="300000">30만원</button>
+<button type="button" data-price="500000">50만원</button>
+</div>
+<p class="hint">수수료는 상품 판매가 기준으로 계산합니다. 배송비는 아래에서 따로 입력하세요.</p>
+
+<div class="field-row">
+<label for="mode">거래 방식</label>
+<select id="mode">
+<option value="daangn-direct" selected>당근 직거래 (판매자 0% · 구매자 0%)</option>
+<option value="daangn-safe">당근 안심결제·바로구매 (판매자 0% · 구매자 3.3%)</option>
+<option value="joongna-seller">중고나라 안심결제 — 판매자 기준 (판매자 2.5%)</option>
+<option value="joongna-buyer">중고나라 안심결제 — 구매자 기준 (구매자 3.5%)</option>
+<option value="bunjang">번개장터 안전결제 (판매자 6% · 구매자 0%)</option>
+</select>
+</div>
+<p class="hint" id="modeHint">동네에서 직접 만나 거래하면 수수료가 없습니다. 안심결제를 쓰면 구매자가 3.3%를 냅니다.</p>
+
+<div class="field-row">
+<label for="ship">배송비</label>
+<input id="ship" type="text" inputmode="numeric" value="0">
+</div>
+<div class="quick">
+<button type="button" data-ship="0">배송비 없음</button>
+<button type="button" data-ship="3000">3,000원</button>
+<button type="button" data-ship="4000">4,000원</button>
+<button type="button" data-ship="5000">5,000원</button>
+</div>
+
+<div class="field-row">
+<label for="shipBy">배송비 부담</label>
+<select id="shipBy">
+<option value="buyer" selected>구매자 부담</option>
+<option value="seller">판매자 부담 (무료배송)</option>
+</select>
+</div>
+
+<div class="field-row">
+<label for="cost">산 가격 (원가, 선택)</label>
+<input id="cost" type="text" inputmode="numeric" value="" placeholder="입력하면 순수익·수익률 표시">
+</div>
+<p class="hint">물건을 샀을 때 가격을 입력하면 순수익(실수령액 − 원가)과 수익률을 함께 보여줍니다. 비워두면 수수료·실수령액만 계산합니다.</p>
+
+<button class="calc-btn" id="calcBtn" type="button">실수령액 계산하기</button>
+
+<div class="result" style="border-radius:12px;padding:14px;margin-top:16px">
+<h2>계산 결과</h2>
+<div id="bigLabel">판매자 실수령액</div>
+<div class="big"><span id="bigAmount">-</span> <small>원</small></div>
+<div id="payNote" style="color:#374151"></div>
+<table>
+<tr><td>판매가</td><td class="num" id="rPrice">-</td></tr>
+<tr><td>판매자 수수료 <span id="rSellerRate" style="color:#6b7280"></span></td><td class="num" id="rSellerFee">-</td></tr>
+<tr><td>구매자 수수료 <span id="rBuyerRate" style="color:#6b7280"></span></td><td class="num" id="rBuyerFee">-</td></tr>
+<tr><td>배송비 (<span id="rShipBy">구매자 부담</span>)</td><td class="num" id="rShip">-</td></tr>
+<tr class="total"><td>판매자 실수령액</td><td class="num" id="rNet">-</td></tr>
+<tr><td>구매자 총 지불액</td><td class="num" id="rBuyerTotal">-</td></tr>
+<tr id="rBunjangRow" style="display:none"><td>번개머니 정산 시 실수령액 (2.5% 환급)</td><td class="num" id="rBunjangMoney">-</td></tr>
+<tr id="rProfitRow" style="display:none"><td>순수익 (실수령액 − 원가)</td><td class="num" id="rProfit">-</td></tr>
+<tr id="rRoiRow" style="display:none"><td>수익률 (순수익 ÷ 원가)</td><td class="num" id="rRoi">-</td></tr>
+</table>
+<div class="warn" id="exemptWarn" style="display:none"></div>
+<div class="note">계산 기준일: 2026-12-11 · 수수료는 상품 판매가 기준으로 계산한 추정치입니다. 번개장터 수수료는 10원 미만 절사, 당근·중고나라는 원 미만 버림으로 계산했습니다. 실제 정산액은 결제 방식, 프로모션, 플랫폼 정책 변경에 따라 달라질 수 있으니 거래 전 결제 화면에 표시된 수수료를 다시 확인하세요.</div>
+</div>
+</div>
+
+<section class="card plain">
+<h2>플랫폼별 비교 <span style="font-size:14px;color:#6b7280">(지금 입력한 판매가·배송비 기준)</span></h2>
+<p>같은 물건을 같은 가격에 팔아도 플랫폼마다 손에 남는 돈이 다릅니다. 판매자 기준 가장 많이 남는 곳을 확인하세요.</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>플랫폼</th><th class="num">판매자 수수료</th><th class="num">판매자 실수령액</th><th class="num">구매자 수수료</th><th class="num">구매자 총 지불액</th></tr></thead>
+<tbody id="compareBody"></tbody>
+</table>
+</div>
+<p class="hint" id="compareNote"></p>
+<p class="hint">번개장터 번개머니 정산은 판매가의 2.5%를 번개머니로 돌려받습니다. 계좌 정산 시에는 환급이 없습니다.</p>
+</section>
+
+<section class="card plain">
+<h2>목표 실수령액으로 판매가 역산</h2>
+<p>손에 쥐고 싶은 금액을 입력하면, 플랫폼별로 판매가를 얼마에 올려야 하는지 보여줍니다.</p>
+<div class="field-row">
+<label for="targetNet">원하는 실수령액</label>
+<input id="targetNet" type="text" inputmode="numeric" value="100,000">
+</div>
+<div class="table-wrap">
+<table>
+<thead><tr><th>플랫폼</th><th class="num">필요한 판매가</th><th class="num">수수료</th><th class="num">실수령액</th></tr></thead>
+<tbody id="reverseBody"></tbody>
+</table>
+</div>
+<p class="hint">배송비는 판매자 부담이 없다고 가정하고 계산합니다. 중고나라는 2만원 이하 거래가 수수료 면제라, 원하는 실수령액이 2만원 이하면 판매가와 실수령액이 같습니다.</p>
+</section>
+
+<section class="card plain">
+<h2>수수료율 안내 (2026년 12월 11일 확인)</h2>
+<table>
+<tr><th>플랫폼</th><th>판매자</th><th>구매자</th><th>비고</th></tr>
+<tr><td><b>당근 직거래</b></td><td class="num">0%</td><td class="num">0%</td><td>동네 직거래 무료</td></tr>
+<tr><td><b>당근 안심결제·바로구매</b></td><td class="num">0%</td><td class="num">3.3%</td><td>구매 금액 기준, 구매자 부담</td></tr>
+<tr><td><b>중고나라 안심결제</b></td><td class="num">2.5%</td><td class="num">3.5%</td><td>2만원 이하 면제, 초과 시 전체 금액에 적용</td></tr>
+<tr><td><b>번개장터 안전결제</b></td><td class="num">6%</td><td class="num">0%</td><td>일반상점 기준, 번개머니 정산 시 2.5% 환급</td></tr>
+</table>
+<ul>
+<li><b>당근</b> — 당근 공식 보도자료(2025-06-23, "당근페이 안심결제, 카드 결제 가능해진다"): "구매 금액의 3.3%가 서비스 이용료로 구매자에게 부과". 판매자는 직거래·안심결제 모두 0원. 바로구매 출시 기념 2.2% 프로모션은 2025-10-14 종료.</li>
+<li><b>중고나라</b> — 중고나라 고객센터 FAQ 및 아시아경제(2026-07-09), 헤럴드경제 보도: 안심결제 판매자 2.5%, 구매자 3.5%. 판매자 2.5%는 2026-07-28 오전 10시 이후 결제건부터 적용(기존 1%에서 인상). 상품 금액 2만원 이하(정확히 2만원 포함)는 판매자·구매자 모두 면제.</li>
+<li><b>번개장터</b> — 번개장터 고객센터 FAQ(2026-10-06 대조): "판매된 상품 금액의 6%가 거래 중개 서비스 이용 수수료로 적용(2025-09-17 09:00 이후 결제건부터)". 구매자 0원. 번개머니 정산 시 판매가의 2.5% 환급. 프로상점은 카테고리별 6~10%로 다릅니다.</li>
+</ul>
+<p class="hint">수수료율은 플랫폼 정책·프로모션에 따라 바뀔 수 있습니다. 이 페이지의 요율은 2026년 12월 11일 확인 기준이며, 실제 거래 전 결제 화면에 표시된 수수료를 최종 기준으로 확인하세요.</p>
+</section>
+
+<section class="card plain">
+<h2>중고거래 실수령액 계산법</h2>
+<ul>
+<li><b>판매자 수수료</b> — 판매가 × 판매자 수수료율입니다. 중고나라는 판매가가 2만원을 초과할 때만 판매자 2.5%가 붙고, 2만원 이하면 0원입니다.</li>
+<li><b>구매자 수수료</b> — 판매가 × 구매자 수수료율입니다. 당근 안심결제는 3.3%, 중고나라는 3.5%(2만원 이하 면제), 번개장터는 0원입니다.</li>
+<li><b>판매자 실수령액</b> — 판매가 − 판매자 수수료 − 판매자 부담 배송비입니다. 배송비를 구매자가 내면 실수령액에서 빠지지 않습니다.</li>
+<li><b>구매자 총 지불액</b> — 판매가 + 구매자 수수료 + 구매자 부담 배송비입니다.</li>
+<li><b>순수익·수익률</b> — 순수익 = 실수령액 − 산 가격(원가), 수익률 = 순수익 ÷ 원가 × 100입니다. 원가를 입력했을 때만 표시됩니다.</li>
+<li><b>번개머니 정산</b> — 번개장터에서 번개머니로 정산받으면 판매가의 2.5%를 번개머니로 돌려받습니다. 계좌 정산 시에는 환급이 없습니다.</li>
+</ul>
+<p>예를 들어 판매가 10만원, 배송비 0원이면 판매자 실수령액은 당근 100,000원, 중고나라 97,500원, 번개장터 94,000원(번개머니 정산 시 96,500원)입니다. 같은 물건인데 플랫폼만 바꿔도 6,000원이 달라집니다.</p>
+</section>
+
+<section class="card plain">
+<h2>팔기 전에 꼭 확인할 것</h2>
+<ul>
+<li><b>수수료율 변동</b> — 중고나라 판매자 수수료는 2025년 9월 1%에서 2026년 7월 2.5%로 올랐고, 번개장터는 2025년 9월 3.5%에서 6%로 올랐습니다. 요율은 자주 바뀌니 거래 직전 결제 화면을 확인하세요.</li>
+<li><b>2만원 경계</b> — 중고나라는 2만원 이하 거래가 수수료 면제입니다. 20,000원이면 수수료 0원이지만 20,001원이면 전체 금액에 2.5%·3.5%가 붙습니다. 2만원대 물건은 가격을 2만원으로 맞추는 게 유리할 수 있습니다.</li>
+<li><b>번개장터는 선택이 없습니다</b> — 2024년 8월부터 모든 거래가 번개페이 안전결제 의무화라, 직거래라도 판매자 6% 수수료가 붙습니다. 번개머니 정산을 쓰면 2.5%를 돌려받을 수 있습니다.</li>
+<li><b>직거래 사기 주의</b> — 당근 직거래는 수수료가 없지만, 돈을 먼저 보내고 물건을 못 받는 사기 위험은 본인 몫입니다. 고가 물건이나 택배거래는 안심결제·안전결제를 쓰는 것이 안전합니다.</li>
+<li><b>실제 정산과 다를 수 있음</b> — 프로모션, 결제 수단(카드·간편결제), 프로상점·인증셀러 여부, 배송비 포함 여부에 따라 실제 수수료가 달라질 수 있습니다. 이 계산 결과는 추정치입니다.</li>
+</ul>
+</section>
+
+<section class="card plain">
+<h2>자주 묻는 질문</h2>
+<h3>중고거래 수수료는 누가 내나요?</h3>
+<p>플랫폼마다 부담 주체가 다릅니다. 당근 직거래는 판매자·구매자 모두 0원, 당근 안심결제(바로구매)는 구매자가 판매가의 3.3%를 냅니다. 중고나라는 안심결제 이용 시 판매자 2.5%, 구매자 3.5%를 각각 냅니다(2만원 이하 거래는 면제). 번개장터는 판매자가 6%를 내고 구매자는 0원입니다.</p>
+<h3>당근으로 팔면 수수료가 정말 0원인가요?</h3>
+<p>개인 간 직거래는 판매자·구매자 모두 수수료가 없습니다. 당근페이 안심결제나 바로구매로 거래해도 판매자가 내는 수수료는 0원이고, 구매자가 판매가의 3.3%를 안심결제 이용료로 냅니다. 다만 비즈프로필로 판매하는 사업자는 별도 수수료(3.3%)가 적용됩니다.</p>
+<h3>중고나라 2만원 이하 거래는 정말 수수료가 없나요?</h3>
+<p>네, 상품 금액이 2만원 이하(정확히 2만원 포함)이면 안심결제 판매자·구매자 수수료가 모두 면제됩니다. 2만원을 초과하면 초과분에만 요율이 붙는 것이 아니라 전체 상품 금액에 판매자 2.5%, 구매자 3.5%가 적용됩니다. 예를 들어 3만원 상품은 판매자 750원, 구매자 1,050원의 수수료가 붙습니다.</p>
+<h3>번개장터 번개머니로 정산받으면 얼마나 돌려받나요?</h3>
+<p>번개장터는 판매자에게 판매 금액의 6%를 거래 중개 서비스 이용 수수료로 부과합니다. 정산 방식을 번개머니로 선택하면 판매 금액의 2.5%를 번개머니로 돌려받아, 실질 부담은 3.5% 수준이 됩니다. 계좌로 정산받으면 환급이 없어 6%를 그대로 부담합니다. 수수료는 10원 미만 절사로 계산됩니다.</p>
+<h3>배송비는 수수료 계산에 포함되나요?</h3>
+<p>이 계산기는 상품 판매가를 기준으로 수수료를 계산하고, 배송비는 누가 부담하는지에 따라 실수령액에서 빼거나 구매자 총 지불액에 더합니다. 배송비가 판매가에 포함돼 결제되는 경우 실제 정산은 플랫폼·결제 방식에 따라 달라질 수 있으니, 거래 전 결제 화면에 표시된 수수료를 다시 확인하세요.</p>
+<p><a href="/about.html">사이트 소개</a> · <a href="/privacy.html">개인정보처리방침</a> · <a href="/">연봉 실수령액 계산기</a> · <a href="/retirement.html">퇴직금·실업급여 계산기</a></p>
+</section>
+</main>
+<footer>© 2026 연봉 실수령액 계산기 · 계산 결과는 추정치입니다.<br><a href="/">연봉 실수령액</a> · <a href="/retirement.html">퇴직금·실업급여</a> · <a href="/customs.html">해외직구 총비용</a> · <a href="/loan.html">대출이자</a> · <a href="/juhyu.html">주휴수당</a> · <a href="/used.html">중고거래</a> · <a href="/subsidies.html">정부지원금</a> · <a href="/license.html">자격증 일정</a> · <a href="/about.html">사이트 소개</a> · <a href="/privacy.html">개인정보처리방침</a></footer>
+<script>
+const fmt = n => Math.round(n).toLocaleString('ko-KR');
+const parseNum = s => Number(String(s||'').replace(/[^0-9]/g,'')) || 0;
+function formatInput(el){
+  const v = parseNum(el.value);
+  el.value = v ? v.toLocaleString('ko-KR') : '';
+}
+// 수수료율 (2026-12-11 확인 기준)
+// - 당근 안심결제: 구매자 3.3%, 판매자 0% (당근 공식 보도자료 2025-06-23)
+// - 중고나라 안심결제: 판매자 2.5%, 구매자 3.5%, 상품금액 2만원 이하 면제 (고객센터 FAQ, 2026-07-28부터 판매자 2.5%)
+// - 번개장터 안전결제: 판매자 6%, 구매자 0%, 수수료 10원 미만 절사 (고객센터 FAQ, 2025-09-17부터)
+const PLATFORMS = {
+  'daangn-direct': {name: '당근 직거래', sellerRate: 0, buyerRate: 0},
+  'daangn-safe': {name: '당근 안심결제', sellerRate: 0, buyerRate: 0.033},
+  'joongna': {name: '중고나라 안심결제', sellerRate: 0.025, buyerRate: 0.035},
+  'bunjang': {name: '번개장터 안전결제', sellerRate: 0.06, buyerRate: 0}
+};
+const MODE_HINTS = {
+  'daangn-direct': '동네에서 직접 만나 거래하면 수수료가 없습니다. 안심결제를 쓰면 구매자가 3.3%를 냅니다.',
+  'daangn-safe': '판매자가 내는 수수료는 0원이고, 구매자가 판매가의 3.3%를 안심결제 이용료로 냅니다.',
+  'joongna-seller': '판매자 수수료는 판매가의 2.5%입니다. 상품 금액이 2만원 이하면 판매자·구매자 수수료가 모두 면제됩니다.',
+  'joongna-buyer': '구매자 수수료는 판매가의 3.5%입니다. 상품 금액이 2만원 이하면 판매자·구매자 수수료가 모두 면제됩니다.',
+  'bunjang': '판매자가 판매가의 6%를 부담하고 구매자는 0원입니다. 번개머니로 정산받으면 판매가의 2.5%를 돌려받습니다.'
+};
+function sellerFee(p, price){
+  if(p === 'joongna' && price <= 20000) return 0;
+  if(p === 'bunjang') return Math.floor(price * 0.06 / 10) * 10; // 10원 미만 절사
+  if(p === 'joongna') return Math.floor(price * 0.025);
+  return 0;
+}
+function buyerFee(p, price){
+  if(p === 'joongna' && price <= 20000) return 0;
+  if(p === 'joongna') return Math.floor(price * 0.035);
+  if(p === 'daangn-safe') return Math.floor(price * 0.033);
+  return 0;
+}
+function sellerNet(p, price, ship, shipBy){
+  return price - sellerFee(p, price) - (shipBy === 'seller' ? ship : 0);
+}
+function buyerTotal(p, price, ship, shipBy){
+  return price + buyerFee(p, price) + (shipBy === 'buyer' ? ship : 0);
+}
+function bunjangMoneyNet(price, ship, shipBy){
+  return sellerNet('bunjang', price, ship, shipBy) + Math.floor(price * 0.025);
+}
+// 원하는 실수령액에 필요한 최소 판매가 (수수료·면제 구간 반영)
+function reversePrice(p, target){
+  if(target <= 0) return 0;
+  if(p === 'joongna' && target <= 20000) return target;
+  if(p === 'daangn-direct' || p === 'daangn-safe') return target;
+  const rate = p === 'bunjang' ? 0.06 : 0.025;
+  let price = Math.ceil(target / (1 - rate));
+  let guard = 0;
+  while(sellerNet(p, price, 0, 'buyer') < target && guard++ < 100000){ price++; }
+  guard = 0;
+  while(price > 1 && sellerNet(p, price - 1, 0, 'buyer') >= target && guard++ < 100000){ price--; }
+  return price;
+}
+function reversePriceBunjangMoney(target){
+  if(target <= 0) return 0;
+  let price = Math.ceil(target / 0.965);
+  let guard = 0;
+  while(bunjangMoneyNet(price, 0, 'buyer') < target && guard++ < 100000){ price++; }
+  guard = 0;
+  while(price > 1 && bunjangMoneyNet(price - 1, 0, 'buyer') >= target && guard++ < 100000){ price--; }
+  return price;
+}
+function modePlatform(mode){
+  if(mode === 'joongna-seller' || mode === 'joongna-buyer') return 'joongna';
+  return mode;
+}
+function calc(){
+  const price = parseNum(document.getElementById('price').value);
+  const mode = document.getElementById('mode').value;
+  const ship = parseNum(document.getElementById('ship').value);
+  const shipBy = document.getElementById('shipBy').value;
+  const cost = parseNum(document.getElementById('cost').value);
+  const targetNet = parseNum(document.getElementById('targetNet').value);
+  const p = modePlatform(mode);
+  const isBuyer = mode === 'joongna-buyer';
+  document.getElementById('modeHint').textContent = MODE_HINTS[mode] || '';
+  if(!price || price <= 0){
+    ['bigAmount','rPrice','rSellerFee','rBuyerFee','rShip','rNet','rBuyerTotal'].forEach(function(id){ document.getElementById(id).textContent = '-'; });
+    document.getElementById('payNote').textContent = '판매가를 입력하세요.';
+    document.getElementById('compareBody').innerHTML = '';
+    document.getElementById('reverseBody').innerHTML = '';
+    return;
+  }
+  const sf = sellerFee(p, price);
+  const bf = buyerFee(p, price);
+  const net = sellerNet(p, price, ship, shipBy);
+  const total = buyerTotal(p, price, ship, shipBy);
+  const sr = PLATFORMS[p].sellerRate, br = PLATFORMS[p].buyerRate;
+  const exempt = p === 'joongna' && price <= 20000;
+
+  document.getElementById('bigLabel').textContent = isBuyer ? '구매자 총 지불액' : '판매자 실수령액';
+  document.getElementById('bigAmount').textContent = fmt(isBuyer ? total : net);
+  document.getElementById('rPrice').textContent = fmt(price) + '원';
+  document.getElementById('rSellerFee').textContent = fmt(sf) + '원';
+  document.getElementById('rSellerRate').textContent = sr ? '(' + (sr*100) + '%)' : '(0%)';
+  document.getElementById('rBuyerFee').textContent = fmt(bf) + '원';
+  document.getElementById('rBuyerRate').textContent = br ? '(' + (br*100) + '%)' : '(0%)';
+  document.getElementById('rShip').textContent = fmt(ship) + '원';
+  document.getElementById('rShipBy').textContent = shipBy === 'seller' ? '판매자 부담' : '구매자 부담';
+  document.getElementById('rNet').textContent = fmt(net) + '원';
+  document.getElementById('rBuyerTotal').textContent = fmt(total) + '원';
+  document.getElementById('payNote').textContent = PLATFORMS[p].name + ' · 판매가 ' + fmt(price) + '원' + (exempt ? ' · 2만원 이하라 중고나라 수수료 면제' : '') + (shipBy === 'seller' ? ' · 배송비 ' + fmt(ship) + '원을 판매자가 부담' : ' · 배송비 ' + fmt(ship) + '원을 구매자가 부담');
+  const bjRow = document.getElementById('rBunjangRow');
+  if(p === 'bunjang'){
+    bjRow.style.display = '';
+    document.getElementById('rBunjangMoney').textContent = fmt(bunjangMoneyNet(price, ship, shipBy)) + '원';
+  } else {
+    bjRow.style.display = 'none';
+  }
+  const prRow = document.getElementById('rProfitRow'), roiRow = document.getElementById('rRoiRow');
+  if(cost > 0){
+    const profit = net - cost;
+    prRow.style.display = '';
+    roiRow.style.display = '';
+    document.getElementById('rProfit').textContent = (profit >= 0 ? '+' : '') + fmt(profit) + '원';
+    document.getElementById('rRoi').textContent = (profit >= 0 ? '+' : '') + (profit / cost * 100).toFixed(1) + '%';
+  } else {
+    prRow.style.display = 'none';
+    roiRow.style.display = 'none';
+  }
+  const ew = document.getElementById('exemptWarn');
+  if(p === 'joongna' && price > 20000 && price <= 25000){
+    ew.style.display = '';
+    ew.innerHTML = '<b>2만원 경계 주의:</b> 판매가가 2만원을 넘으면 전체 금액에 수수료가 붙습니다. 판매가를 20,000원으로 맞추면 수수료 0원에 실수령액 20,000원이 됩니다. 지금 판매가 ' + fmt(price) + '원이면 실수령액은 ' + fmt(net) + '원입니다.';
+  } else if(p === 'joongna' && price <= 20000){
+    ew.style.display = '';
+    ew.innerHTML = '<b>수수료 면제:</b> 상품 금액 2만원 이하라 중고나라 안심결제 수수료가 판매자·구매자 모두 0원입니다.';
+  } else {
+    ew.style.display = 'none';
+  }
+
+  // 플랫폼별 비교표
+  const rows = [
+    {key: 'daangn-direct', label: '당근 직거래'},
+    {key: 'daangn-safe', label: '당근 안심결제'},
+    {key: 'joongna', label: '중고나라 안심결제'},
+    {key: 'bunjang', label: '번개장터 (계좌 정산)'},
+    {key: 'bunjang-money', label: '번개장터 (번개머니 정산)'}
+  ];
+  let bestNet = -1, bestKey = '';
+  const data = rows.map(function(r){
+    let sf2, bf2, net2, tot2;
+    if(r.key === 'bunjang-money'){
+      sf2 = sellerFee('bunjang', price) - Math.floor(price * 0.025);
+      bf2 = 0;
+      net2 = bunjangMoneyNet(price, ship, shipBy);
+      tot2 = buyerTotal('bunjang', price, ship, shipBy);
+    } else {
+      sf2 = sellerFee(r.key, price);
+      bf2 = buyerFee(r.key, price);
+      net2 = sellerNet(r.key, price, ship, shipBy);
+      tot2 = buyerTotal(r.key, price, ship, shipBy);
+    }
+    if(net2 > bestNet){ bestNet = net2; bestKey = r.key; }
+    return {key: r.key, label: r.label, sf: sf2, bf: bf2, net: net2, tot: tot2};
+  });
+  let ch = '';
+  data.forEach(function(d){
+    ch += '<tr' + (d.key === bestKey ? ' class="best"' : '') + '><td>' + d.label + (d.key === bestKey ? ' ★' : '') + '</td><td class="num">' + fmt(d.sf) + '원</td><td class="num">' + fmt(d.net) + '원</td><td class="num">' + fmt(d.bf) + '원</td><td class="num">' + fmt(d.tot) + '원</td></tr>';
+  });
+  document.getElementById('compareBody').innerHTML = ch;
+  const bestLabel = data.find(function(d){ return d.key === bestKey; }).label;
+  document.getElementById('compareNote').textContent = '판매자 기준 가장 많이 남는 곳: ' + bestLabel + ' (' + fmt(bestNet) + '원). ★ 표시가 가장 많이 남는 플랫폼입니다.';
+
+  // 목표 실수령액 역산
+  if(targetNet > 0){
+    const rev = [
+      {label: '당근 직거래·안심결제', price: reversePrice('daangn-direct', targetNet)},
+      {label: '중고나라 안심결제', price: reversePrice('joongna', targetNet)},
+      {label: '번개장터 (계좌 정산)', price: reversePrice('bunjang', targetNet)},
+      {label: '번개장터 (번개머니 정산)', price: reversePriceBunjangMoney(targetNet)}
+    ];
+    let rh = '';
+    rev.forEach(function(r){
+      const pk = r.label.indexOf('당근') === 0 ? 'daangn-direct' : r.label.indexOf('중고나라') === 0 ? 'joongna' : 'bunjang';
+      let fee, netR;
+      if(r.label.indexOf('번개머니') >= 0){
+        fee = sellerFee('bunjang', r.price) - Math.floor(r.price * 0.025);
+        netR = bunjangMoneyNet(r.price, 0, 'buyer');
+      } else {
+        fee = sellerFee(pk, r.price);
+        netR = sellerNet(pk, r.price, 0, 'buyer');
+      }
+      rh += '<tr><td>' + r.label + '</td><td class="num">' + fmt(r.price) + '원</td><td class="num">' + fmt(fee) + '원</td><td class="num">' + fmt(netR) + '원</td></tr>';
+    });
+    document.getElementById('reverseBody').innerHTML = rh;
+  } else {
+    document.getElementById('reverseBody').innerHTML = '';
+  }
+}
+document.getElementById('calcBtn').addEventListener('click', calc);
+document.getElementById('price').addEventListener('input', function(){ formatInput(this); calc(); });
+document.getElementById('price').addEventListener('blur', function(){ formatInput(this); });
+document.getElementById('ship').addEventListener('input', function(){ formatInput(this); calc(); });
+document.getElementById('ship').addEventListener('blur', function(){ formatInput(this); });
+document.getElementById('cost').addEventListener('input', function(){ formatInput(this); calc(); });
+document.getElementById('cost').addEventListener('blur', function(){ formatInput(this); });
+document.getElementById('targetNet').addEventListener('input', function(){ formatInput(this); calc(); });
+document.getElementById('targetNet').addEventListener('blur', function(){ formatInput(this); });
+document.getElementById('mode').addEventListener('change', calc);
+document.getElementById('shipBy').addEventListener('change', calc);
+document.querySelectorAll('.quick button').forEach(function(b){ b.addEventListener('click', function(){
+  if(b.dataset.price){ document.getElementById('price').value = Number(b.dataset.price).toLocaleString('ko-KR'); }
+  if(b.dataset.ship !== undefined){ document.getElementById('ship').value = Number(b.dataset.ship).toLocaleString('ko-KR'); }
+  calc();
+});});
+// URL 파라미터 공유: ?price=100000&mode=bunjang&ship=3000
+(function(){
+  try{
+    const q = new URLSearchParams(location.search);
+    if(q.get('price')) document.getElementById('price').value = Number(q.get('price')).toLocaleString('ko-KR');
+    if(q.get('mode')) document.getElementById('mode').value = q.get('mode');
+    if(q.get('ship')) document.getElementById('ship').value = Number(q.get('ship')).toLocaleString('ko-KR');
+    if(q.get('shipBy')) document.getElementById('shipBy').value = q.get('shipBy');
+  }catch(e){}
+})();
+calc();
+</script>
+</body>
+</html>

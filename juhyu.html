@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>주휴수당 계산기 | 알바 주휴수당·월급 한 번에 (2026·2027년 최저임금 기준)</title>
+<meta name="description" content="시급과 근무시간을 넣으면 주휴수당, 주급, 월 환산 급여를 바로 계산합니다. 주 15시간 조건, 개근 여부, 연장근로 가산, 2026년 최저임금 10,320원과 2027년 10,700원 비교까지.">
+<meta name="naver-site-verification" content="b3bb3d50d66009fc574448fe3ae9400ff2d1ae4a" />
+<meta property="og:title" content="주휴수당 계산기 - 알바 주휴수당·월급 한 번에">
+<meta property="og:description" content="주 15시간 조건부터 개근 여부, 연장근로 가산, 2026·2027 최저임금 비교까지 확인하세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://marginfit-hysw.vercel.app/juhyu.html">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://marginfit-hysw.vercel.app/juhyu.html">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"주휴수당 계산기","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://marginfit-hysw.vercel.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "주휴수당 계산기",
+      "item": "https://marginfit-hysw.vercel.app/juhyu.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "주휴수당은 누가 받을 수 있나요?",
+      "acceptedAnswer": {
+        "text": "1주 소정근로시간이 15시간 이상이고, 그 주에 정해진 근무일을 모두 출근(개근)한 근로자라면 알바·계약직 구분 없이 주휴수당을 받습니다. 근로기준법 제18조 제3항은 4주 평균 1주 소정근로시간이 15시간 미만인 경우를 제외하고, 제55조와 시행령 제30조가 유급휴일과 개근 조건을 정합니다. 5인 미만 사업장에서도 주휴수당은 동일하게 적용됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "주휴수당은 어떻게 계산하나요?",
+      "acceptedAnswer": {
+        "text": "주휴시간은 1일 소정근로시간과 같습니다. 주 5일 근무 사업장이면 주 소정근로시간을 5로 나눈 시간(최대 8시간)이고, 주휴수당은 시급에 주휴시간을 곱한 금액입니다. 예를 들어 시급 10,320원, 주 20시간(하루 4시간×주 5일)이면 주휴시간 4시간, 1주 주휴수당 41,280원입니다. 주 40시간이면 주휴시간 8시간, 주휴수당 82,560원(2026년 기준)입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "주 15시간이 안 되면 주휴수당이 전혀 없나요?",
+      "acceptedAnswer": {
+        "text": "네, 1주 소정근로시간이 15시간 미만이면 주휴수당이 없습니다. 주 14시간과 15시간의 차이는 큽니다. 2026년 최저임금(10,320원) 기준으로 주 14시간이면 월 환산 급여가 약 629,520원, 주 15시간이면 주휴수당이 붙어 약 804,960원입니다. 한 달에 약 175,440원 차이입니다. 15시간 기준은 4주 평균으로 판단합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "결근한 주에는 주휴수당이 없나요?",
+      "acceptedAnswer": {
+        "text": "네, 주휴수당은 그 주에 정해진 근무일을 모두 출근했을 때만 생깁니다. 하루라도 결근하면 그 주의 주휴수당은 0원입니다. 다만 결근한 주가 있어도 다른 주는 개근하면 그 주의 주휴수당은 받을 수 있습니다. 이 계산기에서 결근 일수를 입력하면 이번 주 주휴수당과 주급이 어떻게 달라지는지 바로 볼 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "2027년 최저임금은 얼마인가요?",
+      "acceptedAnswer": {
+        "text": "2027년 최저임금은 시간급 10,700원입니다. 최저임금위원회 의결(2026년 7월 14일)을 거쳐 고용노동부가 2026년 8월 5일 고시했고, 2027년 1월 1일부터 적용됩니다. 2026년 10,320원보다 380원(3.7%) 올랐습니다. 주 40시간 기준 1주 주휴수당은 2026년 82,560원에서 2027년 85,600원으로, 월 환산 급여는 2,156,880원에서 2,236,300원으로 오릅니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "주 40시간을 넘게 일하면 주휴수당도 늘어나나요?",
+      "acceptedAnswer": {
+        "text": "아니요, 주휴수당은 최대 8시간분까지입니다. 주 40시간을 넘는 시간은 연장근로로, 통상임금의 50%를 가산해 받습니다. 이 계산기에서 주 연장근로시간을 입력하면 연장근로 가산수당이 주급과 월급에 따로 더해져 표시됩니다. 야간근로(22시~06시) 가산은 이 계산기에 넣지 않았으니, 야간 근무가 많다면 가산분을 따로 확인하세요."
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{color-scheme:light}html{color-scheme:light}button{color:#111827;font:inherit}input,select{color:#111827;background-color:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;color:#111827;background:#f8fafc;line-height:1.6}
+header{background:#0f172a;color:#fff;padding:24px 16px 0;text-align:center}
+header h1{margin:0 0 8px;font-size:26px;line-height:1.3}
+header p{margin:0 0 16px;color:#cbd5e1;font-size:15px;word-break:keep-all}
+nav{display:block;max-width:720px;margin:0 auto;padding:0 16px}
+.nav-top{display:flex;gap:0}
+.nav-top a{flex:1;padding:13px 8px;border:0;border-radius:0;background:#1e293b;color:#cbd5e1;font-size:16px;font-weight:700;cursor:pointer;text-decoration:none;text-align:center}
+.nav-top a.active{background:#fff;color:#111827}
+.nav-sub{display:flex;flex-wrap:wrap;gap:6px;overflow-x:auto;background:#fff;border-radius:0;padding:10px 12px;scrollbar-width:none}
+.nav-sub::-webkit-scrollbar{display:none}
+.nav-sub a{flex:0 0 auto;padding:8px 14px;border:1px solid #e5e7eb;border-radius:999px;color:#374151;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;background:#f9fafb}
+.nav-sub a.active{background:#2563eb;border-color:#2563eb;color:#fff}
+main{max-width:720px;margin:0 auto;padding:0 16px 48px}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:0 0 16px 16px;border-top:0;padding:20px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.card.plain{border-radius:16px;border-top:1px solid #e5e7eb;margin-top:16px}
+label{display:block;font-weight:700;margin:16px 0 6px;font-size:15px}
+input,select{width:100%;padding:13px 14px;border:1.5px solid #d1d5db;border-radius:10px;font-size:17px;background-color:#fff}
+input:focus,select:focus{outline:none;border-color:#2563eb}
+select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236b7280' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:12px 8px;padding-right:36px}
+.field-row{display:flex;align-items:center;gap:10px;margin:14px 0 6px}
+.field-row label{flex:0 0 auto;margin:0;font-size:15px;white-space:nowrap}
+.field-row select,.field-row input{flex:1;min-width:0;max-width:220px;margin-left:auto}
+.hint{font-size:13px;color:#6b7280;margin-top:6px}
+.quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.quick button{border:1px solid #d1d5db;background:#fff;color:#111827;border-radius:999px;padding:8px 13px;font-size:14px;cursor:pointer}
+.quick button:hover{border-color:#2563eb;color:#2563eb}
+.calc-btn{width:100%;margin-top:20px;padding:15px;background:#2563eb;color:#fff;border:0;border-radius:12px;font-size:18px;font-weight:800;cursor:pointer}
+.result{background:#eff6ff;border:1px solid #bfdbfe}
+.big{font-size:34px;font-weight:900;color:#1d4ed8;margin:4px 0}
+.big small{font-size:16px;color:#374151;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
+td,th{padding:9px 4px;border-bottom:1px solid #e5e7eb}
+td:last-child,th:last-child{text-align:right}
+th{font-size:13px;color:#6b7280;text-align:right}
+th:first-child,td:first-child{text-align:left}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tr.total td{font-size:17px;color:#1d4ed8}
+.note{font-size:13px;color:#6b7280;background:#f9fafb;border:1px solid #e5e7eb;border-radius:10px;padding:12px;margin-top:12px}
+.warn{font-size:14px;color:#92400e;background:#fef3c7;border:1px solid #fcd34d;border-radius:10px;padding:12px;margin-top:12px}
+.warn b{color:#92400e}
+h2{font-size:20px;margin:0 0 10px}
+h3{font-size:16px;margin:18px 0 6px}
+ul,ol{padding-left:20px}
+a{color:#2563eb}
+footer{text-align:center;color:#6b7280;font-size:13px;padding:24px 16px}
+footer a{margin:0 8px}
+.table-wrap{overflow-x:auto;margin-top:12px}
+.table-wrap table{min-width:560px}
+@media(max-width:480px){header h1{font-size:22px}.big{font-size:30px}.nav-top a{font-size:14px}.nav-sub a{font-size:13px;padding:7px 12px}.field-row label{font-size:14px}}
+@media(max-width:752px){nav{margin:0 -16px;max-width:none;padding:0}}</style>
+</head>
+<body>
+<header>
+<h1>주휴수당 계산기</h1>
+<p>시급·근무시간만 넣으면 주휴수당과 월급이 바로 · 2026년 최저임금 10,320원 · 2027년 10,700원</p>
+<nav>
+<div class="nav-top">
+<a href="/" class="active">계산기</a>
+<a href="/subsidies.html">생활</a>
+</div>
+<div class="nav-sub">
+<a href="/">연봉</a>
+<a href="/retirement.html">퇴직</a>
+<a href="/customs.html">해외직구비용 계산기</a>
+<a href="/loan.html">대출이자</a>
+<a href="/juhyu.html" class="active">주휴수당</a>
+<a href="/used.html">중고거래</a>
+</div>
+</nav>
+</header>
+<main>
+<div class="card">
+<label for="wage">시급</label>
+<input id="wage" type="text" inputmode="numeric" value="10,320">
+<div class="quick">
+<button type="button" data-wage="10320">2026 최저임금 10,320원</button>
+<button type="button" data-wage="10700">2027 최저임금 10,700원</button>
+</div>
+<p class="hint">2026년 최저임금은 시간급 10,320원(고용노동부 고시), 2027년은 10,700원으로 2027년 1월 1일부터 적용됩니다. 실제 받는 시급을 입력하세요.</p>
+
+<div class="field-row">
+<label for="dailyHours">하루 근무시간</label>
+<input id="dailyHours" type="number" inputmode="decimal" step="0.5" min="0.5" max="12" value="8">
+</div>
+<p class="hint">휴게시간(쉬는 시간)은 빼고, 실제로 일하기로 한 시간만 입력하세요. 30분은 0.5로 입력합니다.</p>
+
+<div class="field-row">
+<label for="daysPerWeek">주 근무일수</label>
+<select id="daysPerWeek">
+<option value="1">주 1일</option>
+<option value="2">주 2일</option>
+<option value="3">주 3일</option>
+<option value="4">주 4일</option>
+<option value="5" selected>주 5일</option>
+<option value="6">주 6일</option>
+<option value="7">주 7일</option>
+</select>
+</div>
+
+<div class="field-row">
+<label for="stdDays">사업장 통상 근무일</label>
+<select id="stdDays">
+<option value="5" selected>주 5일제</option>
+<option value="6">주 6일제</option>
+</select>
+</div>
+<p class="hint">주휴시간은 '1일 소정근로시간'입니다. 주 5일제 사업장이면 주 소정근로시간 ÷ 5, 주 6일제면 ÷ 6으로 계산합니다(최대 8시간).</p>
+
+<div class="field-row">
+<label for="absentDays">이번 주 결근 일수</label>
+<select id="absentDays">
+<option value="0" selected>없음 (개근)</option>
+<option value="1">1일 결근</option>
+<option value="2">2일 결근</option>
+<option value="3">3일 이상 결근</option>
+</select>
+</div>
+<p class="hint">결근한 주에는 주휴수당이 없습니다. 월 환산 급여는 개근한 달 기준이고, 결근한 주는 아래 '이번 주 주급'에서 따로 보여줍니다.</p>
+
+<div class="field-row">
+<label for="overtime">주 연장근로시간</label>
+<input id="overtime" type="number" inputmode="decimal" step="0.5" min="0" max="20" value="0">
+</div>
+<p class="hint">주 40시간을 넘게 일한 시간만 입력하세요. 연장근로는 통상임금의 50%를 가산해 받습니다(주 40시간 초과분). 야간근로(22시~06시) 가산은 이 계산기에 넣지 않았습니다.</p>
+
+<button class="calc-btn" id="calcBtn" type="button">주휴수당 계산하기</button>
+
+<div class="result" style="border-radius:12px;padding:14px;margin-top:16px">
+<h2>계산 결과</h2>
+<div>1주 주휴수당 (개근 기준)</div>
+<div class="big"><span id="weeklyHolidayPay">-</span> <small>원</small></div>
+<div id="payNote" style="color:#374151"></div>
+<table>
+<tr><td>주 소정근로시간</td><td class="num" id="weeklyHours">-</td></tr>
+<tr><td>주휴시간 (1일 소정근로시간)</td><td class="num" id="holidayHours">-</td></tr>
+<tr><td>주급 (근로분)</td><td class="num" id="weeklyWorkPay">-</td></tr>
+<tr><td>연장근로 가산수당 (1주)</td><td class="num" id="overtimePay">-</td></tr>
+<tr><td>이번 주 주급 (결근 반영)</td><td class="num" id="thisWeekPay">-</td></tr>
+<tr class="total"><td>월 환산 급여 (주휴 포함, 세전)</td><td class="num" id="monthlyPay">-</td></tr>
+<tr><td>연 환산 급여 (월 × 12, 세전)</td><td class="num" id="yearlyPay">-</td></tr>
+</table>
+<div class="warn" id="boundaryWarn" style="display:none"></div>
+<div class="warn" id="wageWarn" style="display:none"></div>
+<div class="note">계산 기준일: 2026-12-11 · 근로기준법 제18조·제55조, 같은 법 시행령 제30조·별표 2 기준. 모든 금액은 세금·4대보험 공제 전 세전 금액입니다. 월 환산 시간은 (주 소정근로시간 + 주휴시간) × 365 ÷ 7 ÷ 12를 반올림한 값에 시급을 곱한 것으로, 주 40시간이면 209시간이 됩니다. 실제 지급액은 근로계약서, 취업규칙, 결근·지각 처리 방식에 따라 달라질 수 있습니다.</div>
+</div>
+</div>
+
+<section class="card plain">
+<h2>2026년 vs 2027년 비교 <span style="font-size:14px;color:#6b7280">(지금 입력한 근무시간 기준)</span></h2>
+<p>같은 근무시간으로 최저임금이 바뀌면 주휴수당과 월급이 얼마나 달라지는지 보여줍니다.</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>구분</th><th class="num">2026년 (10,320원)</th><th class="num">2027년 (10,700원)</th><th class="num">차이</th></tr></thead>
+<tbody id="compareBody"></tbody>
+</table>
+</div>
+<p class="hint">2027년 최저임금은 2026년 8월 5일 고용노동부 고시, 2027년 1월 1일부터 적용됩니다.</p>
+</section>
+
+<section class="card plain">
+<h2>주 소정근로시간별 월급 표 <span style="font-size:14px;color:#6b7280">(지금 입력한 시급 기준, 세전)</span></h2>
+<p>주휴수당이 붙는 15시간부터 40시간까지, 근무시간을 늘리면 월급이 어떻게 달라지는지 한눈에 보여줍니다.</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>주 소정근로시간</th><th class="num">주휴시간</th><th class="num">1주 주휴수당</th><th class="num">월 환산 급여</th></tr></thead>
+<tbody id="hoursTableBody"></tbody>
+</table>
+</div>
+<p class="hint">주 5일제 기준(주휴시간 = 주 소정근로시간 ÷ 5, 최대 8시간)으로 계산한 표입니다. 주 15시간 미만이면 주휴수당이 없어 표에 넣지 않았습니다.</p>
+</section>
+
+<section class="card plain">
+<h2>주휴수당 계산법</h2>
+<ul>
+<li><b>받는 조건</b> — 1주 소정근로시간이 15시간 이상이고, 그 주에 정해진 근무일을 모두 출근(개근)했을 때 받습니다. 알바·계약직 구분 없이, 5인 미만 사업장에서도 동일하게 적용됩니다. 15시간 기준은 4주 평균으로 판단합니다.</li>
+<li><b>주휴시간</b> — 1일 소정근로시간과 같습니다. 주 5일제 사업장이면 주 소정근로시간 ÷ 5, 주 6일제면 ÷ 6으로 계산하고, 최대 8시간까지입니다. 주 20시간(주 5일)이면 4시간, 주 40시간이면 8시간입니다.</li>
+<li><b>1주 주휴수당</b> — 시급 × 주휴시간입니다. 원 미만은 버립니다.</li>
+<li><b>월 환산 급여</b> — (주 소정근로시간 + 주휴시간) × 365 ÷ 7 ÷ 12를 반올림한 월 유급시간에 시급을 곱합니다. 주 40시간이면 월 209시간이 되어, 2026년 최저임금 기준 월 2,156,880원, 2027년 기준 2,236,300원이 됩니다.</li>
+<li><b>연장근로</b> — 주 40시간을 넘는 시간은 통상임금의 50%를 가산해 받습니다. 주휴수당은 8시간분이 최대라, 40시간을 넘게 일해도 주휴수당은 늘지 않습니다.</li>
+</ul>
+</section>
+
+<section class="card plain">
+<h2>주 15시간 경계, 왜 중요할까?</h2>
+<p>주휴수당은 15시간에서 0원이냐 아니냐가 갈립니다. 2026년 최저임금(10,320원) 기준으로 주 14시간이면 월 환산 급여가 약 629,520원, 주 15시간이면 주휴수당이 붙어 약 804,960원입니다. <b>1시간 차이로 한 달에 약 175,440원</b>이 달라집니다.</p>
+<p>그래서 계약서상 주 소정근로시간이 14시간으로 적혀 있다면, 실제로 15시간 이상 일하게 했는지 꼭 확인하세요. 실제로 15시간 이상 일했다면 주휴수당을 받을 수 있습니다. 반대로 사장이 일부러 15시간을 안 채우려고 시간을 쪼개는 경우도 있으니, 계약서를 쓸 때부터 주 소정근로시간을 확인하는 것이 좋습니다.</p>
+<p>결근도 조심해야 합니다. 하루라도 결근하면 그 주의 주휴수당은 0원이 됩니다. 다만 결근한 주가 있어도 다른 주는 개근하면 그 주의 주휴수당은 받을 수 있습니다.</p>
+</section>
+
+<section class="card plain">
+<h2>자주 묻는 질문</h2>
+<h3>주휴수당은 누가 받을 수 있나요?</h3>
+<p>1주 소정근로시간이 15시간 이상이고, 그 주에 정해진 근무일을 모두 출근(개근)한 근로자라면 알바·계약직 구분 없이 주휴수당을 받습니다. 5인 미만 사업장에서도 동일하게 적용됩니다. 15시간 기준은 4주 평균으로 판단합니다.</p>
+<h3>주휴수당은 어떻게 계산하나요?</h3>
+<p>주휴시간은 1일 소정근로시간과 같습니다. 주 5일 근무 사업장이면 주 소정근로시간을 5로 나눈 시간(최대 8시간)이고, 주휴수당은 시급에 주휴시간을 곱한 금액입니다. 시급 10,320원, 주 20시간(하루 4시간×주 5일)이면 주휴시간 4시간, 1주 주휴수당 41,280원입니다.</p>
+<h3>주 15시간이 안 되면 주휴수당이 전혀 없나요?</h3>
+<p>네, 1주 소정근로시간이 15시간 미만이면 주휴수당이 없습니다. 2026년 최저임금 기준으로 주 14시간이면 월 약 629,520원, 주 15시간이면 주휴수당이 붙어 월 약 804,960원입니다. 한 달에 약 175,440원 차이입니다.</p>
+<h3>결근한 주에는 주휴수당이 없나요?</h3>
+<p>네, 주휴수당은 그 주에 정해진 근무일을 모두 출근했을 때만 생깁니다. 하루라도 결근하면 그 주의 주휴수당은 0원입니다. 이 계산기에서 결근 일수를 입력하면 이번 주 주휴수당과 주급이 어떻게 달라지는지 바로 볼 수 있습니다.</p>
+<h3>2027년 최저임금은 얼마인가요?</h3>
+<p>2027년 최저임금은 시간급 10,700원입니다. 2026년 8월 5일 고용노동부 고시, 2027년 1월 1일부터 적용됩니다. 2026년 10,320원보다 380원(3.7%) 올랐습니다. 주 40시간 기준 1주 주휴수당은 82,560원에서 85,600원으로, 월 환산 급여는 2,156,880원에서 2,236,300원으로 오릅니다.</p>
+<h3>주 40시간을 넘게 일하면 주휴수당도 늘어나나요?</h3>
+<p>아니요, 주휴수당은 최대 8시간분까지입니다. 주 40시간을 넘는 시간은 연장근로로, 통상임금의 50%를 가산해 받습니다. 야간근로(22시~06시) 가산은 이 계산기에 넣지 않았으니, 야간 근무가 많다면 가산분을 따로 확인하세요.</p>
+<p><a href="/about.html">사이트 소개</a> · <a href="/privacy.html">개인정보처리방침</a> · <a href="/">연봉 실수령액 계산기</a> · <a href="/retirement.html">퇴직금·실업급여 계산기</a></p>
+</section>
+</main>
+<footer>© 2026 연봉 실수령액 계산기 · 계산 결과는 추정치입니다.<br><a href="/">연봉 실수령액</a> · <a href="/retirement.html">퇴직금·실업급여</a> · <a href="/customs.html">해외직구 총비용</a> · <a href="/loan.html">대출이자</a> · <a href="/juhyu.html">주휴수당</a> · <a href="/used.html">중고거래</a> · <a href="/subsidies.html">정부지원금</a> · <a href="/license.html">자격증 일정</a> · <a href="/about.html">사이트 소개</a> · <a href="/privacy.html">개인정보처리방침</a></footer>
+<script>
+const fmt = n => Math.round(n).toLocaleString('ko-KR');
+const parseNum = s => Number(String(s||'').replace(/[^0-9]/g,'')) || 0;
+const MIN_WAGE = {2026: 10320, 2027: 10700};
+const WEEKS_PER_MONTH = 365/7/12; // 약 4.345주
+function formatInput(el){
+  const v = parseNum(el.value);
+  el.value = v ? v.toLocaleString('ko-KR') : '';
+}
+// 주휴시간: 1일 소정근로시간 = 주 소정근로시간 / 사업장 통상 근무일(5 또는 6), 최대 8시간
+function holidayHours(weeklyH, stdDays){
+  return Math.min(weeklyH / stdDays, 8);
+}
+// 월 유급시간: (주 소정근로시간 + 주휴시간) x 365/7/12, 반올림 (주 40시간이면 209시간)
+function monthlyPaidHours(weeklyH, holH){
+  return Math.round((weeklyH + holH) * WEEKS_PER_MONTH);
+}
+function calc(){
+  const wage = parseNum(document.getElementById('wage').value);
+  const dailyH = Number(document.getElementById('dailyHours').value) || 0;
+  const days = Number(document.getElementById('daysPerWeek').value);
+  const stdDays = Number(document.getElementById('stdDays').value);
+  const absent = Number(document.getElementById('absentDays').value);
+  const ot = Number(document.getElementById('overtime').value) || 0;
+  if(!wage || wage <= 0 || dailyH <= 0){ return; }
+  const weeklyH = dailyH * days;
+  const eligible = weeklyH >= 15;
+  const holH = eligible ? holidayHours(weeklyH, stdDays) : 0;
+  const holPay = Math.floor(wage * holH); // 원 미만 버림
+  const workPay = wage * weeklyH;
+  const otPay = Math.floor(wage * ot * 0.5); // 연장근로 가산 50%
+  // 이번 주 주급: 결근이 있으면 그 주 주휴수당 0원. 결근일만큼 근로분도 줄어든다고 가정하지 않고, 주휴수당만 0원으로 표시(근로분은 실제 일한 시간 기준이라 별도).
+  const thisWeekHolPay = absent > 0 ? 0 : holPay;
+  const thisWeekPay = workPay + thisWeekHolPay + otPay;
+  const monthlyH = monthlyPaidHours(weeklyH, holH);
+  const monthlyPay = wage * monthlyH + Math.round(otPay * WEEKS_PER_MONTH);
+  const yearlyPay = monthlyPay * 12;
+
+  document.getElementById('weeklyHolidayPay').textContent = fmt(holPay);
+  document.getElementById('weeklyHours').textContent = weeklyH.toLocaleString('ko-KR') + '시간';
+  document.getElementById('holidayHours').textContent = eligible ? holH.toFixed(1).replace(/\.0$/,'') + '시간' : '0시간 (주 15시간 미만)';
+  document.getElementById('weeklyWorkPay').textContent = fmt(workPay) + '원';
+  document.getElementById('overtimePay').textContent = ot > 0 ? fmt(otPay) + '원' : '0원';
+  document.getElementById('thisWeekPay').textContent = fmt(thisWeekPay) + '원' + (absent > 0 ? ' (결근으로 주휴수당 0원)' : '');
+  document.getElementById('monthlyPay').textContent = fmt(monthlyPay) + '원';
+  document.getElementById('yearlyPay').textContent = fmt(yearlyPay) + '원';
+  let note = '시급 ' + fmt(wage) + '원 · 주 ' + weeklyH + '시간(하루 ' + dailyH + '시간 × 주 ' + days + '일) · 월 유급시간 ' + monthlyH + '시간';
+  if(!eligible) note += ' · 주 15시간 미만이라 주휴수당이 없습니다';
+  if(absent > 0) note += ' · 이번 주는 결근 ' + absent + '일이라 주휴수당이 0원입니다';
+  document.getElementById('payNote').textContent = note;
+
+  // 15시간 경계 안내
+  const bw = document.getElementById('boundaryWarn');
+  if(!eligible && weeklyH > 0){
+    const need = 15 - weeklyH;
+    const hol15 = holidayHours(15, stdDays);
+    const holPay15 = Math.floor(wage * hol15);
+    const monthly15 = wage * monthlyPaidHours(15, hol15) + Math.round(otPay * WEEKS_PER_MONTH);
+    const gain = monthly15 - monthlyPay;
+    bw.style.display = '';
+    bw.innerHTML = '<b>주 15시간까지 ' + need + '시간만 더 일하면 주휴수당이 생깁니다.</b> 주 15시간이 되면 1주 주휴수당 ' + fmt(holPay15) + '원, 월 환산 급여는 ' + fmt(monthly15) + '원으로 약 ' + fmt(gain) + '원 늘어납니다.';
+  } else if(eligible && weeklyH < 16){
+    bw.style.display = '';
+    bw.innerHTML = '<b>주 15시간 경계에 있습니다.</b> 1시간만 줄어도 주휴수당이 사라져 월 환산 급여가 크게 줄어듭니다. 계약서상 주 소정근로시간을 꼭 확인하세요.';
+  } else {
+    bw.style.display = 'none';
+  }
+
+  // 최저임금 미달 경고
+  const ww = document.getElementById('wageWarn');
+  const minNow = wage < MIN_WAGE[2026];
+  if(minNow){
+    ww.style.display = '';
+    ww.innerHTML = '<b>입력한 시급이 2026년 최저임금(10,320원)보다 낮습니다.</b> 2026년 최저임금 미만의 시급은 최저임금법 위반 소지가 있습니다. 2027년부터는 10,700원이 적용됩니다.';
+  } else {
+    ww.style.display = 'none';
+  }
+
+  // 2026 vs 2027 비교표
+  const rows = [
+    ['1주 주휴수당', Math.floor(MIN_WAGE[2026]*holH), Math.floor(MIN_WAGE[2027]*holH)],
+    ['월 환산 급여 (세전)', MIN_WAGE[2026]*monthlyH, MIN_WAGE[2027]*monthlyH]
+  ];
+  let ch = '';
+  rows.forEach(function(r){
+    ch += '<tr><td>'+r[0]+'</td><td class="num">'+fmt(r[1])+'원</td><td class="num">'+fmt(r[2])+'원</td><td class="num">+'+fmt(r[2]-r[1])+'원</td></tr>';
+  });
+  document.getElementById('compareBody').innerHTML = ch;
+
+  // 주 소정근로시간별 표 (15~40시간, 주 5일제 기준)
+  let th = '';
+  [15,20,25,30,35,40].forEach(function(h){
+    const hh = holidayHours(h, 5);
+    const hp = Math.floor(wage * hh);
+    const mp = wage * monthlyPaidHours(h, hh);
+    th += '<tr><td>'+h+'시간</td><td class="num">'+hh.toFixed(1).replace(/\.0$/,'')+'시간</td><td class="num">'+fmt(hp)+'원</td><td class="num">'+fmt(mp)+'원</td></tr>';
+  });
+  document.getElementById('hoursTableBody').innerHTML = th;
+}
+document.getElementById('calcBtn').addEventListener('click', calc);
+document.getElementById('wage').addEventListener('input', function(){ formatInput(this); calc(); });
+document.getElementById('wage').addEventListener('blur', function(){ formatInput(this); });
+document.getElementById('dailyHours').addEventListener('input', calc);
+document.getElementById('daysPerWeek').addEventListener('change', calc);
+document.getElementById('stdDays').addEventListener('change', calc);
+document.getElementById('absentDays').addEventListener('change', calc);
+document.getElementById('overtime').addEventListener('input', calc);
+document.querySelectorAll('.quick button').forEach(function(b){ b.addEventListener('click', function(){
+  document.getElementById('wage').value = Number(b.dataset.wage).toLocaleString('ko-KR'); calc();
+});});
+// URL 파라미터 공유: ?wage=12000&hours=6&days=3
+(function(){
+  try{
+    const q = new URLSearchParams(location.search);
+    if(q.get('wage')) document.getElementById('wage').value = Number(q.get('wage')).toLocaleString('ko-KR');
+    if(q.get('hours')) document.getElementById('dailyHours').value = q.get('hours');
+    if(q.get('days')) document.getElementById('daysPerWeek').value = q.get('days');
+  }catch(e){}
+})();
+calc();
+</script>
+</body>
+</html>
