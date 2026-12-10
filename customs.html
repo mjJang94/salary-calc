@@ -11,8 +11,13 @@
 <meta property="og:description" content="일본 직구 총비용을 엔화 그대로 계산하세요. 면세 한도 150달러, 관세, 부가세, 총 결제액을 한 번에 보여줍니다.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://marginfit-hysw.vercel.app/customs.html">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://marginfit-hysw.vercel.app/customs.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:image" content="https://marginfit-hysw.vercel.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://marginfit-hysw.vercel.app/og-image.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"해외직구 총비용 계산기","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}
 </script>
@@ -62,7 +67,7 @@
       "name": "환율은 왜 직접 입력하나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "환율은 매일 바뀌고, 카드사 결제 환율과 관세청 과세환율도 다릅니다. 이 계산기는 입력한 환율로 총 결제액을 추정합니다."
+        "text": "환율은 매일 바뀌고, 카드사 결제 환율과 관세청 과세환율도 다릅니다. 이 계산기는 입력한 환율로 총 결제액을 추정합니다. 기본 환율은 매일 아침 자동 갱신됩니다."
       }
     },
     {
@@ -174,13 +179,13 @@ footer a{margin:0 8px}
 
 <div id="jpyRateRow">
 <label for="jpyRate">엔화 환율 (1엔 = ?원)</label>
-<input id="jpyRate" type="number" inputmode="decimal" step="0.01" min="0" value="8.20">
-<p class="hint">기본값 8.20원입니다. 실제 결제 환율로 바꿔 입력하세요.</p>
+<input id="jpyRate" type="number" inputmode="decimal" step="0.01" min="0" value="8.19">
+<p class="hint">기본값 8.19원입니다. 실제 결제 환율로 바꿔 입력하세요.</p>
 </div>
 
 <label for="usdRate">달러 환율 (1달러 = ?원)</label>
-<input id="usdRate" type="text" inputmode="numeric" value="1,470">
-<p class="hint">기본값 1,470원입니다. 달러로 입력하면 물품가격 계산에, 엔화로 입력하면 면세 한도(달러) 판단에 씁니다. 과세환율은 관세청 주간 고시 환율과 다를 수 있습니다.</p>
+<input id="usdRate" type="text" inputmode="numeric" value="1,319">
+<p class="hint">기본값 1,319원입니다. 달러로 입력하면 물품가격 계산에, 엔화로 입력하면 면세 한도(달러) 판단에 씁니다. 과세환율은 관세청 주간 고시 환율과 다를 수 있습니다.</p>
 
 <label for="category">품목</label>
 <select id="category">
@@ -227,7 +232,7 @@ footer a{margin:0 8px}
 </table>
 <button class="share" id="shareBtn" type="button">결과 링크 복사하기</button>
 <div class="warn"><b>합산과세 주의:</b> 같은 날 같은 판매자에게서 여러 건을 나눠 사도, 합쳐서 면세 한도를 넘으면 합산 과세될 수 있습니다. 나눠 산다고 무조건 면세되는 것은 아닙니다.</div>
-<div class="note">계산 기준일: 2026-12-10. 과세가격 = 물품가격(원화) + 국제배송비 + 보험료. 관세 = 과세가격 × 품목 관세율 (10원 미만 절사). 부가가치세 = (과세가격 + 관세) × 10%. 총 세액이 10,000원 미만이면 0원입니다. 품목분류, 원산지, FTA, 신고일 환율에 따라 실제 세액이 달라질 수 있습니다. 정확한 세액은 관세청 예상세액 조회로 확인하세요.</div>
+<div class="note">계산 기준일: 2026-12-11. 과세가격 = 물품가격(원화) + 국제배송비 + 보험료. 관세 = 과세가격 × 품목 관세율 (10원 미만 절사). 부가가치세 = (과세가격 + 관세) × 10%. 총 세액이 10,000원 미만이면 0원입니다. 품목분류, 원산지, FTA, 신고일 환율에 따라 실제 세액이 달라질 수 있습니다. 정확한 세액은 관세청 예상세액 조회로 확인하세요.</div>
 </div>
 
 <section class="card plain">
@@ -258,7 +263,7 @@ footer a{margin:0 8px}
 <h3>나눠 사면 면세되나요?</h3>
 <p>반드시 그렇지는 않습니다. 같은 날 같은 판매자에게서 여러 건을 사면 합산 과세될 수 있습니다. 합친 물품가격이 면세 한도를 넘으면 세금이 붙습니다. 판매자와 날짜를 나눠도, 통관 시점에 합산되는 경우가 있으니 주의하세요.</p>
 <h3>환율은 왜 직접 입력하나요?</h3>
-<p>환율은 매일 바뀌고, 카드사 결제 환율과 관세청 과세환율도 다릅니다. 이 계산기는 입력한 환율로 총 결제액을 추정합니다. 실제 세액은 신고일 기준 관세청 주간 고시 과세환율로 다시 계산될 수 있습니다.</p>
+<p>환율은 매일 바뀌고, 카드사 결제 환율과 관세청 과세환율도 다릅니다. 이 계산기는 입력한 환율로 총 결제액을 추정합니다. 기본 환율은 매일 아침 자동 갱신됩니다. 실제 세액은 신고일 기준 관세청 주간 고시 과세환율로 다시 계산될 수 있습니다.</p>
 <h3>면세 한도는 물품가격만 보나요?</h3>
 <p>네. 면세 여부 판단은 물품가격만으로 합니다. 국제배송비는 한도 판단에 들어가지 않지만, 한도를 넘으면 과세가격에는 배송비와 보험료가 포함됩니다.</p>
 <p><a href="/">연봉 실수령액 계산기</a> · <a href="/retirement.html">퇴직금·실업급여 계산기</a> · <a href="/about.html">사이트 소개</a> · <a href="/privacy.html">개인정보처리방침</a></p>
@@ -293,8 +298,8 @@ function calc(){
   const origin = document.getElementById('origin').value;
   const currency = document.getElementById('currency').value;
   const price = parseNum(document.getElementById('price').value);
-  const jpyRate = parseRate(document.getElementById('jpyRate').value) || 8.20;
-  const usdRate = parseRate(document.getElementById('usdRate').value) || 1470;
+  const jpyRate = parseRate(document.getElementById('jpyRate').value) || 8.19;
+  const usdRate = parseRate(document.getElementById('usdRate').value) || 1319;
   const shipping = parseNum(document.getElementById('shipping').value);
   const insurance = parseNum(document.getElementById('insurance').value);
   const agent = parseNum(document.getElementById('agent').value);
