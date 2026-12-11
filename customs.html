@@ -93,7 +93,7 @@
 :root{color-scheme:light}html{color-scheme:light}button{color:#111827;font:inherit}input,select{color:#111827;background-color:#fff}
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;color:#111827;background:#f8fafc;line-height:1.6}
 header{background:#0f172a;color:#fff;padding:24px 16px 0;text-align:center}
-header h1{margin:0 0 8px;font-size:26px;line-height:1.3}
+header h1{margin:0 0 8px;font-size:26px;line-height:1.3}.brand{display:inline-block;color:#94a3b8;font-size:14px;font-weight:700;text-decoration:none;margin-bottom:6px}.brand:hover{color:#fff}.crumb{font-size:13px;color:#6b7280;margin:16px 0 0}.crumb a{color:#2563eb;text-decoration:none}
 header p{margin:0 0 16px;color:#cbd5e1;font-size:15px;word-break:keep-all}
 nav{display:block;max-width:720px;margin:0 auto;padding:0 16px}
 .nav-top{display:flex;gap:0}
@@ -144,16 +144,17 @@ footer a{margin:0 8px}
 </head>
 <body>
 <header>
+<a class="brand" href="/">⌂ 생활계산기</a>
 <h1>해외직구 관세 계산기 | 일본 직구 총비용·관부가세 한 번에 (2026년 기준)</h1>
 <p>물품가격을 엔화나 달러로 입력하면 면세 한도 150달러, 관세, 부가세, 총 결제액을 한 번에 보여줍니다 · 2026년 기준</p>
 <nav>
 <div class="nav-top">
-<a href="/">전체</a>
 <a href="/salary" class="active">계산기</a>
 <a href="/subsidies">생활</a>
 </div>
 <div class="nav-sub">
 <a href="/salary">연봉</a>
+<a href="/monthly">월급</a>
 <a href="/retirement">퇴직</a>
 <a href="/customs" class="active">해외직구비용 계산기</a>
 <a href="/loan">대출이자</a>
@@ -163,6 +164,7 @@ footer a{margin:0 8px}
 </nav>
 </header>
 <main>
+<p class="crumb"><a href="/">홈</a> › <a href="/salary">계산기</a> › 해외직구 총비용 계산기</p>
 <div class="card">
 <label for="origin">발송 국가 / 방식</label>
 <select id="origin">
@@ -191,13 +193,13 @@ footer a{margin:0 8px}
 
 <div id="jpyRateRow">
 <label for="jpyRate">엔화 환율 (1엔 = ?원)</label>
-<input id="jpyRate" type="number" inputmode="decimal" step="0.01" min="0" value="8.19">
-<p class="hint">기본값 8.19원입니다. 실제 결제 환율로 바꿔 입력하세요.</p>
+<input id="jpyRate" type="number" inputmode="decimal" step="0.01" min="0" value="8.21">
+<p class="hint">기본값 8.21원입니다. 실제 결제 환율로 바꿔 입력하세요.</p>
 </div>
 
 <label for="usdRate">달러 환율 (1달러 = ?원)</label>
-<input id="usdRate" type="text" inputmode="numeric" value="1,319">
-<p class="hint">기본값 1,319원입니다. 달러로 입력하면 물품가격 계산에, 엔화로 입력하면 면세 한도(달러) 판단에 씁니다. 과세환율은 관세청 주간 고시 환율과 다를 수 있습니다.</p>
+<input id="usdRate" type="text" inputmode="numeric" value="1,326">
+<p class="hint">기본값 1,326원입니다. 달러로 입력하면 물품가격 계산에, 엔화로 입력하면 면세 한도(달러) 판단에 씁니다. 과세환율은 관세청 주간 고시 환율과 다를 수 있습니다.</p>
 
 <label for="category">품목</label>
 <select id="category">
@@ -244,7 +246,7 @@ footer a{margin:0 8px}
 </table>
 <button class="share" id="shareBtn" type="button">결과 링크 복사하기</button>
 <div class="warn"><b>합산과세 주의:</b> 같은 날 같은 판매자에게서 여러 건을 나눠 사도, 합쳐서 면세 한도를 넘으면 합산 과세될 수 있습니다. 나눠 산다고 무조건 면세되는 것은 아닙니다.</div>
-<div class="note">계산 기준일: 2026-12-11. 과세가격 = 물품가격(원화) + 국제배송비 + 보험료. 관세 = 과세가격 × 품목 관세율 (10원 미만 절사). 부가가치세 = (과세가격 + 관세) × 10%. 총 세액이 10,000원 미만이면 0원입니다. 품목분류, 원산지, FTA, 신고일 환율에 따라 실제 세액이 달라질 수 있습니다. 정확한 세액은 관세청 예상세액 조회로 확인하세요.</div>
+<div class="note">계산 기준일: 2026년 12월 11일. 과세가격 = 물품가격(원화) + 국제배송비 + 보험료. 관세 = 과세가격 × 품목 관세율 (10원 미만 절사). 부가가치세 = (과세가격 + 관세) × 10%. 총 세액이 10,000원 미만이면 0원입니다. 품목분류, 원산지, FTA, 신고일 환율에 따라 실제 세액이 달라질 수 있습니다. 정확한 세액은 관세청 예상세액 조회로 확인하세요.</div>
 </div>
 
 <div class="ad-slot"><!-- AdSense 승인 후 여기에 광고 코드를 넣습니다 --></div>
@@ -257,7 +259,7 @@ footer a{margin:0 8px}
 <li><b>합산과세 경고:</b> 나눠 사기 전에 같은 날 같은 판매자 여러 건은 합산 과세될 수 있다는 점을 결과 바로 아래에 표시합니다.</li>
 <li><b>총 결제액까지:</b> 관세·부가세만 보여주는 계산기와 달리, 물품가격 + 배송비 + 보험료 + 대행 수수료 + 세액을 합친 총 결제액을 보여줍니다.</li>
 </ul>
-<h3>품목별 관세율 (2026-12-10 기준)</h3>
+<h3>품목별 관세율 (2026년 12월 10일 기준)</h3>
 <table>
 <tr><td>의류</td><td class="num">13%</td></tr>
 <tr><td>신발</td><td class="num">13%</td></tr>
@@ -284,7 +286,7 @@ footer a{margin:0 8px}
 </section>
 <div class="ad-slot"><!-- AdSense 승인 후 여기에 광고 코드를 넣습니다 --></div>
 </main>
-<footer>© 2026 해외직구 총비용 계산기 · 계산 결과는 추정치입니다.<br><a href="/salary">연봉 실수령액</a> · <a href="/retirement">퇴직금·실업급여</a> · <a href="/customs">해외직구 총비용</a> · <a href="/loan">대출이자</a> · <a href="/juhyu">주휴수당</a> · <a href="/used">중고거래</a> · <a href="/subsidies">정부지원금</a> · <a href="/license">자격증 일정</a> · <a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a></footer>
+<footer>© 2026 해외직구 총비용 계산기 · 계산 결과는 추정치입니다.<br><a href="/salary">연봉 실수령액</a> · <a href="/monthly">월급 실수령액</a> · <a href="/retirement">퇴직금·실업급여</a> · <a href="/customs">해외직구 총비용</a> · <a href="/loan">대출이자</a> · <a href="/juhyu">주휴수당</a> · <a href="/used">중고거래</a> · <a href="/subsidies">정부지원금</a> · <a href="/license">자격증 일정</a> · <a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a></footer>
 <script>
 const RATES = {clothing:0.13, shoes:0.13, bag:0.08, cosmetics:0.065, electronics:0, food:0.08, other:0.08};
 const CAT_LABEL = {clothing:'의류 13%', shoes:'신발 13%', bag:'가방 8%', cosmetics:'화장품 6.5%', electronics:'전자제품 0%', food:'식품·건강기능식품 8%', other:'기타 8%'};
@@ -313,8 +315,8 @@ function calc(){
   const origin = document.getElementById('origin').value;
   const currency = document.getElementById('currency').value;
   const price = parseNum(document.getElementById('price').value);
-  const jpyRate = parseRate(document.getElementById('jpyRate').value) || 8.19;
-  const usdRate = parseRate(document.getElementById('usdRate').value) || 1319;
+  const jpyRate = parseRate(document.getElementById('jpyRate').value) || 8.21;
+  const usdRate = parseRate(document.getElementById('usdRate').value) || 1326;
   const shipping = parseNum(document.getElementById('shipping').value);
   const insurance = parseNum(document.getElementById('insurance').value);
   const agent = parseNum(document.getElementById('agent').value);

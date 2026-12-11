@@ -7,39 +7,39 @@
    "rounds": [
     {
      "seq": 1,
-     "docReg": "1.12~1.15",
-     "docRegExtra": "1.24~1.25",
-     "docExam": "1.30~3.3",
-     "docPass": "3.11",
-     "pracReg": "3.23~4.13",
+     "docReg": "1월 12일~1월 15일",
+     "docRegExtra": "1월 24일~1월 25일",
+     "docExam": "1월 30일~3월 3일",
+     "docPass": "3월 11일",
+     "pracReg": "3월 23일~4월 13일",
      "pracRegExtra": "",
-     "pracExam": "4.18~5.6",
-     "pracPass": "6.5",
-     "pracPass2": "6.12"
+     "pracExam": "4월 18일~5월 6일",
+     "pracPass": "6월 5일",
+     "pracPass2": "6월 12일"
     },
     {
      "seq": 2,
-     "docReg": "4.20~4.23",
-     "docRegExtra": "5.3~5.4",
-     "docExam": "5.9~5.29",
-     "docPass": "6.10",
-     "pracReg": "6.22~7.13",
+     "docReg": "4월 20일~4월 23일",
+     "docRegExtra": "5월 3일~5월 4일",
+     "docExam": "5월 9일~5월 29일",
+     "docPass": "6월 10일",
+     "pracReg": "6월 22일~7월 13일",
      "pracRegExtra": "",
-     "pracExam": "7.18~8.5",
-     "pracPass": "9.4",
-     "pracPass2": "9.11"
+     "pracExam": "7월 18일~8월 5일",
+     "pracPass": "9월 4일",
+     "pracPass2": "9월 11일"
     },
     {
      "seq": 3,
-     "docReg": "7.20~7.23",
-     "docRegExtra": "8.1~8.2",
-     "docExam": "8.7~9.1",
-     "docPass": "9.9",
-     "pracReg": "9.21~10.19",
+     "docReg": "7월 20일~7월 23일",
+     "docRegExtra": "8월 1일~8월 2일",
+     "docExam": "8월 7일~9월 1일",
+     "docPass": "9월 9일",
+     "pracReg": "9월 21일~10월 19일",
      "pracRegExtra": "",
-     "pracExam": "10.24~11.15",
-     "pracPass": "12.11",
-     "pracPass2": "12.18"
+     "pracExam": "10월 24일~11월 15일",
+     "pracPass": "12월 11일",
+     "pracPass2": "12월 18일"
     }
    ]
   },
@@ -48,27 +48,27 @@
    "rounds": [
     {
      "seq": 79,
-     "docReg": "1.6~1.9",
-     "docRegExtra": "1.18~1.19",
-     "docExam": "1.24",
-     "docPass": "1.30",
-     "pracReg": "2.2~3.9",
+     "docReg": "1월 6일~1월 9일",
+     "docRegExtra": "1월 18일~1월 19일",
+     "docExam": "1월 24일",
+     "docPass": "1월 30일",
+     "pracReg": "2월 2일~3월 9일",
      "pracRegExtra": "",
-     "pracExam": "3.14~4.1",
-     "pracPass": "4.10",
-     "pracPass2": "4.17"
+     "pracExam": "3월 14일~4월 1일",
+     "pracPass": "4월 10일",
+     "pracPass2": "4월 17일"
     },
     {
      "seq": 80,
-     "docReg": "6.8~6.11",
-     "docRegExtra": "6.21~6.22",
-     "docExam": "6.27",
-     "docPass": "7.15",
-     "pracReg": "7.27~8.24",
+     "docReg": "6월 8일~6월 11일",
+     "docRegExtra": "6월 21일~6월 22일",
+     "docExam": "6월 27일",
+     "docPass": "7월 15일",
+     "pracReg": "7월 27일~8월 24일",
      "pracRegExtra": "",
-     "pracExam": "8.29~9.16",
-     "pracPass": "10.2",
-     "pracPass2": "10.8"
+     "pracExam": "8월 29일~9월 16일",
+     "pracPass": "10월 2일",
+     "pracPass2": "10월 8일"
     }
    ]
   },
@@ -77,36 +77,36 @@
    "rounds": [
     {
      "seq": 138,
-     "docReg": "1.6~1.9",
-     "docRegExtra": "2.1~2.2",
-     "docExam": "2.7",
-     "docPass": "3.25",
-     "pracReg": "3.3~4.27",
+     "docReg": "1월 6일~1월 9일",
+     "docRegExtra": "2월 1일~2월 2일",
+     "docExam": "2월 7일",
+     "docPass": "3월 25일",
+     "pracReg": "3월 3일~4월 27일",
      "pracRegExtra": "",
-     "pracExam": "5.2~5.16",
-     "pracPass": "5.29"
+     "pracExam": "5월 2일~5월 16일",
+     "pracPass": "5월 29일"
     },
     {
      "seq": 139,
-     "docReg": "4.13~4.16",
-     "docRegExtra": "5.10~5.11",
-     "docExam": "5.16",
-     "docPass": "6.24",
-     "pracReg": "6.8~7.27",
+     "docReg": "4월 13일~4월 16일",
+     "docRegExtra": "5월 10일~5월 11일",
+     "docExam": "5월 16일",
+     "docPass": "6월 24일",
+     "pracReg": "6월 8일~7월 27일",
      "pracRegExtra": "",
-     "pracExam": "8.1~8.15",
-     "pracPass": "8.28"
+     "pracExam": "8월 1일~8월 15일",
+     "pracPass": "8월 28일"
     },
     {
      "seq": 140,
-     "docReg": "7.13~7.16",
-     "docRegExtra": "8.16~8.17",
-     "docExam": "8.22",
-     "docPass": "10.7",
-     "pracReg": "8.31~11.9",
+     "docReg": "7월 13일~7월 16일",
+     "docRegExtra": "8월 16일~8월 17일",
+     "docExam": "8월 22일",
+     "docPass": "10월 7일",
+     "pracReg": "8월 31일~11월 9일",
      "pracRegExtra": "",
-     "pracExam": "11.14~11.28",
-     "pracPass": "12.11"
+     "pracExam": "11월 14일~11월 28일",
+     "pracPass": "12월 11일"
     }
    ]
   },
@@ -115,51 +115,51 @@
    "rounds": [
     {
      "seq": 1,
-     "docReg": "1.6~1.9",
-     "docRegExtra": "1.14~1.15",
-     "docExam": "1.20~1.24",
-     "docPass": "1.30",
-     "pracReg": "2.2~3.9",
+     "docReg": "1월 6일~1월 9일",
+     "docRegExtra": "1월 14일~1월 15일",
+     "docExam": "1월 20일~1월 24일",
+     "docPass": "1월 30일",
+     "pracReg": "2월 2일~3월 9일",
      "pracRegExtra": "",
-     "pracExam": "3.14~4.5",
-     "pracPass": "4.10",
-     "pracPass2": "4.17"
+     "pracExam": "3월 14일~4월 5일",
+     "pracPass": "4월 10일",
+     "pracPass2": "4월 17일"
     },
     {
      "seq": 2,
-     "docReg": "3.16~3.20",
-     "docRegExtra": "3.29~3.30",
-     "docExam": "4.4~4.9",
-     "docPass": "4.22",
-     "pracReg": "4.27~5.25",
+     "docReg": "3월 16일~3월 20일",
+     "docRegExtra": "3월 29일~3월 30일",
+     "docExam": "4월 4일~4월 9일",
+     "docPass": "4월 22일",
+     "pracReg": "4월 27일~5월 25일",
      "pracRegExtra": "",
-     "pracExam": "5.30~6.14",
-     "pracPass": "6.26",
-     "pracPass2": "7.3"
+     "pracExam": "5월 30일~6월 14일",
+     "pracPass": "6월 26일",
+     "pracPass2": "7월 3일"
     },
     {
      "seq": 3,
-     "docReg": "6.8~6.11",
-     "docRegExtra": "6.21~6.22",
-     "docExam": "6.27~7.2",
-     "docPass": "7.15",
-     "pracReg": "7.27~8.24",
+     "docReg": "6월 8일~6월 11일",
+     "docRegExtra": "6월 21일~6월 22일",
+     "docExam": "6월 27일~7월 2일",
+     "docPass": "7월 15일",
+     "pracReg": "7월 27일~8월 24일",
      "pracRegExtra": "",
-     "pracExam": "8.29~9.16",
-     "pracPass": "10.2",
-     "pracPass2": "10.8"
+     "pracExam": "8월 29일~9월 16일",
+     "pracPass": "10월 2일",
+     "pracPass2": "10월 8일"
     },
     {
      "seq": 4,
-     "docReg": "8.24~8.27",
-     "docRegExtra": "9.10~9.11",
-     "docExam": "9.16~9.21",
-     "docPass": "10.7",
-     "pracReg": "10.12~11.9",
+     "docReg": "8월 24일~8월 27일",
+     "docRegExtra": "9월 10일~9월 11일",
+     "docExam": "9월 16일~9월 21일",
+     "docPass": "10월 7일",
+     "pracReg": "10월 12일~11월 9일",
      "pracRegExtra": "",
-     "pracExam": "11.14~12.5",
-     "pracPass": "12.11",
-     "pracPass2": "12.18"
+     "pracExam": "11월 14일~12월 5일",
+     "pracPass": "12월 11일",
+     "pracPass2": "12월 18일"
     }
    ]
   }
@@ -168,9 +168,9 @@
   {
    "grade": "기능사",
    "seq": 40,
-   "docReg": "12.8",
-   "docExam": "12.14~12.18",
-   "docPass": "12.14",
+   "docReg": "12월 8일",
+   "docExam": "12월 14일~12월 18일",
+   "docPass": "12월 14일",
    "pracReg": "",
    "pracExam": "",
    "pracPass": ""
@@ -178,9 +178,9 @@
   {
    "grade": "기능사",
    "seq": 41,
-   "docReg": "12.15~12.16",
-   "docExam": "12.21~12.23",
-   "docPass": "12.21",
+   "docReg": "12월 15일~12월 16일",
+   "docExam": "12월 21일~12월 23일",
+   "docPass": "12월 21일",
    "pracReg": "",
    "pracExam": "",
    "pracPass": ""
@@ -190,23 +190,23 @@
   {
    "grade": "기능사",
    "seq": 107,
-   "pracReg": "11.27",
-   "pracExam": "12.7~12.16",
-   "pracPass": "12.22"
+   "pracReg": "11월 27일",
+   "pracExam": "12월 7일~12월 16일",
+   "pracPass": "12월 22일"
   }
  ],
  "special": [
   {
    "grade": "기능사",
    "seq": 201,
-   "docReg": "7.28~7.29",
+   "docReg": "7월 28일~7월 29일",
    "docRegExtra": "",
-   "docExam": "8.22",
-   "docPass": "9.2",
-   "pracReg": "9.17~9.18",
+   "docExam": "8월 22일",
+   "docPass": "9월 2일",
+   "pracReg": "9월 17일~9월 18일",
    "pracRegExtra": "",
-   "pracExam": "10.3",
-   "pracPass": "10.15"
+   "pracExam": "10월 3일",
+   "pracPass": "10월 15일"
   }
  ]
 }
