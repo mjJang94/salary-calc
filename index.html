@@ -12,11 +12,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light">
-<title>연봉 실수령액 계산기 | 연봉별 실수령액 표 (2026년 기준)</title>
-<meta name="description" content="연봉 2,000만원부터 2억원까지 100만원 단위로 미리 계산한 실수령액 표와 계산기를 제공합니다. 2026년 국민연금 4.75%, 건강보험 3.595%, 장기요양, 고용보험 0.9%와 근로소득 간이세액표 기준.">
+<title>생활계산기 | 연봉·퇴직금·대출이자 무료 계산기 모음 (2026년 기준)</title>
+<meta name="description" content="연봉 실수령액, 퇴직금·실업급여, 대출이자, 해외직구 총비용, 주휴수당 등 무료 계산기와 정부지원금·자격증 일정 같은 생활 정보까지. 2026년 기준 한 곳에서.">
 <meta name="naver-site-verification" content="b3bb3d50d66009fc574448fe3ae9400ff2d1ae4a" />
-<meta property="og:title" content="연봉 실수령액 계산기 - 연봉별 표">
-<meta property="og:description" content="연봉별 실수령액 표를 먼저 보고, 정확한 금액은 계산기에서 확인하세요.">
+<meta property="og:title" content="생활계산기 | 무료 계산기 모음">
+<meta property="og:description" content="연봉 실수령액, 퇴직금, 대출이자 등 무료 계산기와 정부지원금·자격증 일정까지 한 곳에서.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://marginfit-hysw.vercel.app/">
 <meta name="twitter:card" content="summary_large_image">
@@ -27,7 +27,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:image" content="https://marginfit-hysw.vercel.app/og-image.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"연봉 실수령액 계산기","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}
+{"@context":"https://schema.org","@type":"WebApplication","name":"생활계산기","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}
 </script>
 <script type="application/ld+json">
 {
@@ -38,12 +38,6 @@
       "@type": "ListItem",
       "position": 1,
       "name": "홈",
-      "item": "https://marginfit-hysw.vercel.app/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "연봉 실수령액 계산기",
       "item": "https://marginfit-hysw.vercel.app/"
     }
   ]
@@ -56,26 +50,26 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "연봉 실수령액은 연봉의 몇 %인가요?",
+      "name": "이 사이트의 계산기는 무료인가요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "연봉 5,000만원이면 월 실수령액은 약 3,601,296원으로, 월급의 약 86% 수준입니다. 연봉이 오를수록 소득세 누진 때문에 비율은 조금씩 낮아집니다."
+        "text": "네, 모든 계산기는 무료입니다. 회원가입이나 로그인 없이 바로 사용할 수 있습니다."
       }
     },
     {
       "@type": "Question",
-      "name": "비과세 식대를 넣으면 왜 달라지나요?",
+      "name": "계산 결과는 정확한가요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "비과세액은 4대보험과 소득세의 기준이 되는 금액에서 빠지기 때문입니다. 식대 20만원이 있으면 보험료와 세금이 모두 조금씩 줄어듭니다."
+        "text": "2026년 기준 요율과 공식으로 계산한 추정치입니다. 실제 금액은 급여명세서나 공식 안내와 수천 원 차이가 날 수 있으니, 최종 확인은 해당 기관에서 하세요."
       }
     },
     {
       "@type": "Question",
-      "name": "이 결과로 연말정산 환급액을 알 수 있나요?",
+      "name": "입력한 정보가 저장되나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "아니요. 이 계산기는 매달 미리 떼는 원천징수 기준입니다. 연말정산 환급·추가납부는 신용카드, 의료비, 교육비 등 공제 항목에 따라 달라집니다."
+        "text": "아니요. 입력한 금액은 브라우저 안에서만 계산하고 서버로 전송하거나 저장하지 않습니다."
       }
     }
   ]
@@ -90,6 +84,8 @@ header p{margin:0 0 16px;color:#cbd5e1;font-size:15px;word-break:keep-all}
 nav{display:block;max-width:720px;margin:0 auto;padding:0 16px}
 .nav-top{display:flex;gap:0}
 .nav-top a{flex:1;padding:13px 8px;border:0;border-radius:0;background:#1e293b;color:#cbd5e1;font-size:16px;font-weight:700;cursor:pointer;text-decoration:none;text-align:center}
+.nav-top a:first-child{border-radius:16px 0 0 0}
+.nav-top a:last-child{border-radius:0 16px 0 0}
 .nav-top a.active{background:#fff;color:#111827}
 .nav-sub{display:flex;flex-wrap:wrap;gap:6px;overflow-x:auto;background:#fff;border-radius:0;padding:10px 12px;scrollbar-width:none}
 .nav-sub::-webkit-scrollbar{display:none}
@@ -139,247 +135,145 @@ footer a{margin:0 8px}
 .jump button{border:1px solid #d1d5db;background:#fff;color:#111827;border-radius:999px;padding:7px 12px;font-size:14px;cursor:pointer}
 .jump button:hover{border-color:#2563eb;color:#2563eb}
 @media(max-width:480px){header h1{font-size:22px}.big{font-size:30px}nav a{font-size:14px}.field-row label{font-size:14px}}
-@media(max-width:752px){nav{margin:0 -16px;max-width:none;padding:0}}</style>
+@media(max-width:752px){nav{margin:0 -16px;max-width:none;padding:0}}
+.hero-search{display:flex;gap:8px}
+.hero-search input{flex:1;min-width:0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chips a{padding:8px 14px;border:1px solid #d1d5db;border-radius:999px;background:#f9fafb;color:#374151;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
+.chips a:hover{border-color:#2563eb;color:#2563eb}
+.hub-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.hub-card{display:block;border:1px solid #e5e7eb;border-radius:14px;padding:18px 12px;text-align:center;text-decoration:none;background:#fff}
+.hub-card:hover{border-color:#2563eb}
+.hub-card .t{display:block;font-size:16px;font-weight:800;color:#111827;text-align:center}
+.hub-card .d{display:block;font-size:13px;color:#6b7280;margin-top:4px;line-height:1.5;text-align:center}
+.hub-group{margin-bottom:8px}
+.hub-group h3{margin:14px 0 4px}
+.hub-item{display:block;padding:12px 4px;border-bottom:1px solid #e5e7eb;text-decoration:none;text-align:center}
+.hub-item:last-child{border-bottom:0}
+.hub-item .t{display:block;font-size:16px;font-weight:700;color:#111827}
+.hub-item .d{display:block;font-size:14px;color:#6b7280;margin-top:2px}
+.hub-item:hover .t{color:#2563eb}
+.no-result{color:#6b7280;font-size:14px;padding:16px 4px}
+.ad-slot{background:none;border:0;margin:0;display:flex;align-items:center;justify-content:center}
+.ad-slot:not(:empty){min-height:90px;margin:32px 0}
+@media(max-width:480px){.hub-grid{grid-template-columns:repeat(2,1fr)}.hub-card .t{font-size:15px}}
+header{padding-bottom:24px}
+header p{margin-bottom:0}
+</style>
 </head>
 <body>
 <header>
-<h1>연봉 실수령액 계산기</h1>
-<p>계산기로 정확한 금액을 확인하고, 아래 표에서 연봉별로 비교하세요 · 2026년 기준</p>
-<nav>
-<div class="nav-top">
-<a href="/" class="active">계산기</a>
-<a href="/subsidies.html">생활</a>
-</div>
-<div class="nav-sub">
-<a href="/" class="active">연봉</a>
-<a href="/retirement.html">퇴직</a>
-<a href="/customs.html">해외직구비용 계산기</a>
-<a href="/loan.html">대출이자</a>
-<a href="/juhyu.html">주휴수당</a>
-<a href="/used.html">중고거래</a>
-</div>
-</nav>
+<h1>생활계산기</h1>
+<p>월급부터 세금, 대출, 생활 정보까지 한 곳에서.</p>
 </header>
 <main>
-<!-- ============ 계산기 ============ -->
+<!-- ============ 검색 ============ -->
 <div class="card">
-<a class="table-link" href="#salaryTable">↓ 실수령액표 보러가기</a>
-<label for="salary">연봉 (세전, 상여·수당 포함)</label>
-<input id="salary" type="text" inputmode="numeric" value="50,000,000">
-<div class="quick">
-<button type="button" data-salary="30000000">3,000만원</button>
-<button type="button" data-salary="40000000">4,000만원</button>
-<button type="button" data-salary="50000000">5,000만원</button>
-<button type="button" data-salary="60000000">6,000만원</button>
-<button type="button" data-salary="80000000">8,000만원</button>
+<label for="hubSearch">어떤 정보가 필요하세요?</label>
+<div class="hero-search">
+<input id="hubSearch" type="text" inputmode="search" placeholder="어떤 정보가 필요하세요?" autocomplete="off">
 </div>
-
-<div class="field-row">
-<label for="family">공제대상가족 수</label>
-<select id="family">
-<option value="1">1명 — 혼자</option>
-<option value="2" selected>2명 — 본인 + 부양가족 1명</option>
-<option value="3">3명</option>
-<option value="4">4명</option>
-</select>
-</div>
-<p class="hint">본인과 배우자도 각각 1명으로 셉니다. 회사에 제출한 근로소득자 소득·세액공제신고서 기준입니다.</p>
-
-<div class="field-row">
-<label for="nontax">월 비과세액</label>
-<input id="nontax" type="text" inputmode="numeric" value="200,000">
-</div>
-<p class="hint">회사마다 다를 수 있어요. 식대는 월 20만원까지 비과세입니다. 직접 숫자를 입력해 바꾸세요. 금액은 입력할 때 자동으로 천단위 콤마가 들어갑니다.</p>
-
-<button class="calc-btn" id="calcBtn" type="button">실수령액 계산하기</button>
-
-<div class="result" style="border-radius:12px;padding:14px;margin-top:16px">
-<h2>계산 결과</h2>
-<div>월 실수령액</div>
-<div class="big"><span id="takeHome">-</span> <small>원</small></div>
-<div id="annualTakeHome" style="color:#374151"></div>
-<table>
-<tr><td>월급 (연봉 ÷ 12)</td><td class="num" id="monthlyGross">-</td></tr>
-<tr><td>국민연금 (4.75%)</td><td class="num" id="pension">-</td></tr>
-<tr><td>건강보험 (3.595%)</td><td class="num" id="health">-</td></tr>
-<tr><td>장기요양보험 (건강보험료의 13.14%)</td><td class="num" id="longterm">-</td></tr>
-<tr><td>고용보험 (0.9%)</td><td class="num" id="employment">-</td></tr>
-<tr><td>소득세 (간이세액표 근사)</td><td class="num" id="incomeTax">-</td></tr>
-<tr><td>지방소득세 (소득세의 10%)</td><td class="num" id="localTax">-</td></tr>
-<tr class="total"><td>월 공제 합계</td><td class="num" id="totalDeduct">-</td></tr>
-</table>
-<button class="share" id="shareBtn" type="button">결과 링크 복사하기</button>
-<div class="note">계산 기준일: 2026-12-10 · 2026년 요율 적용. 국민연금 기준소득월액 상한 6,590,000원·하한 410,000원(2026.7~2027.6) 적용, 10원 단위 절사 등 반올림 차이로 실제 급여명세서와 수천 원 차이가 날 수 있습니다. 소득세는 2026.3.1 시행 근로소득 간이세액표(100% 기준)를 구간별 선형 보간한 근사치입니다. 회사가 80%·120%를 선택하면 달라집니다.</div>
+<div class="chips">
+<a href="/salary">연봉</a>
+<a href="/retirement">퇴직금</a>
+<a href="/loan">대출이자</a>
+<a href="/juhyu">주휴수당</a>
+<a href="/subsidies">정부지원금</a>
+<a href="/license">자격증 일정</a>
 </div>
 </div>
 
-<!-- ============ 연봉별 실수령액 표 (계산기 바로 아래, 함께 노출) ============ -->
-<section class="card plain" id="salaryTable">
-<h2>연봉별 실수령액 표</h2>
-<p>연봉 2,000만원부터 2억원까지, 100만원 단위로 미리 계산한 표입니다. 실수령액부터 지방소득세까지 모든 금액은 월 기준이며, 천단위 콤마로 표시합니다. 모바일에서는 연봉 열이 고정되고 나머지 열이 가로로 스크롤됩니다. 위 계산기의 공제대상가족 수와 월 비과세액을 바꾸면 아래 표도 같이 다시 계산됩니다.</p>
-
-<div class="jump">
-<button type="button" data-jump="30000000">3,000만원</button>
-<button type="button" data-jump="50000000">5,000만원</button>
-<button type="button" data-jump="80000000">8,000만원</button>
-<button type="button" data-jump="100000000">1억원</button>
-<button type="button" data-jump="150000000">1억 5,000만원</button>
-<button type="button" data-jump="200000000">2억원</button>
-</div>
-
-<div class="table-wrap">
-<table>
-<thead><tr><th>연봉</th><th class="num">실수령액</th><th class="num">공제액계</th><th class="num">국민연금</th><th class="num">건강보험</th><th class="num">장기요양</th><th class="num">고용보험</th><th class="num">소득세</th><th class="num">지방소득세</th></tr></thead>
-<tbody id="salaryTableBody"></tbody>
-</table>
-</div>
-<div class="note">표는 2026-12-10 기준 근사치입니다. 국민연금 상한 6,590,000원·하한 410,000원(2026.7~2027.6) 적용, 10원 단위 절사 등 반올림 차이로 실제 급여명세서와 수천 원 차이가 날 수 있습니다.</div>
-</section>
-
+<!-- ============ 많이 찾는 계산기 ============ -->
 <section class="card plain">
-<h2>연봉별 실수령액 예시</h2>
-<p>공제대상가족 2명, 월 비과세액 20만원 기준입니다. 연봉 3,000만원이면 월 실수령액은 약 2,249,411원, 연봉 5,000만원이면 약 3,601,296원, 연봉 1억원이면 약 6,553,046원입니다. 같은 연봉이라도 부양가족 수와 비과세액에 따라 실수령액이 달라지니, 위 계산기에 본인 조건을 넣어 확인하세요. 아래 표에서 연봉별 금액을 한눈에 비교할 수 있습니다.</p>
-<p><a href="#salaryTable">연봉별 실수령액 표 보기</a> · <a href="/retirement.html">퇴직금·실업급여 계산기</a> · <a href="/customs.html">해외직구 총비용 계산기</a> · <a href="/subsidies.html">정부지원금 찾기</a></p>
+<h2>많이 찾는 계산기</h2>
+<div class="hub-grid">
+<!-- 새 계산기 추가 시 이 카드 블록을 복사하세요 -->
+<a class="hub-card" href="/salary"><span class="t">연봉 실수령액</span><span class="d">연봉별 실수령액 표와 계산기</span></a>
+<!-- 새 계산기 추가 시 이 카드 블록을 복사하세요 -->
+<a class="hub-card" href="/retirement"><span class="t">퇴직금·실업급여</span><span class="d">퇴사하면 총 얼마? 퇴직소득세까지 계산</span></a>
+<!-- 새 계산기 추가 시 이 카드 블록을 복사하세요 -->
+<a class="hub-card" href="/loan"><span class="t">대출이자</span><span class="d">월 상환액·총이자 한 번에</span></a>
+<!-- 새 계산기 추가 시 이 카드 블록을 복사하세요 -->
+<a class="hub-card" href="/customs"><span class="t">해외직구 총비용</span><span class="d">일본 직구 관부가세 한 번에</span></a>
+<!-- 새 계산기 추가 시 이 카드 블록을 복사하세요 -->
+<a class="hub-card" href="/juhyu"><span class="t">주휴수당</span><span class="d">알바 주휴수당·월급 한 번에</span></a>
+<!-- 새 계산기 추가 시 이 카드 블록을 복사하세요 -->
+<a class="hub-card" href="/used"><span class="t">중고거래 실수령액</span><span class="d">당근·중고나라·번개장터 수수료 비교</span></a>
+</div>
 </section>
 
-<section class="card plain">
-<h2>왜 사이트마다 실수령액이 다를까요?</h2>
-<p>같은 연봉 5,000만원, 부양가족 1명, 비과세 20만원으로 계산해도 사람인·잡코리아·네이버 결과가 4~5만원까지 차이 났던 적이 있습니다. 이유는 대개 아래 중 하나입니다.</p>
-<ol>
-<li><b>요율 적용 시점이 다름</b> — 국민연금은 2026년부터 9%에서 9.5%(근로자 4.75%)로 올랐습니다. 2025년 요율로 계산한 사이트는 결과가 다릅니다.</li>
-<li><b>간이세액표 80%·100%·120% 선택이 다름</b> — 회사는 간이세액표 세액의 80%·100%·120% 중 하나를 원천징수 기준으로 고를 수 있습니다.</li>
-<li><b>비과세 처리</b> — 식대 20만원을 빼고 계산했는지, 안 빼고 계산했는지에 따라 소득세가 월 2만원 이상 달라집니다.</li>
-<li><b>국민연금 상·하한 적용 여부</b> — 고소득자는 상한(659만원) 때문에 국민연금이 더 오르지 않습니다.</li>
-</ol>
-<p>이 계산기는 기준 날짜와 요율, 간이세액표 기준을 결과 아래에 그대로 표시합니다. 정확한 금액은 급여명세서와 4대사회보험 정보연계센터에서 확인하세요.</p>
-<h3>2026년 4대보험 근로자 부담 요율</h3>
-<table>
-<tr><td>국민연금</td><td class="num">4.75%</td></tr>
-<tr><td>건강보험</td><td class="num">3.595%</td></tr>
-<tr><td>장기요양보험</td><td class="num">건강보험료의 13.14%</td></tr>
-<tr><td>고용보험(실업급여)</td><td class="num">0.9%</td></tr>
-<tr><td>산재보험</td><td class="num">근로자 부담 없음</td></tr>
-</table>
+<div class="ad-slot"><!-- AdSense 승인 후 여기에 광고 코드를 넣습니다 --></div>
+
+<!-- ============ 전체 계산기 ============ -->
+<section class="card plain hub-list" id="allCalcs">
+<h2>전체 계산기</h2>
+<div class="hub-group" data-group="pay">
+<h3>급여·직장</h3>
+<!-- 새 계산기 추가 시 이 목록 블록을 복사하세요 -->
+<a class="hub-item" href="/salary" data-cat="pay" data-keywords="연봉 실수령액 월급 급여 세전 세후"><span class="t">연봉 실수령액</span><span class="d">연봉별 실수령액 표와 계산기</span></a>
+<!-- 새 계산기 추가 시 이 목록 블록을 복사하세요 -->
+<a class="hub-item" href="/retirement" data-cat="pay" data-keywords="퇴직금 실업급여 퇴사 퇴직소득세"><span class="t">퇴직금·실업급여</span><span class="d">퇴사하면 총 얼마? 퇴직소득세까지 계산</span></a>
+<!-- 새 계산기 추가 시 이 목록 블록을 복사하세요 -->
+<a class="hub-item" href="/juhyu" data-cat="pay" data-keywords="주휴수당 알바 아르바이트 최저임금"><span class="t">주휴수당</span><span class="d">알바 주휴수당·월급 한 번에</span></a>
+</div>
+<div class="hub-group" data-group="tax">
+<h3>세금·금융</h3>
+<!-- 새 계산기 추가 시 이 목록 블록을 복사하세요 -->
+<a class="hub-item" href="/customs" data-cat="tax" data-keywords="해외직구 관세 일본 직구 관부가세"><span class="t">해외직구 총비용</span><span class="d">일본 직구 관부가세 한 번에</span></a>
+<!-- 새 계산기 추가 시 이 목록 블록을 복사하세요 -->
+<a class="hub-item" href="/loan" data-cat="tax" data-keywords="대출이자 대출 월상환액 총이자"><span class="t">대출이자</span><span class="d">월 상환액·총이자 한 번에</span></a>
+<!-- 새 계산기 추가 시 이 목록 블록을 복사하세요 -->
+<a class="hub-item" href="/used" data-cat="tax" data-keywords="중고거래 당근 중고나라 번개장터 수수료 실수령액"><span class="t">중고거래 실수령액</span><span class="d">당근·중고나라·번개장터 수수료 비교</span></a>
+</div>
 </section>
+
+<!-- ============ 생활 정보 ============ -->
+<section class="card plain hub-list" id="lifeInfo">
+<h2>생활 정보</h2>
+<div class="hub-group" data-group="life">
+<!-- 새 항목 추가 시 이 목록 블록을 복사하세요 -->
+<a class="hub-item" href="/subsidies" data-cat="life" data-keywords="정부지원금 보조금 복지 지원금 생활"><span class="t">정부지원금</span><span class="d">나에게 맞는 지원금 찾기</span></a>
+<!-- 새 항목 추가 시 이 목록 블록을 복사하세요 -->
+<a class="hub-item" href="/license" data-cat="life" data-keywords="국가기술자격증 큐넷 시험일정 기사 기능사 생활"><span class="t">국가기술자격증 일정</span><span class="d">2026년 큐넷 시험일정</span></a>
+</div>
+</section>
+<p class="no-result" id="noResult" hidden>검색 결과가 없습니다. 다른 단어로 검색해 보세요.</p>
 
 <section class="card plain">
 <h2>자주 묻는 질문</h2>
-<h3>연봉 실수령액은 연봉의 몇 %인가요?</h3>
-<p>연봉 5,000만원이면 월 실수령액은 약 3,601,296원으로, 월급의 약 86% 수준입니다. 연봉이 오를수록 소득세 누진 때문에 비율은 조금씩 낮아집니다.</p>
-<h3>비과세 식대를 넣으면 왜 달라지나요?</h3>
-<p>비과세액은 4대보험과 소득세의 기준이 되는 금액에서 빠지기 때문입니다. 식대 20만원이 있으면 보험료와 세금이 모두 조금씩 줄어듭니다.</p>
-<h3>이 결과로 연말정산 환급액을 알 수 있나요?</h3>
-<p>아니요. 이 계산기는 매달 미리 떼는 원천징수 기준입니다. 연말정산 환급·추가납부는 신용카드, 의료비, 교육비 등 공제 항목에 따라 달라집니다.</p>
-<p><a href="/about.html">사이트 소개</a> · <a href="/privacy.html">개인정보처리방침</a> · <a href="/retirement.html">퇴직금·실업급여 계산기</a> · <a href="/customs.html">해외직구 총비용 계산기</a></p>
+<h3>이 사이트의 계산기는 무료인가요?</h3>
+<p>네, 모든 계산기는 무료입니다. 회원가입이나 로그인 없이 바로 사용할 수 있습니다.</p>
+<h3>계산 결과는 정확한가요?</h3>
+<p>2026년 기준 요율과 공식으로 계산한 추정치입니다. 실제 금액은 급여명세서나 공식 안내와 수천 원 차이가 날 수 있으니, 최종 확인은 해당 기관에서 하세요.</p>
+<h3>입력한 정보가 저장되나요?</h3>
+<p>아니요. 입력한 금액은 브라우저 안에서만 계산하고 서버로 전송하거나 저장하지 않습니다.</p>
+<p><a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a></p>
 </section>
+<div class="ad-slot"><!-- AdSense 승인 후 여기에 광고 코드를 넣습니다 --></div>
 </main>
-<footer>© 2026 연봉 실수령액 계산기 · 계산 결과는 추정치입니다.<br><a href="/">연봉 실수령액</a> · <a href="/retirement.html">퇴직금·실업급여</a> · <a href="/customs.html">해외직구 총비용</a> · <a href="/loan.html">대출이자</a> · <a href="/juhyu.html">주휴수당</a> · <a href="/used.html">중고거래</a> · <a href="/subsidies.html">정부지원금</a> · <a href="/license.html">자격증 일정</a> · <a href="/about.html">사이트 소개</a> · <a href="/privacy.html">개인정보처리방침</a></footer>
+<footer>© 2026 생활계산기 · 계산 결과는 추정치입니다.<br><a href="/salary">연봉 실수령액</a> · <a href="/retirement">퇴직금·실업급여</a> · <a href="/customs">해외직구 총비용</a> · <a href="/loan">대출이자</a> · <a href="/juhyu">주휴수당</a> · <a href="/used">중고거래</a> · <a href="/subsidies">정부지원금</a> · <a href="/license">자격증 일정</a> · <a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a></footer>
 <script>
-// 간이세액표 2026.3.1 시행, 100% 기준, 대표 구간 (기존 연봉 페이지와 동일)
-const TAX_TABLE = [
-  {pay:1060000, tax:[1040,0,0,0]},
-  {pay:2500000, tax:[35600,28600,16530,13150]},
-  {pay:3000000, tax:[74350,56850,31940,26690]},
-  {pay:3500000, tax:[127220,102220,62460,49340]},
-  {pay:4000000, tax:[195960,167950,109590,91670]},
-  {pay:5000000, tax:[335470,306710,237850,219100]},
-  {pay:7000000, tax:[732700,684290,557350,527350]},
-  {pay:10000000, tax:[1507400,1431570,1200840,1170840]},
-];
-function getIncomeTax(monthlyTaxable, family){
-  const idx = Math.min(Math.max(family,1),4)-1;
-  if(monthlyTaxable <= 1060000) return family===1 ? 1040 : 0;
-  if(monthlyTaxable <= 10000000){
-    for(let i=0;i<TAX_TABLE.length-1;i++){
-      const a=TAX_TABLE[i], b=TAX_TABLE[i+1];
-      if(monthlyTaxable>=a.pay && monthlyTaxable<=b.pay){
-        const r=(monthlyTaxable-a.pay)/(b.pay-a.pay);
-        return Math.round(a.tax[idx] + (b.tax[idx]-a.tax[idx])*r);
-      }
-    }
-  }
-  const a=TAX_TABLE[6], b=TAX_TABLE[7];
-  const slope=(b.tax[idx]-a.tax[idx])/(b.pay-a.pay);
-  return Math.round(b.tax[idx] + (monthlyTaxable-b.pay)*slope);
+function filterHub(){
+  var q = document.getElementById('hubSearch').value.trim().toLowerCase();
+  var shown = 0;
+  document.querySelectorAll('.hub-item').forEach(function(el){
+    var okQ = !q || (el.textContent + ' ' + (el.dataset.keywords || '')).toLowerCase().indexOf(q) !== -1;
+    el.style.display = okQ ? '' : 'none';
+    if(okQ) shown++;
+  });
+  document.querySelectorAll('.hub-group').forEach(function(g){
+    var any = false;
+    g.querySelectorAll('.hub-item').forEach(function(el){ if(el.style.display !== 'none') any = true; });
+    g.style.display = any ? '' : 'none';
+  });
+  document.querySelectorAll('.hub-list').forEach(function(s){
+    var any = false;
+    s.querySelectorAll('.hub-item').forEach(function(el){ if(el.style.display !== 'none') any = true; });
+    s.style.display = any ? '' : 'none';
+  });
+  document.getElementById('noResult').hidden = shown !== 0;
 }
-const fmt = n => Math.round(n).toLocaleString('ko-KR');
-const parseNum = s => Number(String(s||'').replace(/[^0-9]/g,'')) || 0;
-function formatInput(el){
-  const v = parseNum(el.value);
-  el.value = v ? v.toLocaleString('ko-KR') : '';
-}
-function calcForAnnual(annual, family, nontaxMonthly){
-  const monthlyGross = annual/12;
-  const monthlyTaxable = Math.max(0, monthlyGross - nontaxMonthly);
-  const pensionBase = Math.min(Math.max(monthlyTaxable,410000),6590000);
-  const pension = Math.floor(pensionBase*0.0475/10)*10;
-  const health = Math.floor(monthlyTaxable*0.03595);
-  const longterm = Math.floor(health*0.1314);
-  const employment = Math.floor(monthlyTaxable*0.009);
-  const incomeTax = getIncomeTax(monthlyTaxable, family);
-  const localTax = Math.floor(incomeTax*0.1);
-  const totalDeduct = pension+health+longterm+employment+incomeTax+localTax;
-  const takeHome = monthlyGross - totalDeduct;
-  return {monthlyGross, monthlyTaxable, pension, health, longterm, employment, incomeTax, localTax, totalDeduct, takeHome};
-}
-function renderTable(){
-  const family = Number(document.getElementById('family').value||2);
-  const nontax = parseNum(document.getElementById('nontax').value);
-  const tbody = document.getElementById('salaryTableBody');
-  let html = '';
-  for(let annual=20000000; annual<=200000000; annual+=1000000){
-    const r = calcForAnnual(annual, family, nontax);
-    html += '<tr id="row-'+annual+'"><td>'+(annual/10000).toLocaleString('ko-KR')+'만원</td><td class="num">'+fmt(r.takeHome)+'원</td><td class="num">'+fmt(r.totalDeduct)+'원</td><td class="num">'+fmt(r.pension)+'원</td><td class="num">'+fmt(r.health)+'원</td><td class="num">'+fmt(r.longterm)+'원</td><td class="num">'+fmt(r.employment)+'원</td><td class="num">'+fmt(r.incomeTax)+'원</td><td class="num">'+fmt(r.localTax)+'원</td></tr>';
-  }
-  tbody.innerHTML = html;
-}
-function calc(){
-  const annual = parseNum(document.getElementById('salary').value);
-  const family = Number(document.getElementById('family').value||2);
-  const nontaxMonthly = parseNum(document.getElementById('nontax').value);
-  const r = calcForAnnual(annual, family, nontaxMonthly);
-  document.getElementById('takeHome').textContent = fmt(r.takeHome);
-  document.getElementById('annualTakeHome').textContent = '연 실수령액 약 ' + fmt(r.takeHome*12) + '원 · 월급 대비 ' + (r.monthlyGross? (r.takeHome/r.monthlyGross*100).toFixed(1):'0') + '%';
-  document.getElementById('monthlyGross').textContent = fmt(r.monthlyGross)+'원';
-  document.getElementById('pension').textContent = fmt(r.pension)+'원';
-  document.getElementById('health').textContent = fmt(r.health)+'원';
-  document.getElementById('longterm').textContent = fmt(r.longterm)+'원';
-  document.getElementById('employment').textContent = fmt(r.employment)+'원';
-  document.getElementById('incomeTax').textContent = fmt(r.incomeTax)+'원';
-  document.getElementById('localTax').textContent = fmt(r.localTax)+'원';
-  document.getElementById('totalDeduct').textContent = fmt(r.totalDeduct)+'원';
-  renderTable();
-  const url = new URL(location.href);
-  url.searchParams.set('salary', annual);
-  url.searchParams.set('family', family);
-  url.searchParams.set('nontax', nontaxMonthly);
-  history.replaceState(null,'',url);
-}
-document.getElementById('calcBtn').addEventListener('click', calc);
-['salary','nontax'].forEach(function(id){
-  const el=document.getElementById(id);
-  el.addEventListener('input', function(){ formatInput(el); calc(); });
-  el.addEventListener('blur', function(){ formatInput(el); });
-});
-document.getElementById('family').addEventListener('change', calc);
-document.querySelectorAll('.jump button').forEach(function(b){ b.addEventListener('click', function(){
-  const row = document.getElementById('row-'+b.dataset.jump);
-  if(row) row.scrollIntoView({behavior:'smooth', block:'center'});
-});});
-document.querySelectorAll('.quick button').forEach(function(b){ b.addEventListener('click', function(){
-  document.getElementById('salary').value = Number(b.dataset.salary).toLocaleString('ko-KR'); calc();
-});});
-document.getElementById('shareBtn').addEventListener('click', async function(){
-  try{ await navigator.clipboard.writeText(location.href); alert('결과 링크를 복사했어요.'); }
-  catch(e){ prompt('이 링크를 복사하세요', location.href); }
-});
-(function(){
-  const p=new URLSearchParams(location.search);
-  if(p.get('salary')) document.getElementById('salary').value = Number(p.get('salary')).toLocaleString('ko-KR');
-  if(p.get('family')) document.getElementById('family').value=p.get('family');
-  if(p.get('nontax')) document.getElementById('nontax').value = Number(p.get('nontax')).toLocaleString('ko-KR');
-  calc();
-})();
+document.getElementById('hubSearch').addEventListener('input', filterHub);
 </script>
 </body>
 </html>
