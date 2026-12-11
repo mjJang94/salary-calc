@@ -109,8 +109,8 @@ main{max-width:720px;margin:0 auto;padding:0 16px 48px}
 .card{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:20px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
 .card.plain{border-radius:16px;border-top:1px solid #e5e7eb;margin-top:16px}
 label{display:block;font-weight:700;margin:16px 0 6px;font-size:15px}
-input,select{width:100%;padding:13px 14px;border:1.5px solid #d1d5db;border-radius:10px;font-size:17px}
-input:focus,select:focus{outline:none;border-color:#2563eb}
+input,select{width:100%;padding:14px 16px;border:1.5px solid #e5e7eb;border-radius:12px;font-size:17px;font-weight:500;background-color:#f2f4f6}
+input:focus,select:focus{outline:none;border-color:#2563eb;background-color:#fff;box-shadow:0 0 0 3px rgba(37,99,235,.12)}select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%23191f28' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;background-size:14px 9px;padding-right:48px;font-weight:600}
 .hint{font-size:13px;color:#6b7280;margin-top:6px}
 .quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .quick button{border:1px solid #d1d5db;background:#fff;color:#111827;border-radius:999px;padding:8px 13px;font-size:14px;cursor:pointer}
@@ -161,6 +161,7 @@ footer a{margin:0 8px}
 <a href="/juhyu">주휴수당</a>
 <a href="/used">중고거래</a>
 <a href="/yearend">연말정산</a>
+<a href="/vat">부가세</a>
 </div>
 </nav>
 </header>
@@ -287,7 +288,7 @@ footer a{margin:0 8px}
 </section>
 <div class="ad-slot"><!-- AdSense 승인 후 여기에 광고 코드를 넣습니다 --></div>
 </main>
-<footer>© 2026 해외직구 총비용 계산기 · 계산 결과는 추정치입니다.<br><a href="/salary">연봉 실수령액</a> · <a href="/monthly">월급 실수령액</a> · <a href="/retirement">퇴직금·실업급여</a> · <a href="/customs">해외직구 총비용</a> · <a href="/loan">대출이자</a> · <a href="/juhyu">주휴수당</a> · <a href="/used">중고거래</a> · <a href="/yearend">연말정산</a> · <a href="/subsidies">정부지원금</a> · <a href="/license">자격증 일정</a> · <a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a></footer>
+<footer>© 2026 해외직구 총비용 계산기 · 계산 결과는 추정치입니다.<br><a href="/salary">연봉 실수령액</a> · <a href="/monthly">월급 실수령액</a> · <a href="/retirement">퇴직금·실업급여</a> · <a href="/customs">해외직구 총비용</a> · <a href="/loan">대출이자</a> · <a href="/juhyu">주휴수당</a> · <a href="/used">중고거래</a> · <a href="/yearend">연말정산</a> · <a href="/vat">부가세</a> · <a href="/subsidies">정부지원금</a> · <a href="/license">자격증 일정</a> · <a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a></footer>
 <script>
 const RATES = {clothing:0.13, shoes:0.13, bag:0.08, cosmetics:0.065, electronics:0, food:0.08, other:0.08};
 const CAT_LABEL = {clothing:'의류 13%', shoes:'신발 13%', bag:'가방 8%', cosmetics:'화장품 6.5%', electronics:'전자제품 0%', food:'식품·건강기능식품 8%', other:'기타 8%'};

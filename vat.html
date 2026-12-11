@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S4EBERDZGF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-S4EBERDZGF');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>부가세 계산기 | 부가가치세 공급가액 분리·납부세액 계산 (2026년 기준)</title>
+<meta name="description" content="부가세 포함 금액을 공급가액과 부가세로 나누고, 일반과세자와 간이과세자의 납부세액을 계산합니다. 업종별 부가가치율과 2027년 1월 신고 일정 안내.">
+<meta name="naver-site-verification" content="b3bb3d50d66009fc574448fe3ae9400ff2d1ae4a" />
+<meta property="og:title" content="부가세 계산기 - 공급가액 분리·납부세액 한 번에">
+<meta property="og:description" content="부가세 포함 금액 나누기부터 일반·간이과세자 납부세액까지. 업종별 부가가치율 적용.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.saengcalc.com/vat">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.saengcalc.com/vat">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:image" content="https://www.saengcalc.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://www.saengcalc.com/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"부가세 계산기","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.saengcalc.com/"},
+    {"@type": "ListItem", "position": 2, "name": "부가세 계산기", "item": "https://www.saengcalc.com/vat"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "부가세 포함 금액에서 공급가액은 어떻게 구하나요?", "acceptedAnswer": {"@type": "Answer", "text": "부가세를 빼는 게 아니라 1.1로 나눕니다. 부가세 포함 110만원이면 공급가액 100만원, 부가세 10만원입니다. 10%를 빼면 99만원이 돼서 틀립니다."}},
+    {"@type": "Question", "name": "간이과세자는 누가 될 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "직전 연도 공급대가(부가세 포함 매출)가 1억 400만원 미만인 개인사업자입니다. 해당 연도 공급대가가 4,800만원 미만이면 납부의무가 면제되지만 신고는 해야 합니다."}},
+    {"@type": "Question", "name": "일반과세자와 간이과세자 중 무엇이 유리한가요?", "acceptedAnswer": {"@type": "Answer", "text": "매입이 많아 환급이 나오면 일반과세자가 유리하고, 매출 위주의 소규모 사업자는 간이과세자가 유리합니다. 간이과세자는 매입세액을 전액 공제받지 못하고 환급도 없습니다."}},
+    {"@type": "Question", "name": "부가세 신고는 언제 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "다음 신고는 2027년 1월 25일(월) 2기 확정신고입니다. 개인 일반과세자는 1월과 7월에 확정신고하고, 간이과세자는 1월에 1년분을 한 번 신고합니다."}}
+  ]
+}
+</script>
+
+<style>
+:root{color-scheme:light}html{color-scheme:light}button{color:#111827;font:inherit}input,select{color:#111827;background-color:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;color:#111827;background:#f8fafc;line-height:1.6}
+header{background:#0f172a;color:#fff;padding:24px 16px 0;text-align:center}
+header h1{margin:0 0 8px;font-size:26px;line-height:1.3}.brand{display:inline-block;color:#94a3b8;font-size:14px;font-weight:700;text-decoration:none;margin-bottom:6px}.brand:hover{color:#fff}.crumb{margin:16px 0}.crumb ol{display:flex;align-items:center;flex-wrap:wrap;gap:4px;list-style:none;margin:0;padding:0;font-size:13px;line-height:1.5}.crumb a{color:#6b7280;text-decoration:none}.crumb a:hover{color:#111827;text-decoration:underline}.crumb .sep{color:#d1d5db;font-size:12px}.crumb [aria-current]{color:#111827;font-weight:700}
+header p{margin:0 0 16px;color:#cbd5e1;font-size:15px;word-break:keep-all}
+nav{display:block;max-width:720px;margin:0 auto;padding:0 16px}
+.nav-top{display:flex;gap:0}
+.nav-top a{flex:1;padding:13px 8px;border:0;border-radius:0;background:#1e293b;color:#cbd5e1;font-size:16px;font-weight:700;cursor:pointer;text-decoration:none;text-align:center}
+.nav-top a:first-child{border-radius:16px 0 0 0}
+.nav-top a:last-child{border-radius:0 16px 0 0}
+.nav-top a.active{background:#fff;color:#111827}
+.nav-sub{display:flex;flex-wrap:wrap;gap:6px;overflow-x:auto;background:#fff;border-radius:0;padding:10px 12px;scrollbar-width:none}
+.nav-sub::-webkit-scrollbar{display:none}
+.nav-sub a{flex:0 0 auto;padding:8px 14px;border:1px solid #e5e7eb;border-radius:999px;color:#374151;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;background:#f9fafb}
+.nav-sub a.active{background:#2563eb;border-color:#2563eb;color:#fff}
+main{max-width:720px;margin:0 auto;padding:0 16px 48px}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:20px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.card.plain{border-radius:16px;border-top:1px solid #e5e7eb;margin-top:16px}
+label{display:block;font-weight:700;margin:16px 0 6px;font-size:15px}
+input,select{width:100%;padding:14px 16px;border:1.5px solid #e5e7eb;border-radius:12px;font-size:17px;font-weight:500;background-color:#f2f4f6}
+input:focus,select:focus{outline:none;border-color:#2563eb;background-color:#fff;box-shadow:0 0 0 3px rgba(37,99,235,.12)}
+select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%23191f28' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;background-size:14px 9px;padding-right:48px;font-weight:600}
+.field-row{display:block;margin:16px 0 6px}
+.field-row label{display:block;margin:0 0 6px;font-size:15px}
+.field-row select,.field-row input{width:100%;max-width:none;margin-left:0}
+.hint{font-size:13px;color:#6b7280;margin-top:6px}
+.quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.quick button{border:1px solid #d1d5db;background:#fff;color:#111827;border-radius:999px;padding:8px 13px;font-size:14px;cursor:pointer}
+.quick button:hover{border-color:#2563eb;color:#2563eb}
+.calc-btn{width:100%;margin-top:20px;padding:15px;background:#2563eb;color:#fff;border:0;border-radius:12px;font-size:18px;font-weight:800;cursor:pointer}
+.result{background:#eff6ff;border:1px solid #bfdbfe}
+.big{font-size:34px;font-weight:900;color:#1d4ed8;margin:4px 0}
+.big small{font-size:16px;color:#374151;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
+td,th{padding:9px 4px;border-bottom:1px solid #e5e7eb}
+td:last-child,th:last-child{text-align:right}
+th{font-size:13px;color:#6b7280;text-align:right}
+th:first-child,td:first-child{text-align:left}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tr.total td{font-size:17px;color:#1d4ed8}
+.note{font-size:13px;color:#6b7280;background:#f9fafb;border:1px solid #e5e7eb;border-radius:10px;padding:12px;margin-top:12px}
+h2{font-size:20px;margin:0 0 10px}
+h3{font-size:16px;margin:18px 0 6px}
+ul,ol{padding-left:20px}
+a{color:#2563eb}
+footer{text-align:center;color:#6b7280;font-size:13px;padding:24px 16px}
+footer a{margin:0 8px}
+.share{margin-top:12px;width:100%;padding:11px;border:1px solid #d1d5db;background:#fff;color:#111827;border-radius:10px;cursor:pointer;font-size:15px}
+.table-link{display:inline-block;margin-bottom:12px;padding:9px 14px;border:1px solid #bfdbfe;background:#eff6ff;color:#1d4ed8;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none}
+.table-wrap{overflow-x:auto;margin-top:12px}
+.table-wrap table{min-width:820px}
+.table-wrap th:first-child,.table-wrap td:first-child{position:sticky;left:0;background:#fff;z-index:1;box-shadow:1px 0 0 #e5e7eb}
+.table-wrap thead th:first-child{z-index:2}
+@media(max-width:480px){.table-wrap table{min-width:760px;font-size:14px}.table-wrap td,.table-wrap th{padding:7px 4px}}
+.table-wrap thead th{position:sticky;top:0;background:#fff}
+.jump{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.jump button{border:1px solid #d1d5db;background:#fff;color:#111827;border-radius:999px;padding:7px 12px;font-size:14px;cursor:pointer}
+.jump button:hover{border-color:#2563eb;color:#2563eb}
+@media(max-width:480px){header h1{font-size:22px}.big{font-size:30px}nav a{font-size:14px}.field-row label{font-size:14px}}
+@media(max-width:752px){nav{margin:0 -16px;max-width:none;padding:0}}
+.ad-slot{background:none;border:0;margin:0;display:flex;align-items:center;justify-content:center}
+.ad-slot:not(:empty){min-height:90px;margin:32px 0}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="/">⌂ 생활계산기</a>
+<h1>부가세 계산기</h1>
+<p>부가세 포함 금액 나누기부터 일반·간이과세자 납부세액까지 한 번에</p>
+<nav>
+<div class="nav-top">
+<a href="/salary" class="active">계산기</a>
+<a href="/subsidies">생활</a>
+</div>
+<div class="nav-sub">
+<a href="/salary">연봉</a>
+<a href="/monthly">월급</a>
+<a href="/retirement">퇴직</a>
+<a href="/customs">해외직구비용 계산기</a>
+<a href="/loan">대출이자</a>
+<a href="/juhyu">주휴수당</a>
+<a href="/used">중고거래</a>
+<a href="/yearend">연말정산</a>
+<a href="/vat" class="active">부가세</a>
+</div>
+</nav>
+</header>
+<main>
+<nav class="crumb" aria-label="경로"><ol><li><a href="/">⌂ 홈</a></li><li class="sep" aria-hidden="true">›</li><li><a href="/salary">계산기</a></li><li class="sep" aria-hidden="true">›</li><li aria-current="page">부가세 계산기</li></ol></nav>
+<!-- ============ 금액 나누기 ============ -->
+<div class="card">
+<a class="table-link" href="#vatTable">↓ 금액별 분리표 보러가기</a>
+<div class="field-row">
+<label for="splitMode">계산 방식</label>
+<select id="splitMode">
+<option value="included" selected>부가세 포함 금액 나누기</option>
+<option value="excluded">공급가액에 부가세 더하기</option>
+</select>
+</div>
+<label for="amount" id="amountLabel">부가세 포함 금액</label>
+<input id="amount" type="text" inputmode="numeric" value="1,000,000">
+<div class="quick">
+<button type="button" data-amount="100000">10만원</button>
+<button type="button" data-amount="500000">50만원</button>
+<button type="button" data-amount="1000000">100만원</button>
+<button type="button" data-amount="5000000">500만원</button>
+<button type="button" data-amount="10000000">1,000만원</button>
+</div>
+<p class="hint">세금계산서에 적힌 합계 금액을 넣으면 공급가액과 부가세로 나눠줍니다. 공급가액만 알고 있으면 아래 방식을 바꿔서 부가세를 더할 수 있어요.</p>
+
+<div class="result" style="border-radius:12px;padding:14px;margin-top:16px">
+<h2>나누기 결과</h2>
+<table>
+<tr><td>공급가액 (부가세 제외 금액)</td><td class="num" id="rSupply">-</td></tr>
+<tr><td>부가세 (공급가액의 10%)</td><td class="num" id="rVat">-</td></tr>
+<tr class="total"><td>합계 (부가세 포함 금액)</td><td class="num" id="rTotal">-</td></tr>
+</table>
+<button class="share" id="shareBtn" type="button">결과 링크 복사하기</button>
+<div class="note">계산 기준일: 2026년 12월 11일 · 부가가치세율 10% 기준. 공급가액은 합계 금액을 1.1로 나눠 원 단위 반올림하고, 부가세는 합계에서 공급가액을 뺀 금액입니다. 공급가액에서 부가세를 더할 때는 공급가액의 10%를 원 단위 절사합니다.</div>
+</div>
+</div>
+
+<!-- ============ 일반과세자 납부세액 ============ -->
+<section class="card plain">
+<h2>일반과세자 납부세액</h2>
+<p>매출세액에서 매입세액을 빼고, 예정고지로 미리 낸 세액이 있으면 차감합니다. 결과가 음수면 환급받을 세액입니다.</p>
+<label for="gSales">매출 공급가액 (과세기간 매출, 부가세 제외)</label>
+<input id="gSales" type="text" inputmode="numeric" value="100,000,000">
+<label for="gPurch">매입 공급가액 (세금계산서·사업용 카드 매입, 부가세 제외)</label>
+<input id="gPurch" type="text" inputmode="numeric" value="40,000,000">
+<label for="gPrepaid">예정고지 등으로 미리 낸 세액 (없으면 0)</label>
+<input id="gPrepaid" type="text" inputmode="numeric" value="0">
+<p class="hint">면세 매출이나 영세율 매출은 빼고 과세 매출만 넣으세요. 매입세액은 사업 관련 매입 중 세금계산서 등을 받은 것만 공제됩니다.</p>
+<div class="result" style="border-radius:12px;padding:14px;margin-top:16px">
+<div id="gLabel">납부할 세액</div>
+<div class="big"><span id="gPay">-</span> <small>원</small></div>
+<div id="gSub" style="color:#374151"></div>
+<table>
+<tr><td>매출세액 (매출 공급가액 × 10%)</td><td class="num" id="gSalesTax">-</td></tr>
+<tr><td>매입세액 (매입 공급가액 × 10%)</td><td class="num" id="gPurchTax">-</td></tr>
+<tr><td>예정고지 기납부세액</td><td class="num" id="gPrepaidOut">-</td></tr>
+<tr class="total"><td id="gDiffLabel">납부세액</td><td class="num" id="gDiff">-</td></tr>
+</table>
+<div class="note">납부세액은 10원 미만을 버리고 계산합니다. 매입세액이 매출세액보다 많으면 환급세액이 되며, 확정신고 기한이 지난 뒤 30일 이내에 돌려받습니다.</div>
+</div>
+</section>
+
+<!-- ============ 간이과세자 납부세액 ============ -->
+<section class="card plain">
+<h2>간이과세자 납부세액</h2>
+<p>공급대가(부가세 포함 매출)에 업종별 부가가치율을 곱한 뒤 10%를 매기고, 매입 공제와 카드 발급 공제를 뺍니다. 간이과세자는 환급이 없습니다.</p>
+<label for="sTotal">공급대가 (1년 매출, 부가세 포함 금액)</label>
+<input id="sTotal" type="text" inputmode="numeric" value="80,000,000">
+<div class="field-row">
+<label for="sRate">업종 (부가가치율)</label>
+<select id="sRate">
+<option value="0.15" selected>소매업·음식점업 — 15% (실효 1.5%)</option>
+<option value="0.20">제조업·농림어업 — 20% (실효 2%)</option>
+<option value="0.25">숙박업 — 25% (실효 2.5%)</option>
+<option value="0.30">건설·운수·정보통신·기타 서비스업 — 30% (실효 3%)</option>
+<option value="0.40">금융·전문서비스·부동산임대업 — 40% (실효 4%)</option>
+</select>
+</div>
+<p class="hint">업종별 부가가치율은 부가가치세법 시행령 제111조 제2항 기준입니다. 업종을 둘 이상 겸영하면 업종별로 나눠 계산해야 합니다.</p>
+<label for="sPurch">매입 공급대가 (세금계산서·카드 수취분, 부가세 포함)</label>
+<input id="sPurch" type="text" inputmode="numeric" value="33,000,000">
+<label for="sCard">신용카드·현금영수증 발급금액 (없으면 0)</label>
+<input id="sCard" type="text" inputmode="numeric" value="60,000,000">
+<p class="hint">매입 공제는 매입 공급대가의 0.5%입니다. 카드 발급 공제는 음식점·소매점 등 해당 업종에 한해 발급금액의 1.3%, 연 1,000만원 한도(2026년 기준)입니다.</p>
+<div class="result" style="border-radius:12px;padding:14px;margin-top:16px">
+<div id="sLabel">납부할 세액</div>
+<div class="big"><span id="sPay">-</span> <small>원</small></div>
+<div id="sSub" style="color:#374151"></div>
+<table>
+<tr><td>매출세액 (공급대가 × 부가가치율 × 10%)</td><td class="num" id="sSalesTax">-</td></tr>
+<tr><td>매입 공제 (매입 공급대가 × 0.5%)</td><td class="num" id="sPurchCredit">-</td></tr>
+<tr><td>카드·현금영수증 발급 세액공제 (1.3%)</td><td class="num" id="sCardCredit">-</td></tr>
+<tr class="total"><td>납부세액</td><td class="num" id="sDiff">-</td></tr>
+</table>
+<div class="note">계산 기준일: 2026년 12월 11일 · 간이과세자 기준은 직전 연도 공급대가 1억 400만원 미만(부가가치세법 시행령 제109조 제1항). 해당 연도 공급대가가 4,800만원 미만이면 납부의무가 면제되지만 신고는 해야 합니다. 공제액이 세액보다 많아도 환급은 없습니다.</div>
+</div>
+</section>
+
+<!-- ============ 금액별 분리 표 ============ -->
+<section class="card plain" id="vatTable">
+<h2>금액별 분리 표</h2>
+<p>부가세 포함 금액을 공급가액과 부가세로 나눈 표입니다. 견적서나 세금계산서를 쓸 때 참고하세요.</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>부가세 포함 금액</th><th class="num">공급가액</th><th class="num">부가세</th></tr></thead>
+<tbody id="vatTableBody"></tbody>
+</table>
+</div>
+<div class="note">표는 2026년 12월 11일 기준 추정치입니다. 공급가액은 원 단위 반올림, 부가세는 합계에서 공급가액을 뺀 금액입니다.</div>
+</section>
+
+<!-- AdSense 승인 후 여기에 광고 코드를 넣습니다 -->
+<div class="ad-slot"></div>
+
+<section class="card plain">
+<h2>부가세, 이렇게 계산됩니다</h2>
+<p>부가가치세는 물건값의 10%를 소비자가 부담하고 사업자가 대신 걷어 내는 세금입니다. 사업자는 받은 부가세(매출세액)에서 자기가 낸 부가세(매입세액)를 빼고 차액만 납부합니다.</p>
+<h3>금액 나누기 — 1.1로 나눕니다</h3>
+<p>부가세 포함 금액에서 공급가액을 구할 때는 10%를 빼는 게 아니라 <b>1.1로 나눕니다</b>. 부가세 포함 1,000,000원이면 공급가액 909,091원, 부가세 90,909원입니다. 반대로 공급가액 1,000,000원이면 부가세 100,000원을 더해 합계 1,100,000원이 됩니다.</p>
+<h3>일반과세자 — 매출세액 − 매입세액</h3>
+<p>매출 공급가액의 10%에서 매입 공급가액의 10%를 뺍니다. 매출 1억원·매입 4,000만원(공급가액 기준)이면 매출세액 1,000만원에서 매입세액 400만원을 빼 납부세액 600만원입니다. 매입이 매출보다 많으면 환급을 받습니다.</p>
+<h3>간이과세자 — 공급대가 × 부가가치율 × 10%</h3>
+<p>직전 연도 공급대가가 1억 400만원 미만인 개인사업자는 간이과세자입니다. 공급대가에 업종별 부가가치율(소매·음식점 15%, 제조업 20%, 숙박업 25%, 건설·운수·정보통신업 30%, 전문서비스·부동산임대업 40%, 그 밖의 서비스업 30%)을 곱한 뒤 10%를 매기고, 매입 공급대가의 0.5%와 카드 발급금액의 1.3%(연 1,000만원 한도)를 뺍니다. 음식점을 하는 간이과세자의 공급대가 8,000만원·매입 3,300만원·카드 발급 6,000만원이면 납부세액은 120만원 − 16만 5,000원 − 78만원 = 25만 5,000원입니다. 해당 연도 공급대가가 4,800만원 미만이면 납부의무가 면제됩니다.</p>
+<h3>2027년 부가세 신고·납부 일정</h3>
+<table>
+<tr><th>신고</th><th class="num">기한</th><th class="num">대상</th></tr>
+<tr><td>2기 확정신고 (2026년 7~12월분)</td><td class="num">2027년 1월 25일(월)</td><td class="num">개인 일반·법인·간이</td></tr>
+<tr><td>1기 예정신고 (2027년 1~3월분)</td><td class="num">2027년 4월 26일(월)</td><td class="num">법인 (개인은 예정고지 납부)</td></tr>
+<tr><td>1기 확정신고 (2027년 1~6월분)</td><td class="num">2027년 7월 26일(월)</td><td class="num">개인 일반·법인</td></tr>
+<tr><td>2기 예정신고 (2027년 7~9월분)</td><td class="num">2027년 10월 25일(월)</td><td class="num">법인 (개인은 예정고지 납부)</td></tr>
+</table>
+<p class="hint">기한이 토요일·일요일·공휴일이면 다음 평일로 미뤄집니다. 2027년 4월 25일과 7월 25일은 일요일이라 26일(월)이 기한입니다. 간이과세자는 1월에 1년분을 한 번 신고하고, 7월에는 예정부과 고지 세액을 냅니다.</p>
+<p><a href="#vatTable">금액별 분리표 보기</a> · <a href="/yearend">연말정산 환급 계산기</a> · <a href="/salary">연봉 실수령액 계산기</a> · <a href="/subsidies">정부지원금 찾기</a></p>
+</section>
+
+<section class="card plain">
+<h2>자주 묻는 질문</h2>
+<h3>부가세 포함 금액에서 공급가액은 어떻게 구하나요?</h3>
+<p>부가세를 빼는 게 아니라 1.1로 나눕니다. 부가세 포함 110만원이면 공급가액 100만원, 부가세 10만원입니다. 10%를 빼면 99만원이 돼서 틀립니다.</p>
+<h3>간이과세자는 누가 될 수 있나요?</h3>
+<p>직전 연도 공급대가(부가세 포함 매출)가 1억 400만원 미만인 개인사업자입니다. 해당 연도 공급대가가 4,800만원 미만이면 납부의무가 면제되지만 신고는 해야 합니다. 부동산임대업과 과세유흥장소는 기준이 4,800만원으로 다릅니다.</p>
+<h3>일반과세자와 간이과세자 중 무엇이 유리한가요?</h3>
+<p>매입이 많아 환급이 나오면 일반과세자가 유리하고, 매출 위주의 소규모 사업자는 간이과세자가 유리합니다. 간이과세자는 매입세액을 전액 공제받지 못하고 환급도 없습니다. 초기 투자가 커서 매입이 매출보다 많다면 일반과세가 유리할 수 있어요.</p>
+<h3>부가세 신고는 언제 하나요?</h3>
+<p>다음 신고는 2027년 1월 25일(월) 2기 확정신고입니다. 개인 일반과세자는 1월과 7월에 확정신고하고 4월·10월에는 예정고지 세액을 냅니다. 간이과세자는 1월에 1년분을 한 번 신고합니다.</p>
+<p><a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a> · <a href="/salary">연봉 실수령액 계산기</a> · <a href="/yearend">연말정산 환급 계산기</a></p>
+</section>
+<div class="ad-slot"><!-- AdSense 승인 후 여기에 광고 코드를 넣습니다 --></div>
+</main>
+<footer>© 2026 부가세 계산기 · 계산 결과는 추정치입니다.<br><a href="/salary">연봉 실수령액</a> · <a href="/monthly">월급 실수령액</a> · <a href="/retirement">퇴직금·실업급여</a> · <a href="/customs">해외직구 총비용</a> · <a href="/loan">대출이자</a> · <a href="/juhyu">주휴수당</a> · <a href="/used">중고거래</a> · <a href="/yearend">연말정산</a> · <a href="/vat">부가세</a> · <a href="/subsidies">정부지원금</a> · <a href="/license">자격증 일정</a> · <a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a></footer>
+<script>
+// 부가가치세 계산 (2026년 기준, 부가가치세법·시행령)
+// 분리: 공급가액 = 합계 ÷ 1.1 (원 단위 반올림), 부가세 = 합계 − 공급가액
+// 합산: 부가세 = 공급가액 × 10% (원 단위 절사), 합계 = 공급가액 + 부가세
+// 일반과세자: 납부세액 = 매출세액 − 매입세액 − 기납부세액 (음수면 환급)
+// 간이과세자: 납부세액 = 공급대가 × 부가가치율 × 10% − 매입 공급대가 × 0.5% − 카드 발급금액 × 1.3% (0원 하한, 환급 없음)
+// 납부세액은 10원 미만 절사. 간이과세자는 해당 연도 공급대가 4,800만원 미만이면 납부의무 면제.
+const fmt = n => Math.round(n).toLocaleString('ko-KR');
+const parseNum = s => Number(String(s||'').replace(/[^0-9]/g,'')) || 0;
+function formatInput(el){ const v=parseNum(el.value); el.value=v?v.toLocaleString('ko-KR'):''; }
+function floor10(n){ return Math.floor(n/10)*10; }
+function splitCalc(mode, amount){
+  if(mode==='included'){
+    const supply = Math.round(amount/1.1);
+    const vat = amount - supply;
+    return {supply, vat, total: amount};
+  }
+  const vat = Math.floor(amount*0.1);
+  return {supply: amount, vat, total: amount+vat};
+}
+function generalCalc(sales, purch, prepaid){
+  const salesTax = Math.floor(sales*0.1);
+  const purchTax = Math.floor(purch*0.1);
+  const diff = salesTax - purchTax - prepaid;
+  const payable = diff>=0 ? floor10(diff) : 0;
+  const refund = diff<0 ? floor10(-diff) : 0;
+  return {salesTax, purchTax, prepaid, payable, refund};
+}
+function simplifiedCalc(salesTotal, rate, purchTotal, cardAmount){
+  const salesTax = Math.floor(salesTotal*rate*0.1);
+  const purchCredit = Math.floor(purchTotal*0.005);
+  const cardCredit = Math.min(Math.floor(cardAmount*0.013), 10000000);
+  const exempt = salesTotal < 48000000;
+  const raw = salesTax - purchCredit - cardCredit;
+  const payable = exempt ? 0 : Math.max(0, floor10(raw));
+  return {salesTax, purchCredit, cardCredit, payable, exempt};
+}
+function renderTable(){
+  const amounts = [100000,200000,300000,500000,1000000,2000000,3000000,5000000,10000000];
+  const tbody = document.getElementById('vatTableBody');
+  let html='';
+  for(const a of amounts){
+    const r = splitCalc('included', a);
+    html += '<tr><td>'+fmt(a)+'원</td><td class="num">'+fmt(r.supply)+'원</td><td class="num">'+fmt(r.vat)+'원</td></tr>';
+  }
+  tbody.innerHTML = html;
+}
+function calc(){
+  // 1. 금액 나누기
+  const mode = document.getElementById('splitMode').value;
+  const amount = parseNum(document.getElementById('amount').value);
+  const sp = splitCalc(mode, amount);
+  document.getElementById('amountLabel').textContent = mode==='included' ? '부가세 포함 금액' : '공급가액 (부가세 제외 금액)';
+  document.getElementById('rSupply').textContent = fmt(sp.supply)+'원';
+  document.getElementById('rVat').textContent = fmt(sp.vat)+'원';
+  document.getElementById('rTotal').textContent = fmt(sp.total)+'원';
+  // 2. 일반과세자
+  const gSales = parseNum(document.getElementById('gSales').value);
+  const gPurch = parseNum(document.getElementById('gPurch').value);
+  const gPrepaid = parseNum(document.getElementById('gPrepaid').value);
+  const g = generalCalc(gSales, gPurch, gPrepaid);
+  const isRefund = g.refund>0;
+  document.getElementById('gLabel').textContent = isRefund ? '환급받을 세액' : '납부할 세액';
+  document.getElementById('gPay').textContent = fmt(isRefund ? g.refund : g.payable);
+  document.getElementById('gSub').textContent = isRefund
+    ? '매입세액이 매출세액보다 많아 돌려받는 금액입니다. 확정신고 기한이 지난 뒤 30일 이내에 들어옵니다.'
+    : '매출세액에서 매입세액과 기납부세액을 뺀 금액입니다. 확정신고 기한까지 납부하세요.';
+  document.getElementById('gSalesTax').textContent = fmt(g.salesTax)+'원';
+  document.getElementById('gPurchTax').textContent = fmt(g.purchTax)+'원';
+  document.getElementById('gPrepaidOut').textContent = fmt(g.prepaid)+'원';
+  document.getElementById('gDiffLabel').textContent = isRefund ? '환급세액' : '납부세액';
+  document.getElementById('gDiff').textContent = fmt(isRefund ? g.refund : g.payable)+'원';
+  // 3. 간이과세자
+  const sTotal = parseNum(document.getElementById('sTotal').value);
+  const sRate = Number(document.getElementById('sRate').value);
+  const sPurch = parseNum(document.getElementById('sPurch').value);
+  const sCard = parseNum(document.getElementById('sCard').value);
+  const s = simplifiedCalc(sTotal, sRate, sPurch, sCard);
+  document.getElementById('sLabel').textContent = s.exempt ? '납부의무 면제' : '납부할 세액';
+  document.getElementById('sPay').textContent = fmt(s.payable);
+  document.getElementById('sSub').textContent = s.exempt
+    ? '해당 연도 공급대가가 4,800만원 미만이라 납부의무가 면제됩니다. 세금은 0원이지만 신고는 해야 합니다.'
+    : '공급대가에 업종별 부가가치율을 적용한 세액에서 매입 공제와 카드 발급 공제를 뺀 금액입니다. 간이과세자는 환급이 없습니다.';
+  document.getElementById('sSalesTax').textContent = fmt(s.salesTax)+'원';
+  document.getElementById('sPurchCredit').textContent = fmt(s.purchCredit)+'원';
+  document.getElementById('sCardCredit').textContent = fmt(s.cardCredit)+'원';
+  document.getElementById('sDiff').textContent = fmt(s.payable)+'원';
+  renderTable();
+  const url = new URL(location.href);
+  url.searchParams.set('mode', mode);
+  url.searchParams.set('amount', amount);
+  url.searchParams.set('gSales', gSales);
+  url.searchParams.set('gPurch', gPurch);
+  url.searchParams.set('gPrepaid', gPrepaid);
+  url.searchParams.set('sTotal', sTotal);
+  url.searchParams.set('sRate', sRate);
+  url.searchParams.set('sPurch', sPurch);
+  url.searchParams.set('sCard', sCard);
+  history.replaceState(null,'',url);
+}
+['amount','gSales','gPurch','gPrepaid','sTotal','sPurch','sCard'].forEach(function(id){
+  const el=document.getElementById(id);
+  el.addEventListener('input', function(){ formatInput(el); calc(); });
+  el.addEventListener('blur', function(){ formatInput(el); });
+});
+document.getElementById('splitMode').addEventListener('change', calc);
+document.getElementById('sRate').addEventListener('change', calc);
+document.querySelectorAll('.quick button').forEach(function(b){ b.addEventListener('click', function(){
+  document.getElementById('amount').value = Number(b.dataset.amount).toLocaleString('ko-KR'); calc();
+});});
+document.getElementById('shareBtn').addEventListener('click', async function(){
+  try{ await navigator.clipboard.writeText(location.href); alert('결과 링크를 복사했어요.'); }
+  catch(e){ prompt('이 링크를 복사하세요', location.href); }
+});
+(function(){
+  const p=new URLSearchParams(location.search);
+  if(p.get('mode')) document.getElementById('splitMode').value = p.get('mode');
+  ['amount','gSales','gPurch','gPrepaid','sTotal','sPurch','sCard'].forEach(function(id){
+    if(p.get(id)) document.getElementById(id).value = Number(p.get(id)).toLocaleString('ko-KR');
+  });
+  if(p.get('sRate')) document.getElementById('sRate').value = p.get('sRate');
+  calc();
+})();
+</script>
+</body>
+</html>
