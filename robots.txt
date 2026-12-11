@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://marginfit-hysw.vercel.app/sitemap.xml
+Sitemap: https://www.saengcalc.com/sitemap.xml

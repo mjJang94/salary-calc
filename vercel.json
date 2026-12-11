@@ -1,1 +1,1 @@
-{"$schema":"https://openapi.vercel.sh/vercel.json","cleanUrls":true}
+{"$schema":"https://openapi.vercel.sh/vercel.json","cleanUrls":true,"redirects":[{"source":"/:path*","has":[{"type":"host","value":"marginfit-hysw.vercel.app"}],"destination":"https://www.saengcalc.com/:path*","permanent":true}]}
