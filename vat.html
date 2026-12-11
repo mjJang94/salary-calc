@@ -138,6 +138,8 @@ footer a{margin:0 8px}
 <a href="/yearend">연말정산</a>
 <a href="/vat" class="active">부가세</a>
 <a href="/acquisition">취득세</a>
+<a href="/incometax">종소세</a>
+<a href="/cartax">자동차세</a>
 </div>
 </nav>
 </header>
@@ -210,11 +212,11 @@ footer a{margin:0 8px}
 <div class="field-row">
 <label for="sRate">업종 (부가가치율)</label>
 <select id="sRate">
-<option value="0.15" selected>소매업·음식점업 — 15% (실효 1.5%)</option>
-<option value="0.20">제조업·농림어업 — 20% (실효 2%)</option>
-<option value="0.25">숙박업 — 25% (실효 2.5%)</option>
-<option value="0.30">건설·운수·정보통신·기타 서비스업 — 30% (실효 3%)</option>
-<option value="0.40">금융·전문서비스·부동산임대업 — 40% (실효 4%)</option>
+<option value="0.15" selected>소매업·음식점업 15% (실효 1.5%)</option>
+<option value="0.20">제조업·농림어업 20% (실효 2%)</option>
+<option value="0.25">숙박업 25% (실효 2.5%)</option>
+<option value="0.30">건설·운수·정보통신·기타 서비스업 30% (실효 3%)</option>
+<option value="0.40">금융·전문서비스·부동산임대업 40% (실효 4%)</option>
 </select>
 </div>
 <p class="hint">업종별 부가가치율은 부가가치세법 시행령 제111조 제2항 기준입니다. 업종을 둘 이상 겸영하면 업종별로 나눠 계산해야 합니다.</p>
@@ -288,7 +290,7 @@ footer a{margin:0 8px}
 </section>
 <div class="ad-slot"><!-- AdSense 승인 후 여기에 광고 코드를 넣습니다 --></div>
 </main>
-<footer>© 2026 부가세 계산기 · 계산 결과는 추정치입니다.<br><a href="/salary">연봉 실수령액</a> · <a href="/monthly">월급 실수령액</a> · <a href="/retirement">퇴직금·실업급여</a> · <a href="/customs">해외직구 총비용</a> · <a href="/loan">대출이자</a> · <a href="/juhyu">주휴수당</a> · <a href="/used">중고거래</a> · <a href="/yearend">연말정산</a> · <a href="/vat">부가세</a> · <a href="/acquisition">취득세</a> · <a href="/subsidies">정부지원금</a> · <a href="/license">자격증 일정</a> · <a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a></footer>
+<footer>© 2026 부가세 계산기 · 계산 결과는 추정치입니다.<br><a href="/salary">연봉 실수령액</a> · <a href="/monthly">월급 실수령액</a> · <a href="/retirement">퇴직금·실업급여</a> · <a href="/customs">해외직구 총비용</a> · <a href="/loan">대출이자</a> · <a href="/juhyu">주휴수당</a> · <a href="/used">중고거래</a> · <a href="/yearend">연말정산</a> · <a href="/vat">부가세</a> · <a href="/acquisition">취득세</a> · <a href="/incometax">종소세</a> · <a href="/cartax">자동차세</a> · <a href="/subsidies">정부지원금</a> · <a href="/license">자격증 일정</a> · <a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a></footer>
 <script>
 // 부가가치세 계산 (2026년 기준, 부가가치세법·시행령)
 // 분리: 공급가액 = 합계 ÷ 1.1 (원 단위 반올림), 부가세 = 합계 − 공급가액

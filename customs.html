@@ -163,6 +163,8 @@ footer a{margin:0 8px}
 <a href="/yearend">연말정산</a>
 <a href="/vat">부가세</a>
 <a href="/acquisition">취득세</a>
+<a href="/incometax">종소세</a>
+<a href="/cartax">자동차세</a>
 </div>
 </nav>
 </header>
@@ -206,13 +208,13 @@ footer a{margin:0 8px}
 
 <label for="category">품목</label>
 <select id="category">
-<option value="clothing" selected>의류 — 관세 13%</option>
-<option value="shoes">신발 — 관세 13%</option>
-<option value="bag">가방 — 관세 8%</option>
-<option value="cosmetics">화장품 — 관세 6.5%</option>
-<option value="electronics">전자제품 (노트북·스마트폰 등) — 관세 0%, 부가세만</option>
-<option value="food">식품·건강기능식품 — 관세 8%</option>
-<option value="other">기타 — 관세 8%</option>
+<option value="clothing" selected>의류 (관세 13%)</option>
+<option value="shoes">신발 (관세 13%)</option>
+<option value="bag">가방 (관세 8%)</option>
+<option value="cosmetics">화장품 (관세 6.5%)</option>
+<option value="electronics">전자제품 (노트북·스마트폰 등, 관세 0%, 부가세만)</option>
+<option value="food">식품·건강기능식품 (관세 8%)</option>
+<option value="other">기타 (관세 8%)</option>
 </select>
 <p class="hint">품목분류에 따라 관세율이 달라질 수 있습니다. 전자제품은 관세가 0%라도 부가가치세 10%는 붙습니다.</p>
 
@@ -289,7 +291,7 @@ footer a{margin:0 8px}
 </section>
 <div class="ad-slot"><!-- AdSense 승인 후 여기에 광고 코드를 넣습니다 --></div>
 </main>
-<footer>© 2026 해외직구 총비용 계산기 · 계산 결과는 추정치입니다.<br><a href="/salary">연봉 실수령액</a> · <a href="/monthly">월급 실수령액</a> · <a href="/retirement">퇴직금·실업급여</a> · <a href="/customs">해외직구 총비용</a> · <a href="/loan">대출이자</a> · <a href="/juhyu">주휴수당</a> · <a href="/used">중고거래</a> · <a href="/yearend">연말정산</a> · <a href="/vat">부가세</a> · <a href="/acquisition">취득세</a> · <a href="/subsidies">정부지원금</a> · <a href="/license">자격증 일정</a> · <a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a></footer>
+<footer>© 2026 해외직구 총비용 계산기 · 계산 결과는 추정치입니다.<br><a href="/salary">연봉 실수령액</a> · <a href="/monthly">월급 실수령액</a> · <a href="/retirement">퇴직금·실업급여</a> · <a href="/customs">해외직구 총비용</a> · <a href="/loan">대출이자</a> · <a href="/juhyu">주휴수당</a> · <a href="/used">중고거래</a> · <a href="/yearend">연말정산</a> · <a href="/vat">부가세</a> · <a href="/acquisition">취득세</a> · <a href="/incometax">종소세</a> · <a href="/cartax">자동차세</a> · <a href="/subsidies">정부지원금</a> · <a href="/license">자격증 일정</a> · <a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a></footer>
 <script>
 const RATES = {clothing:0.13, shoes:0.13, bag:0.08, cosmetics:0.065, electronics:0, food:0.08, other:0.08};
 const CAT_LABEL = {clothing:'의류 13%', shoes:'신발 13%', bag:'가방 8%', cosmetics:'화장품 6.5%', electronics:'전자제품 0%', food:'식품·건강기능식품 8%', other:'기타 8%'};

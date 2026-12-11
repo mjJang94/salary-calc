@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S4EBERDZGF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-S4EBERDZGF');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>종합소득세 계산기 | 2026년 귀속 2027년 5월 신고 납부할 세액·환급액 계산</title>
+<meta name="description" content="2026년 귀속 종합소득세(2027년 5월 신고)를 계산합니다. 사업·근로·기타소득을 합산한 종합소득금액에 기본공제와 세액공제를 적용해 과세표준·산출세액·결정세액·지방소득세를 단계별로 보여주고 납부할 세액 또는 환급액을 계산합니다.">
+<meta name="naver-site-verification" content="b3bb3d50d66009fc574448fe3ae9400ff2d1ae4a" />
+<meta property="og:title" content="종합소득세 계산기 - 2026년 귀속 2027년 5월 신고">
+<meta property="og:description" content="사업·기타소득까지 합산하는 5월 종합소득세 신고용 계산기. 과세표준부터 결정세액·지방소득세까지 단계별로 보여줍니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.saengcalc.com/incometax">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.saengcalc.com/incometax">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:image" content="https://www.saengcalc.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://www.saengcalc.com/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"종합소득세 계산기","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.saengcalc.com/"},
+    {"@type": "ListItem", "position": 2, "name": "종합소득세 계산기", "item": "https://www.saengcalc.com/incometax"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "종합소득세 신고는 언제 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "2026년 귀속 종합소득세는 2027년 5월 1일부터 5월 31일까지 신고하고 납부합니다. 성실신고확인 대상 사업자는 6월 30일까지 신고합니다. 국세청 홈택스에서 신고할 수 있고, 개인지방소득세는 위택스에서 따로 신고합니다."}},
+    {"@type": "Question", "name": "연말정산을 했는데 종합소득세 신고도 해야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "근로소득만 있고 연말정산으로 세금이 끝났으면 따로 신고하지 않아도 됩니다. 다만 사업소득, 기타소득, 금융소득(이자·배당 합계 2,000만원 초과) 등 다른 소득이 있으면 근로소득과 합산해 5월에 종합소득세 신고를 해야 합니다."}},
+    {"@type": "Question", "name": "프리랜서로 3.3%를 떼고 받았는데 신고해야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "네, 3.3%를 원천징수당한 사업소득은 5월 종합소득세 신고 대상입니다. 1년 수입에서 경비(단순경비율 또는 기준경비율)를 빼고 종합소득금액을 구한 뒤 공제를 적용해 세액을 계산합니다. 이미 낸 3.3%는 기납부세액으로 차감되므로 세금이 적으면 환급받을 수 있습니다."}},
+    {"@type": "Question", "name": "기납부세액은 어디서 확인하나요?", "acceptedAnswer": {"@type": "Answer", "text": "홈택스 지급명세서 조회나 원천징수영수증에서 1년간 원천징수된 소득세와 지방소득세 합계를 확인하세요. 프리랜서는 사업소득 원천징수영수증의 3.3% 내역, 직장인은 연말정산 원천징수영수증을 보면 됩니다."}},
+    {"@type": "Question", "name": "종합소득세 신고를 안 하면 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "기한 안에 신고하지 않으면 무신고가산세 20%(부정행위 시 40%)가 붙고, 납부가 늦어지면 납부지연가산세가 매일 가산됩니다. 신고 기한을 넘겼더라도 빨리 신고할수록 가산세가 줄어드니 홈택스에서 기한후신고를 하세요."}}
+  ]
+}
+</script>
+
+<style>
+:root{color-scheme:light}html{color-scheme:light}button{color:#111827;font:inherit}input,select{color:#111827;background-color:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;color:#111827;background:#f8fafc;line-height:1.6}
+header{background:#0f172a;color:#fff;padding:24px 16px 0;text-align:center}
+header h1{margin:0 0 8px;font-size:26px;line-height:1.3}.brand{display:inline-block;color:#94a3b8;font-size:14px;font-weight:700;text-decoration:none;margin-bottom:6px}.brand:hover{color:#fff}.crumb{margin:16px 0}.crumb ol{display:flex;align-items:center;flex-wrap:wrap;gap:4px;list-style:none;margin:0;padding:0;font-size:13px;line-height:1.5}.crumb a{color:#6b7280;text-decoration:none}.crumb a:hover{color:#111827;text-decoration:underline}.crumb .sep{color:#d1d5db;font-size:12px}.crumb [aria-current]{color:#111827;font-weight:700}
+header p{margin:0 0 16px;color:#cbd5e1;font-size:15px;word-break:keep-all}
+nav{display:block;max-width:720px;margin:0 auto;padding:0 16px}
+.nav-top{display:flex;gap:0}
+.nav-top a{flex:1;padding:13px 8px;border:0;border-radius:0;background:#1e293b;color:#cbd5e1;font-size:16px;font-weight:700;cursor:pointer;text-decoration:none;text-align:center}
+.nav-top a:first-child{border-radius:16px 0 0 0}
+.nav-top a:last-child{border-radius:0 16px 0 0}
+.nav-top a.active{background:#fff;color:#111827}
+.nav-sub{display:flex;flex-wrap:wrap;gap:6px;overflow-x:auto;background:#fff;border-radius:0;padding:10px 12px;scrollbar-width:none}
+.nav-sub::-webkit-scrollbar{display:none}
+.nav-sub a{flex:0 0 auto;padding:8px 14px;border:1px solid #e5e7eb;border-radius:999px;color:#374151;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;background:#f9fafb}
+.nav-sub a.active{background:#2563eb;border-color:#2563eb;color:#fff}
+main{max-width:720px;margin:0 auto;padding:0 16px 48px}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:20px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.card.plain{border-radius:16px;border-top:1px solid #e5e7eb;margin-top:16px}
+label{display:block;font-weight:700;margin:16px 0 6px;font-size:15px}
+input,select{width:100%;padding:14px 16px;border:1.5px solid #e5e7eb;border-radius:12px;font-size:17px;font-weight:500;background-color:#f2f4f6}
+input:focus,select:focus{outline:none;border-color:#2563eb;background-color:#fff;box-shadow:0 0 0 3px rgba(37,99,235,.12)}
+select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%23191f28' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;background-size:14px 9px;padding-right:48px;font-weight:600}
+.field-row{display:block;margin:16px 0 6px}
+.field-row label{display:block;margin:0 0 6px;font-size:15px}
+.field-row select,.field-row input{width:100%;max-width:none;margin-left:0}
+.hint{font-size:13px;color:#6b7280;margin-top:6px}
+.quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.quick button{border:1px solid #d1d5db;background:#fff;color:#111827;border-radius:999px;padding:8px 13px;font-size:14px;cursor:pointer}
+.quick button:hover{border-color:#2563eb;color:#2563eb}
+.calc-btn{width:100%;margin-top:20px;padding:15px;background:#2563eb;color:#fff;border:0;border-radius:12px;font-size:18px;font-weight:800;cursor:pointer}
+.result{background:#eff6ff;border:1px solid #bfdbfe}
+.big{font-size:34px;font-weight:900;color:#1d4ed8;margin:4px 0}
+.big small{font-size:16px;color:#374151;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
+td,th{padding:9px 4px;border-bottom:1px solid #e5e7eb}
+td:last-child,th:last-child{text-align:right}
+th{font-size:13px;color:#6b7280;text-align:right}
+th:first-child,td:first-child{text-align:left}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tr.total td{font-size:17px;color:#1d4ed8}
+.note{font-size:13px;color:#6b7280;background:#f9fafb;border:1px solid #e5e7eb;border-radius:10px;padding:12px;margin-top:12px}
+h2{font-size:20px;margin:0 0 10px}
+h3{font-size:16px;margin:18px 0 6px}
+ul,ol{padding-left:20px}
+a{color:#2563eb}
+footer{text-align:center;color:#6b7280;font-size:13px;padding:24px 16px}
+footer a{margin:0 8px}
+.share{margin-top:12px;width:100%;padding:11px;border:1px solid #d1d5db;background:#fff;color:#111827;border-radius:10px;cursor:pointer;font-size:15px}
+.table-link{display:inline-block;margin-bottom:12px;padding:9px 14px;border:1px solid #bfdbfe;background:#eff6ff;color:#1d4ed8;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none}
+.table-wrap{overflow-x:auto;margin-top:12px}
+.table-wrap table{min-width:820px}
+.table-wrap th:first-child,.table-wrap td:first-child{position:sticky;left:0;background:#fff;z-index:1;box-shadow:1px 0 0 #e5e7eb}
+.table-wrap thead th:first-child{z-index:2}
+@media(max-width:480px){.table-wrap table{min-width:760px;font-size:14px}.table-wrap td,.table-wrap th{padding:7px 4px}}
+.table-wrap thead th{position:sticky;top:0;background:#fff}
+.jump{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.jump button{border:1px solid #d1d5db;background:#fff;color:#111827;border-radius:999px;padding:7px 12px;font-size:14px;cursor:pointer}
+.jump button:hover{border-color:#2563eb;color:#2563eb}
+.check{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-weight:700;font-size:15px;cursor:pointer}
+.check input{width:20px;height:20px;margin:2px 0 0;flex:0 0 auto;accent-color:#2563eb;padding:0}
+.check span{font-weight:700}
+@media(max-width:480px){header h1{font-size:22px}.big{font-size:30px}nav a{font-size:14px}.field-row label{font-size:14px}}
+@media(max-width:752px){nav{margin:0 -16px;max-width:none;padding:0}}
+.ad-slot{background:none;border:0;margin:0;display:flex;align-items:center;justify-content:center}
+.ad-slot:not(:empty){min-height:90px;margin:32px 0}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="/">⌂ 생활계산기</a>
+<h1>종합소득세 계산기</h1>
+<p>2026년 귀속 · 2027년 5월 신고용 — 사업·기타소득까지 합산해 납부할 세액을 계산합니다</p>
+<nav>
+<div class="nav-top">
+<a href="/salary" class="active">계산기</a>
+<a href="/subsidies">생활</a>
+</div>
+<div class="nav-sub">
+<a href="/salary">연봉</a>
+<a href="/monthly">월급</a>
+<a href="/retirement">퇴직</a>
+<a href="/customs">해외직구비용 계산기</a>
+<a href="/loan">대출이자</a>
+<a href="/juhyu">주휴수당</a>
+<a href="/used">중고거래</a>
+<a href="/yearend">연말정산</a>
+<a href="/vat">부가세</a>
+<a href="/acquisition">취득세</a>
+<a href="/incometax" class="active">종소세</a>
+<a href="/cartax">자동차세</a>
+</div>
+</nav>
+</header>
+<main>
+<nav class="crumb" aria-label="경로"><ol><li><a href="/">⌂ 홈</a></li><li class="sep" aria-hidden="true">›</li><li><a href="/salary">계산기</a></li><li class="sep" aria-hidden="true">›</li><li aria-current="page">종합소득세 계산기</li></ol></nav>
+<!-- ============ 계산기 ============ -->
+<div class="card">
+<a class="table-link" href="#incomeTaxTable">↓ 금액별 결정세액표 보러가기</a>
+<p><b>연말정산과 다른 신고입니다.</b> <a href="/yearend">연말정산 계산기</a>는 근로소득만 있는 직장인이 1~2월에 회사에서 정산하는 용도이고, 이 페이지는 사업소득·기타소득·금융소득까지 합산해 2027년 5월에 직접 신고·납부하는 종합소득세용입니다. 근로소득이 있어도 다른 소득이 있으면 합산 신고 대상이 됩니다.</p>
+<label for="total">종합소득금액 (2026년 귀속, 이자·배당·사업·근로·연금·기타소득 합산)</label>
+<input id="total" type="text" inputmode="numeric" value="50,000,000">
+<div class="quick">
+<button type="button" data-total="30000000">3,000만원</button>
+<button type="button" data-total="50000000">5,000만원</button>
+<button type="button" data-total="80000000">8,000만원</button>
+<button type="button" data-total="100000000">1억원</button>
+</div>
+<p class="hint">각 소득에서 필요경비를 뺀 소득금액을 모두 합한 금액입니다. 프리랜서는 1년 수입에서 경비(단순경비율 또는 기준경비율)를 뺀 사업소득금액을 넣으세요. 직장인은 총급여에서 근로소득공제를 뺀 근로소득금액을 넣으세요.</p>
+
+<div class="field-row">
+<label for="family">공제대상가족 수 (본인 포함)</label>
+<select id="family">
+<option value="1">1명 (혼자)</option>
+<option value="2" selected>2명 (본인 + 1명)</option>
+<option value="3">3명</option>
+<option value="4">4명</option>
+<option value="5">5명</option>
+</select>
+</div>
+<p class="hint">1명당 기본공제 150만원이 적용됩니다. 배우자·자녀·부모 등 소득요건(연간 소득금액 100만원 이하)을 충족한 가족만 세세요.</p>
+
+<label for="otherDeduct">기타 소득공제 합계 (기본공제 제외, 직접 입력)</label>
+<input id="otherDeduct" type="text" inputmode="numeric" value="0">
+<p class="hint">국민연금·건강·고용보험료, 신용카드 등 소득공제, 주택자금공제 등 기본공제 외 소득공제 합계를 넣으세요. 없으면 0으로 두세요.</p>
+
+<label for="taxCredit">세액공제 합계 (직접 입력)</label>
+<input id="taxCredit" type="text" inputmode="numeric" value="0">
+<p class="hint">자녀세액공제, 연금저축·IRP 세액공제, 월세세액공제, 기부금·의료비·교육비 세액공제, 표준세액공제(13만원) 등 합계를 넣으세요. 없으면 0으로 두세요. 세액공제는 산출세액을 초과할 수 없습니다.</p>
+
+<label for="prepaid">기납부세액 (1년간 원천징수된 소득세+지방소득세 합계)</label>
+<input id="prepaid" type="text" inputmode="numeric" value="3,000,000">
+<p class="hint">프리랜서는 3.3% 원천징수 내역, 직장인은 연말정산 원천징수영수증의 납부세액 합계입니다. 결정세액보다 많으면 환급, 적으면 추가납부입니다.</p>
+
+<button class="calc-btn" id="calcBtn" type="button">납부할 세액 계산하기</button>
+
+<div class="result" style="border-radius:12px;padding:14px;margin-top:16px">
+<h2>계산 결과</h2>
+<div id="payLabel">예상 추가납부액</div>
+<div class="big"><span id="payAmount">-</span> <small>원</small></div>
+<div id="paySub" style="color:#374151"></div>
+<table>
+<tr><td>종합소득금액</td><td class="num" id="rTotal">-</td></tr>
+<tr><td>기본공제 (가족 수 × 150만원)</td><td class="num" id="rBasic">-</td></tr>
+<tr><td>기타 소득공제</td><td class="num" id="rOther">-</td></tr>
+<tr><td>소득공제 합계</td><td class="num" id="rDeduct">-</td></tr>
+<tr><td>과세표준</td><td class="num" id="rBase">-</td></tr>
+<tr><td>산출세액</td><td class="num" id="rTax">-</td></tr>
+<tr><td>세액공제 합계</td><td class="num" id="rCredit">-</td></tr>
+<tr><td>결정세액 (소득세)</td><td class="num" id="rFinal">-</td></tr>
+<tr><td>지방소득세 (결정세액의 10%)</td><td class="num" id="rLocal">-</td></tr>
+<tr><td>결정세액 합계 (소득세 + 지방소득세)</td><td class="num" id="rFinalTotal">-</td></tr>
+<tr><td>기납부세액</td><td class="num" id="rPrepaid">-</td></tr>
+<tr class="total"><td id="rDiffLabel">추가납부액</td><td class="num" id="rDiff">-</td></tr>
+</table>
+<button class="share" id="shareBtn" type="button">결과 링크 복사하기</button>
+<div class="note">계산 기준일: 2026년 12월 11일 · 2026년 귀속(2027년 5월 신고) 기준. 기본공제 150만원/인(소득세법 제50조), 과세표준 세율 6%~45%(소득세법 제55조), 지방소득세는 결정세액의 10%(지방세법 제92조, 10원 미만 절사), 과세표준은 1,000원 미만 절사. 간편 계산이며 정확한 신고는 홈택스·세무서에서 확인하세요.</div>
+</div>
+</div>
+
+<!-- AdSense 승인 후 여기에 광고 코드를 넣습니다 -->
+<div class="ad-slot"></div>
+
+<!-- ============ 금액별 결정세액 표 ============ -->
+<section class="card plain" id="incomeTaxTable">
+<h2>금액별 결정세액 표</h2>
+<p>공제대상가족 2명, 기타 소득공제 0원, 세액공제 0원 기준의 결정세액(지방소득세 포함)입니다. 기납부세액과 비교하면 납부할 세액 또는 환급액을 가늠할 수 있어요. 위 계산기의 가족 수·공제 조건을 바꾸면 아래 표도 같이 다시 계산됩니다.</p>
+<div class="jump">
+<button type="button" data-jump="30000000">3,000만원</button>
+<button type="button" data-jump="50000000">5,000만원</button>
+<button type="button" data-jump="80000000">8,000만원</button>
+<button type="button" data-jump="100000000">1억원</button>
+</div>
+<div class="table-wrap">
+<table>
+<thead><tr><th>종합소득금액</th><th class="num">소득공제</th><th class="num">과세표준</th><th class="num">산출세액</th><th class="num">결정세액</th><th class="num">결정세액(지방세 포함)</th></tr></thead>
+<tbody id="incomeTaxTableBody"></tbody>
+</table>
+</div>
+<div class="note">표는 2026년 12월 11일 기준 추정치입니다. 실제 결정세액은 국민연금·건강보험료, 카드 사용액, 의료비·교육비·기부금 등 개별 공제에 따라 달라집니다.</div>
+</section>
+
+<section class="card plain">
+<h2>종합소득세, 이렇게 계산됩니다</h2>
+<p>1년간의 이자·배당·사업·근로·연금·기타소득에서 필요경비를 뺀 금액을 모두 합하면 <b>종합소득금액</b>이 됩니다. 여기서 기본공제(1명당 150만원)와 국민연금·건강보험료·신용카드 공제 등 <b>소득공제</b>를 빼면 <b>과세표준</b>이 되고, 과세표준에 누진세율(6%~45%)을 곱한 것이 <b>산출세액</b>입니다. 여기서 자녀·연금저축·월세 등 <b>세액공제</b>를 빼면 <b>결정세액</b>이 되고, 여기에 결정세액의 10%인 <b>지방소득세</b>를 더한 뒤 이미 낸 세금(기납부세액)을 빼면 <b>납부할 세액</b> 또는 <b>환급액</b>이 나옵니다.</p>
+<p>종합소득금액 5,000만원, 가족 2명, 기타 소득공제 0원, 세액공제 0원, 기납부세액 300만원이면 과세표준 4,700만원, 산출세액 579만원, 지방소득세 57만 9,000원, 결정세액 합계 636만 9,000원, 추가납부액 336만 9,000원입니다.</p>
+<h3>과세표준 세율표 (소득세법 제55조)</h3>
+<table>
+<tr><th>과세표준</th><th class="num">세율</th><th class="num">누진공제</th></tr>
+<tr><td>1,400만원 이하</td><td class="num">6%</td><td class="num">-</td></tr>
+<tr><td>1,400만원 초과 5,000만원 이하</td><td class="num">15%</td><td class="num">126만원</td></tr>
+<tr><td>5,000만원 초과 8,800만원 이하</td><td class="num">24%</td><td class="num">576만원</td></tr>
+<tr><td>8,800만원 초과 1억 5,000만원 이하</td><td class="num">35%</td><td class="num">1,544만원</td></tr>
+<tr><td>1억 5,000만원 초과 3억원 이하</td><td class="num">38%</td><td class="num">1,994만원</td></tr>
+<tr><td>3억원 초과 5억원 이하</td><td class="num">40%</td><td class="num">2,594만원</td></tr>
+<tr><td>5억원 초과 10억원 이하</td><td class="num">42%</td><td class="num">3,594만원</td></tr>
+<tr><td>10억원 초과</td><td class="num">45%</td><td class="num">6,594만원</td></tr>
+</table>
+<p>산출세액은 과세표준 × 세율 − 누진공제로 구합니다. 과세표준 3,000만원이면 3,000만원 × 15% − 126만원 = 324만원, 과세표준 5,000만원이면 624만원입니다.</p>
+<h3>연말정산과 뭐가 다른가요?</h3>
+<p><a href="/yearend">연말정산</a>은 근로소득만 있는 직장인이 2027년 1~2월에 회사에서 정산하는 절차입니다. 회사에서 원천징수한 세금과 결정세액을 비교해 환급받거나 추가로 냅니다. 종합소득세 신고는 사업소득·기타소득·금융소득 등 근로소득 외 소득이 있는 사람이 2027년 5월에 모든 소득을 합산해 직접 신고하는 절차입니다. 근로소득이 있어도 사업·기타소득이 함께 있으면 합산 신고 대상입니다. 연말정산 계산기와 대조해 보면, 총급여 5,000만원인 직장인의 근로소득금액 3,775만원을 종합소득금액으로 넣고 기타 소득공제 650만원·세액공제 66만원을 입력하면 과세표준 2,825만원, 결정세액 합계 254만 9,250원, 환급액 45만 750원으로 연말정산 계산기와 같은 값이 나옵니다.</p>
+<h3>신고 일정 — 2027년 5월</h3>
+<p>2026년 귀속 종합소득세는 2027년 5월 1일부터 5월 31일까지 신고하고 납부합니다. 성실신고확인 대상 사업자는 6월 30일까지 신고합니다. 국세청 홈택스에서 신고할 수 있고, 개인지방소득세는 위택스에서 따로 신고합니다. 신고 기한을 넘기면 무신고가산세 20%와 납부지연가산세가 붙습니다.</p>
+<p><a href="#incomeTaxTable">금액별 결정세액 표 보기</a> · <a href="/yearend">연말정산 환급 계산기</a> · <a href="/salary">연봉 실수령액 계산기</a> · <a href="/subsidies">정부지원금 찾기</a></p>
+</section>
+
+<section class="card plain">
+<h2>자주 묻는 질문</h2>
+<h3>종합소득세 신고는 언제 하나요?</h3>
+<p>2026년 귀속 종합소득세는 2027년 5월 1일부터 5월 31일까지 신고하고 납부합니다. 성실신고확인 대상 사업자는 6월 30일까지 신고합니다. 국세청 홈택스에서 신고할 수 있고, 개인지방소득세는 위택스에서 따로 신고합니다.</p>
+<h3>연말정산을 했는데 종합소득세 신고도 해야 하나요?</h3>
+<p>근로소득만 있고 연말정산으로 세금이 끝났으면 따로 신고하지 않아도 됩니다. 다만 사업소득, 기타소득, 금융소득(이자·배당 합계 2,000만원 초과) 등 다른 소득이 있으면 근로소득과 합산해 5월에 종합소득세 신고를 해야 합니다.</p>
+<h3>프리랜서로 3.3%를 떼고 받았는데 신고해야 하나요?</h3>
+<p>네, 3.3%를 원천징수당한 사업소득은 5월 종합소득세 신고 대상입니다. 1년 수입에서 경비(단순경비율 또는 기준경비율)를 빼고 종합소득금액을 구한 뒤 공제를 적용해 세액을 계산합니다. 이미 낸 3.3%는 기납부세액으로 차감되므로 세금이 적으면 환급받을 수 있습니다.</p>
+<h3>기납부세액은 어디서 확인하나요?</h3>
+<p>홈택스 지급명세서 조회나 원천징수영수증에서 1년간 원천징수된 소득세와 지방소득세 합계를 확인하세요. 프리랜서는 사업소득 원천징수영수증의 3.3% 내역, 직장인은 연말정산 원천징수영수증을 보면 됩니다.</p>
+<h3>종합소득세 신고를 안 하면 어떻게 되나요?</h3>
+<p>기한 안에 신고하지 않으면 무신고가산세 20%(부정행위 시 40%)가 붙고, 납부가 늦어지면 납부지연가산세가 매일 가산됩니다. 신고 기한을 넘겼더라도 빨리 신고할수록 가산세가 줄어드니 홈택스에서 기한후신고를 하세요.</p>
+<p><a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a> · <a href="/yearend">연말정산 환급 계산기</a> · <a href="/salary">연봉 실수령액 계산기</a></p>
+</section>
+<div class="ad-slot"><!-- AdSense 승인 후 여기에 광고 코드를 넣습니다 --></div>
+</main>
+<footer>© 2026 종합소득세 계산기 · 계산 결과는 추정치입니다.<br><a href="/salary">연봉 실수령액</a> · <a href="/monthly">월급 실수령액</a> · <a href="/retirement">퇴직금·실업급여</a> · <a href="/customs">해외직구 총비용</a> · <a href="/loan">대출이자</a> · <a href="/juhyu">주휴수당</a> · <a href="/used">중고거래</a> · <a href="/yearend">연말정산</a> · <a href="/vat">부가세</a> · <a href="/acquisition">취득세</a> · <a href="/incometax">종소세</a> · <a href="/cartax">자동차세</a> · <a href="/subsidies">정부지원금</a> · <a href="/license">자격증 일정</a> · <a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a></footer>
+<script>
+// 2026년 귀속 종합소득세 (2027년 5월 신고) 기준
+// 과세표준 세율: 소득세법 제55조 (6%~45% 누진, 누진공제 방식)
+// 기본공제: 150만원/인 (소득세법 제50조)
+// 지방소득세: 결정세액의 10%, 10원 미만 절사 (지방세법 제92조)
+// 과세표준: 1,000원 미만 절사
+const BRACKETS=[
+  {upto:14000000, rate:0.06, ded:0},
+  {upto:50000000, rate:0.15, ded:1260000},
+  {upto:88000000, rate:0.24, ded:5760000},
+  {upto:150000000, rate:0.35, ded:15440000},
+  {upto:300000000, rate:0.38, ded:19940000},
+  {upto:500000000, rate:0.40, ded:25940000},
+  {upto:1000000000, rate:0.42, ded:35940000},
+  {upto:Infinity, rate:0.45, ded:65940000},
+];
+function calcTax(base){
+  if(base<=0) return 0;
+  for(const b of BRACKETS){ if(base<=b.upto) return Math.round(base*b.rate-b.ded); }
+  return 0;
+}
+const fmt = n => Math.round(n).toLocaleString('ko-KR');
+const parseNum = s => Number(String(s||'').replace(/[^0-9]/g,'')) || 0;
+function formatInput(el){ const v=parseNum(el.value); el.value=v?v.toLocaleString('ko-KR'):''; }
+function floor10(n){ return Math.floor(n/10)*10; }
+function calcIncomeTax(total, family, otherDeduct, taxCredit, prepaid){
+  const basic = family*1500000;
+  const deduct = basic+otherDeduct;
+  const base = Math.max(0, Math.floor((total-deduct)/1000)*1000);
+  const tax = calcTax(base);
+  const finalTax = Math.max(0, tax-taxCredit);
+  const localTax = floor10(finalTax*0.1);
+  const finalTotal = finalTax+localTax;
+  const diff = prepaid-finalTotal;
+  return {total, basic, otherDeduct, deduct, base, tax, taxCredit, finalTax, localTax, finalTotal, prepaid, diff};
+}
+function renderTable(){
+  const family = Number(document.getElementById('family').value||2);
+  const otherDeduct = parseNum(document.getElementById('otherDeduct').value);
+  const taxCredit = parseNum(document.getElementById('taxCredit').value);
+  const tbody = document.getElementById('incomeTaxTableBody');
+  let html='';
+  for(let total=30000000; total<=100000000; total+=5000000){
+    const r = calcIncomeTax(total, family, otherDeduct, taxCredit, 0);
+    html += '<tr id="row-'+total+'"><td>'+(total/10000000).toLocaleString('ko-KR')+'천만원</td><td class="num">'+fmt(r.deduct)+'원</td><td class="num">'+fmt(r.base)+'원</td><td class="num">'+fmt(r.tax)+'원</td><td class="num">'+fmt(r.finalTax)+'원</td><td class="num">'+fmt(r.finalTotal)+'원</td></tr>';
+  }
+  tbody.innerHTML = html;
+}
+function calc(){
+  const total = parseNum(document.getElementById('total').value);
+  const family = Number(document.getElementById('family').value||2);
+  const otherDeduct = parseNum(document.getElementById('otherDeduct').value);
+  const taxCredit = parseNum(document.getElementById('taxCredit').value);
+  const prepaid = parseNum(document.getElementById('prepaid').value);
+  const r = calcIncomeTax(total, family, otherDeduct, taxCredit, prepaid);
+  const isRefund = r.diff>=0;
+  document.getElementById('payLabel').textContent = isRefund ? '예상 환급액' : '예상 추가납부액';
+  document.getElementById('payAmount').textContent = fmt(Math.abs(r.diff));
+  document.getElementById('paySub').textContent = isRefund
+    ? '기납부세액이 결정세액보다 많아 돌려받는 금액입니다. 신고 후 환급까지 1~2개월 정도 걸릴 수 있습니다.'
+    : '결정세액이 기납부세액보다 많아 추가로 내야 하는 금액입니다. 2027년 5월 31일까지 신고·납부하세요.';
+  document.getElementById('rTotal').textContent = fmt(r.total)+'원';
+  document.getElementById('rBasic').textContent = fmt(r.basic)+'원';
+  document.getElementById('rOther').textContent = fmt(r.otherDeduct)+'원';
+  document.getElementById('rDeduct').textContent = fmt(r.deduct)+'원';
+  document.getElementById('rBase').textContent = fmt(r.base)+'원';
+  document.getElementById('rTax').textContent = fmt(r.tax)+'원';
+  document.getElementById('rCredit').textContent = fmt(r.taxCredit)+'원';
+  document.getElementById('rFinal').textContent = fmt(r.finalTax)+'원';
+  document.getElementById('rLocal').textContent = fmt(r.localTax)+'원';
+  document.getElementById('rFinalTotal').textContent = fmt(r.finalTotal)+'원';
+  document.getElementById('rPrepaid').textContent = fmt(r.prepaid)+'원';
+  document.getElementById('rDiffLabel').textContent = isRefund ? '환급액' : '추가납부액';
+  document.getElementById('rDiff').textContent = fmt(Math.abs(r.diff))+'원';
+  renderTable();
+  const url = new URL(location.href);
+  url.searchParams.set('total', total);
+  url.searchParams.set('family', family);
+  url.searchParams.set('other', otherDeduct);
+  url.searchParams.set('credit', taxCredit);
+  url.searchParams.set('prepaid', prepaid);
+  history.replaceState(null,'',url);
+}
+document.getElementById('calcBtn').addEventListener('click', calc);
+['total','otherDeduct','taxCredit','prepaid'].forEach(function(id){
+  const el=document.getElementById(id);
+  el.addEventListener('input', function(){ formatInput(el); calc(); });
+  el.addEventListener('blur', function(){ formatInput(el); });
+});
+document.getElementById('family').addEventListener('change', calc);
+document.querySelectorAll('.jump button').forEach(function(b){ b.addEventListener('click', function(){
+  const row = document.getElementById('row-'+b.dataset.jump);
+  if(row) row.scrollIntoView({behavior:'smooth', block:'center'});
+});});
+document.querySelectorAll('.quick button').forEach(function(b){ b.addEventListener('click', function(){
+  document.getElementById('total').value = Number(b.dataset.total).toLocaleString('ko-KR'); calc();
+});});
+document.getElementById('shareBtn').addEventListener('click', async function(){
+  try{ await navigator.clipboard.writeText(location.href); alert('결과 링크를 복사했어요.'); }
+  catch(e){ prompt('이 링크를 복사하세요', location.href); }
+});
+(function(){
+  const p=new URLSearchParams(location.search);
+  if(p.get('total')) document.getElementById('total').value = Number(p.get('total')).toLocaleString('ko-KR');
+  if(p.get('family')) document.getElementById('family').value=p.get('family');
+  ['otherDeduct','taxCredit','prepaid'].forEach(function(id){
+    if(p.get(id==='otherDeduct'?'other':id==='taxCredit'?'credit':'prepaid')) document.getElementById(id).value = Number(p.get(id==='otherDeduct'?'other':id==='taxCredit'?'credit':'prepaid')).toLocaleString('ko-KR');
+  });
+  calc();
+})();
+</script>
+</body>
+</html>

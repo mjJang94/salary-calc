@@ -161,6 +161,8 @@ footer a{margin:0 8px}
 <a href="/yearend">연말정산</a>
 <a href="/vat">부가세</a>
 <a href="/acquisition">취득세</a>
+<a href="/incometax">종소세</a>
+<a href="/cartax">자동차세</a>
 </div>
 </nav>
 </header>
@@ -206,14 +208,14 @@ footer a{margin:0 8px}
 
 <label for="resignType">퇴사 사유</label>
 <select id="resignType">
-<option value="involuntary" selected>비자발적 — 권고사직·계약만료·해고 등</option>
+<option value="involuntary" selected>비자발적 (권고사직·계약만료·해고 등)</option>
 <option value="voluntary">자발적 퇴사</option>
 </select>
 <p class="hint">자발적 퇴사는 원칙적으로 실업급여를 받을 수 없습니다. 정당한 사유가 있으면 고용센터 확인이 필요합니다.</p>
 
 <label for="periodOverride">고용보험 가입기간 (자동 계산을 바꾸고 싶을 때만)</label>
 <select id="periodOverride">
-<option value="auto" selected>자동 — 입사일·퇴사일로 계산</option>
+<option value="auto" selected>자동 (입사일·퇴사일로 계산)</option>
 <option value="lt1">1년 미만</option>
 <option value="1-3">1년 이상 ~ 3년 미만</option>
 <option value="3-5">3년 이상 ~ 5년 미만</option>
@@ -337,7 +339,7 @@ footer a{margin:0 8px}
 </section>
 <div class="ad-slot"><!-- AdSense 승인 후 여기에 광고 코드를 넣습니다 --></div>
 </main>
-<footer>© 2026 연봉 실수령액 계산기 · 계산 결과는 추정치입니다.<br><a href="/salary">연봉 실수령액</a> · <a href="/monthly">월급 실수령액</a> · <a href="/retirement">퇴직금·실업급여</a> · <a href="/customs">해외직구 총비용</a> · <a href="/loan">대출이자</a> · <a href="/juhyu">주휴수당</a> · <a href="/used">중고거래</a> · <a href="/yearend">연말정산</a> · <a href="/vat">부가세</a> · <a href="/acquisition">취득세</a> · <a href="/subsidies">정부지원금</a> · <a href="/license">자격증 일정</a> · <a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a></footer>
+<footer>© 2026 연봉 실수령액 계산기 · 계산 결과는 추정치입니다.<br><a href="/salary">연봉 실수령액</a> · <a href="/monthly">월급 실수령액</a> · <a href="/retirement">퇴직금·실업급여</a> · <a href="/customs">해외직구 총비용</a> · <a href="/loan">대출이자</a> · <a href="/juhyu">주휴수당</a> · <a href="/used">중고거래</a> · <a href="/yearend">연말정산</a> · <a href="/vat">부가세</a> · <a href="/acquisition">취득세</a> · <a href="/incometax">종소세</a> · <a href="/cartax">자동차세</a> · <a href="/subsidies">정부지원금</a> · <a href="/license">자격증 일정</a> · <a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a></footer>
 <script>
 const fmt = n => Math.round(n).toLocaleString('ko-KR');
 const parseNum = s => Number(String(s||'').replace(/[^0-9]/g,'')) || 0;

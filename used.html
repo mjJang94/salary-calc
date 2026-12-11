@@ -170,6 +170,8 @@ footer a{margin:0 8px}
 <a href="/yearend">연말정산</a>
 <a href="/vat">부가세</a>
 <a href="/acquisition">취득세</a>
+<a href="/incometax">종소세</a>
+<a href="/cartax">자동차세</a>
 </div>
 </nav>
 </header>
@@ -191,11 +193,11 @@ footer a{margin:0 8px}
 <div class="field-row">
 <label for="mode">거래 방식</label>
 <select id="mode">
-<option value="daangn-direct" selected>당근 직거래 (판매자 0% · 구매자 0%)</option>
-<option value="daangn-safe">당근 안심결제·바로구매 (판매자 0% · 구매자 3.3%)</option>
-<option value="joongna-seller">중고나라 안심결제 — 판매자 기준 (판매자 2.5%)</option>
-<option value="joongna-buyer">중고나라 안심결제 — 구매자 기준 (구매자 3.5%)</option>
-<option value="bunjang">번개장터 안전결제 (판매자 6% · 구매자 0%)</option>
+<option value="daangn-direct" selected>당근 직거래 (판매자 0%, 구매자 0%)</option>
+<option value="daangn-safe">당근 안심결제·바로구매 (판매자 0%, 구매자 3.3%)</option>
+<option value="joongna-seller">중고나라 안심결제 판매자 기준 (판매자 2.5%)</option>
+<option value="joongna-buyer">중고나라 안심결제 구매자 기준 (구매자 3.5%)</option>
+<option value="bunjang">번개장터 안전결제 (판매자 6%, 구매자 0%)</option>
 </select>
 </div>
 <p class="hint" id="modeHint">동네에서 직접 만나 거래하면 수수료가 없습니다. 안심결제를 쓰면 구매자가 3.3%를 냅니다.</p>
@@ -336,7 +338,7 @@ footer a{margin:0 8px}
 </section>
 <div class="ad-slot"><!-- AdSense 승인 후 여기에 광고 코드를 넣습니다 --></div>
 </main>
-<footer>© 2026 연봉 실수령액 계산기 · 계산 결과는 추정치입니다.<br><a href="/salary">연봉 실수령액</a> · <a href="/monthly">월급 실수령액</a> · <a href="/retirement">퇴직금·실업급여</a> · <a href="/customs">해외직구 총비용</a> · <a href="/loan">대출이자</a> · <a href="/juhyu">주휴수당</a> · <a href="/used">중고거래</a> · <a href="/yearend">연말정산</a> · <a href="/vat">부가세</a> · <a href="/acquisition">취득세</a> · <a href="/subsidies">정부지원금</a> · <a href="/license">자격증 일정</a> · <a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a></footer>
+<footer>© 2026 연봉 실수령액 계산기 · 계산 결과는 추정치입니다.<br><a href="/salary">연봉 실수령액</a> · <a href="/monthly">월급 실수령액</a> · <a href="/retirement">퇴직금·실업급여</a> · <a href="/customs">해외직구 총비용</a> · <a href="/loan">대출이자</a> · <a href="/juhyu">주휴수당</a> · <a href="/used">중고거래</a> · <a href="/yearend">연말정산</a> · <a href="/vat">부가세</a> · <a href="/acquisition">취득세</a> · <a href="/incometax">종소세</a> · <a href="/cartax">자동차세</a> · <a href="/subsidies">정부지원금</a> · <a href="/license">자격증 일정</a> · <a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a></footer>
 <script>
 const fmt = n => Math.round(n).toLocaleString('ko-KR');
 const parseNum = s => Number(String(s||'').replace(/[^0-9]/g,'')) || 0;
