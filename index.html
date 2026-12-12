@@ -157,6 +157,12 @@ footer a{margin:0 8px}
 .ad-slot{background:none;border:0;margin:0;display:flex;align-items:center;justify-content:center}
 .ad-slot:not(:empty){min-height:90px;margin:32px 0}
 @media(max-width:480px){.hub-grid{grid-template-columns:repeat(2,1fr)}.hub-card .t{font-size:15px}}
+.season-list{display:grid;gap:10px}
+.season-item{display:flex;align-items:center;gap:12px;border:1px solid #e5e7eb;border-radius:14px;padding:14px 16px;text-decoration:none;background:#fff}
+.season-item:hover{border-color:#2563eb}
+.season-dday{flex:0 0 auto;background:#fff;color:#2563eb;border:1px solid #2563eb;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:800}
+.season-item .t{display:block;font-size:16px;font-weight:800;color:#111827}
+.season-item .d{display:block;font-size:13px;color:#6b7280;margin-top:2px}
 header{padding-bottom:24px}
 header p{margin-bottom:0}
 </style>
@@ -190,6 +196,25 @@ header p{margin-bottom:0}
 <a href="/jongbu">종부세</a>
 </div>
 </div>
+
+<!-- ============ 12월 일정 ============ -->
+<section class="card plain" id="seasonCard">
+<h2>12월, 놓치면 안 되는 일정</h2>
+<div class="season-list">
+<a class="season-item" href="/jongbu" data-date="2026-12-15"><span class="season-dday"></span><span><span class="t">종부세 납부 마감</span><span class="d">12월 15일까지 · 내 종부세 얼마인지 계산해보기</span></span></a>
+<a class="season-item" href="/cartax" data-date="2026-12-16" data-until="2026-12-31"><span class="season-dday"></span><span><span class="t">자동차세 2기분 납부</span><span class="d">12월 16일부터 31일까지 · 배기량·차령별 세액 확인하기</span></span></a>
+<a class="season-item" href="/license" data-date="2026-12-18"><span class="season-dday"></span><span><span class="t">자격증 2차 합격자 발표</span><span class="d">12월 18일 오전 9시 · 기사·기능사 등 중앙채점 종목</span></span></a>
+</div>
+</section>
+<script>
+(function(){var now=new Date();now.setHours(0,0,0,0);var visible=0;
+document.querySelectorAll('.season-item').forEach(function(el){
+var d=new Date(el.dataset.date+'T00:00:00');var until=new Date((el.dataset.until||el.dataset.date)+'T00:00:00');
+if(now>until){el.style.display='none';return;}
+visible++;var diff=Math.round((d-now)/86400000);
+el.querySelector('.season-dday').textContent=diff>0?'D-'+diff:(diff===0?'오늘':'진행 중');});
+if(!visible)document.getElementById('seasonCard').style.display='none';})();
+</script>
 
 <!-- ============ 많이 찾는 계산기 ============ -->
 <section class="card plain">
