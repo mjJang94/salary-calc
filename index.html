@@ -197,23 +197,29 @@ header p{margin-bottom:0}
 </div>
 </div>
 
-<!-- ============ 12월 일정 ============ -->
+<!-- ============ 12월·1월 일정 ============ -->
 <section class="card plain" id="seasonCard">
-<h2>12월, 놓치면 안 되는 일정</h2>
+<h2 id="seasonTitle">12월, 놓치면 안 되는 일정</h2>
 <div class="season-list">
 <a class="season-item" href="/jongbu" data-date="2026-12-15"><span class="season-dday"></span><span><span class="t">종부세 납부 마감</span><span class="d">12월 15일까지 · 내 종부세 얼마인지 계산해보기</span></span></a>
 <a class="season-item" href="/cartax" data-date="2026-12-16" data-until="2026-12-31"><span class="season-dday"></span><span><span class="t">자동차세 2기분 납부</span><span class="d">12월 16일부터 31일까지 · 배기량·차령별 세액 확인하기</span></span></a>
 <a class="season-item" href="/license" data-date="2026-12-18"><span class="season-dday"></span><span><span class="t">자격증 2차 합격자 발표</span><span class="d">12월 18일 오전 9시 · 기사·기능사 등 중앙채점 종목</span></span></a>
+<a class="season-item" href="/yearend" data-date="2026-12-31"><span class="season-dday"></span><span><span class="t">연말정산 공제 지출 마감</span><span class="d">12월 31일까지 · 카드·연금저축·IRP·기부금은 이날까지 낸 것만 공제</span></span></a>
+<a class="season-item" href="/license" data-from="2027-01-01" data-date="2027-01-05" data-until="2027-01-18"><span class="season-dday"></span><span><span class="t">자격증 1차 접수 시작</span><span class="d">기능사·기술사·기능장 1월 5일, 기사·산업기사 1월 18일</span></span></a>
+<a class="season-item" href="/yearend" data-from="2027-01-01" data-date="2027-01-15" data-until="2027-01-31"><span class="season-dday"></span><span><span class="t">연말정산 간소화 개통</span><span class="d">1월 15일 개통 · 환급액 미리 계산해보기</span></span></a>
+<a class="season-item" href="/cartax" data-from="2027-01-01" data-date="2027-01-16" data-until="2027-02-01"><span class="season-dday"></span><span><span class="t">자동차세 연납</span><span class="d">1월 16일부터 2월 1일까지 · 연납하면 약 4.58% 공제</span></span></a>
 </div>
 </section>
 <script>
 (function(){var now=new Date();now.setHours(0,0,0,0);var visible=0;
 document.querySelectorAll('.season-item').forEach(function(el){
 var d=new Date(el.dataset.date+'T00:00:00');var until=new Date((el.dataset.until||el.dataset.date)+'T00:00:00');
-if(now>until){el.style.display='none';return;}
+var from=el.dataset.from?new Date(el.dataset.from+'T00:00:00'):null;
+if(now>until||(from&&now<from)){el.style.display='none';return;}
 visible++;var diff=Math.round((d-now)/86400000);
 el.querySelector('.season-dday').textContent=diff>0?'D-'+diff:(diff===0?'오늘':'진행 중');});
-if(!visible)document.getElementById('seasonCard').style.display='none';})();
+if(!visible)document.getElementById('seasonCard').style.display='none';
+else if(now>=new Date('2027-01-01T00:00:00'))document.getElementById('seasonTitle').textContent='1월, 놓치면 안 되는 일정';})();
 </script>
 
 <!-- ============ 많이 찾는 계산기 ============ -->
