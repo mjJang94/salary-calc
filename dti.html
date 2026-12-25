@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S4EBERDZGF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-S4EBERDZGF');</script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="color-scheme" content="light">
+<title>DTI 계산기 | 총부채상환비율, 규제지역 40%·DSR 차이</title>
+<meta name="description" content="연소득, 지역, 주택담보대출 금액과 기타대출 잔액을 넣으면 총부채상환비율 DTI와 지역별 한도(규제지역 40%, 조정대상지역 50%, 수도권 비규제 60%, 생애최초·정책모기지 60%) 통과 여부, DTI 기준 최대 주담대와 DSR 비교를 바로 계산합니다.">
+<meta property="og:title" content="DTI 계산기 - 내 소득으로 주담대 얼마까지">
+<meta property="og:description" content="DTI 한도 통과 여부와 DSR 중 무엇이 먼저 걸리는지 한 번에.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.saengcalc.com/dti">
+<meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://www.saengcalc.com/dti">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta property="og:image" content="https://www.saengcalc.com/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:image" content="https://www.saengcalc.com/og-image.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"DTI 계산기","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.saengcalc.com/"},{"@type":"ListItem","position":2,"name":"DTI 계산기","item":"https://www.saengcalc.com/dti"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"연소득 8,000만원, 주담대 4억원을 받으면 DTI가 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"금리 연 4.5%, 만기 30년 원리금균등이면 연간 원리금이 약 2,432만원입니다. 신용대출 등 기타대출 잔액 3,000만원이 있으면 DTI에는 추정금리 연 5.65%를 곱한 이자 약 170만원만 더해져 DTI는 약 32.5%입니다. 규제지역 한도 40% 안이라 DTI만으로는 최대 약 4억 9,841만원까지 계산됩니다. 다만 같은 조건의 DSR은 기타대출 원금까지 들어가 약 40.0%라, 실제 은행 한도는 DSR 40%에 먼저 걸려 약 3억 9,973만원 수준입니다."}},{"@type":"Question","name":"DTI와 DSR은 무엇이 다른가요?","acceptedAnswer":{"@type":"Answer","text":"둘 다 연소득 대비 연간 상환 부담 비율이지만 분자가 다릅니다. DTI는 주택담보대출 원리금에 기타대출은 이자만 더하고, DSR은 신용대출 등 기타대출 원금까지 더합니다. 신용대출 3,000만원, 연 5.5%라면 DTI에는 이자 165만원만 들어가지만 DSR에는 5년 분할로 본 원금 600만원을 더한 765만원이 들어갑니다. 그래서 대부분 은행 주담대 한도는 DSR이 먼저 걸리고, DTI는 규제지역과 디딤돌·보금자리론 같은 정책모기지 심사에서 함께 봅니다."}},{"@type":"Question","name":"서울에서 집을 사면 DTI 한도가 몇 %인가요?","acceptedAnswer":{"@type":"Answer","text":"2026년 12월 기준 서울 전역은 투기과열지구이자 조정대상지역이라 일반 차주 DTI 한도는 40%입니다. 생애최초 주택구입자와 서민·실수요자는 규제지역에서도 60%를 적용받고, 디딤돌대출 등 정책모기지도 상품 기준 60%가 적용됩니다. 조정대상지역만 해당하면 50%, 수도권 비규제지역은 60%이며, 지방 비규제지역은 DTI 규제 자체가 없어 DSR로 심사합니다."}},{"@type":"Question","name":"기타대출 이자는 실제 금리로 계산하나요?","acceptedAnswer":{"@type":"Answer","text":"아닙니다. 은행업감독업무시행세칙상 DTI의 기타부채 이자는 실제 약정금리가 아니라 기타부채 총잔액에 평균 대출금리를 곱해 산출합니다. 평균 대출금리는 한국은행이 매월 발표하는 예금은행 가중평균 가계대출금리(잔액 기준)에 1%포인트를 더한 값입니다. 이 계산기는 2026년 10월말 기준 연 5.65%를 기본값으로 두었고, 직접 바꿔 입력할 수 있습니다. 대환 예정 대출과 예적금 담보대출 잔액은 기타부채에서 빠집니다."}},{"@type":"Question","name":"원금균등과 만기일시는 DTI가 어떻게 달라지나요?","acceptedAnswer":{"@type":"Answer","text":"같은 4억원, 연 4.5%, 30년이라도 상환 방식에 따라 첫해 연간 원리금이 다릅니다. 원리금균등은 약 2,432만원, 원금균등은 첫해 약 3,106만원으로 더 큽니다. 만기일시는 이자에 원금을 대출 연수로 나눈 금액을 더해 약 3,133만원으로 계산합니다. 연소득 8,000만원, 기타대출 잔액 3,000만원 조건이면 DTI는 원리금균등 약 32.5%, 만기일시 약 41.3%로 규제지역 한도 40%를 넘을 수 있습니다."}},{"@type":"Question","name":"DTI 한도 안에 들면 그만큼 다 받을 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"아닙니다. 최종 한도는 LTV 한도, 수도권·규제지역 주택가격별 금액 상한, 스트레스 금리를 더한 DSR 한도, DTI 한도 중 가장 작은 금액입니다. 선순위채권과 임대보증금, 방공제, 은행 심사 기준이 더해지면 실제 승인 금액은 더 줄어들 수 있습니다. LTV 계산기와 DSR 계산기에서 나머지 기준도 함께 확인하세요."}}]}</script>
+<style>
+:root{color-scheme:light}html{color-scheme:light}button{color:#111827;font:inherit}input,select{color:#111827;background-color:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;color:#111827;background:#f8fafc;line-height:1.6}
+header{background:#0f172a;color:#fff;padding:24px 16px 0;text-align:center}
+header h1{margin:0 0 8px;font-size:26px;line-height:1.3}.brand{display:inline-block;color:#94a3b8;font-size:14px;font-weight:700;text-decoration:none;margin-bottom:6px}.brand:hover{color:#fff}.crumb{margin:16px 0}.crumb ol{display:flex;align-items:center;flex-wrap:wrap;gap:4px;list-style:none;margin:0;padding:0;font-size:13px;line-height:1.5}.crumb a{color:#6b7280;text-decoration:none}.crumb a:hover{color:#111827;text-decoration:underline}.crumb .sep{color:#d1d5db;font-size:12px}.crumb [aria-current]{color:#111827;font-weight:700}
+header p{margin:0 0 16px;color:#cbd5e1;font-size:15px;word-break:keep-all}
+nav{display:block;max-width:720px;margin:0 auto;padding:0 16px}
+.nav-top{display:flex;gap:0}
+.nav-top a{flex:1;padding:13px 8px;border:0;border-radius:0;background:#1e293b;color:#cbd5e1;font-size:16px;font-weight:700;cursor:pointer;text-decoration:none;text-align:center}
+.nav-top a:first-child{border-radius:16px 0 0 0}
+.nav-top a:last-child{border-radius:0 16px 0 0}
+.nav-top a.active{background:#fff;color:#111827}
+.nav-sub{display:flex;flex-wrap:wrap;gap:6px;overflow-x:auto;background:#fff;border-radius:0;padding:10px 12px;scrollbar-width:none}
+.nav-sub::-webkit-scrollbar{display:none}
+.nav-sub a{flex:0 0 auto;padding:8px 14px;border:1px solid #e5e7eb;border-radius:999px;color:#374151;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;background:#f9fafb}
+.nav-sub a.active{background:#2563eb;border-color:#2563eb;color:#fff}
+main{max-width:720px;margin:0 auto;padding:0 16px 48px}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:20px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.card.plain{border-radius:16px;border-top:1px solid #e5e7eb;margin-top:16px}
+label{display:block;font-weight:700;margin:16px 0 6px;font-size:15px}
+input,select{width:100%;padding:14px 16px;border:1.5px solid #e5e7eb;border-radius:12px;font-size:17px;font-weight:500;background-color:#f2f4f6}
+input:focus,select:focus{outline:none;border-color:#2563eb;background-color:#fff;box-shadow:0 0 0 3px rgba(37,99,235,.12)}
+select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%23191f28' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;background-size:14px 9px;padding-right:48px;font-weight:600}
+.field-row{display:block;margin:16px 0 6px}
+.field-row label{display:block;margin:0 0 6px;font-size:15px}
+.field-row select,.field-row input{width:100%;max-width:none;margin-left:0}
+.hint{font-size:13px;color:#6b7280;margin-top:6px}
+.quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.quick button{border:1px solid #d1d5db;background:#fff;color:#111827;border-radius:999px;padding:8px 13px;font-size:14px;cursor:pointer}
+.quick button:hover{border-color:#2563eb;color:#2563eb}
+.calc-btn{width:100%;margin-top:20px;padding:15px;background:#2563eb;color:#fff;border:0;border-radius:12px;font-size:18px;font-weight:800;cursor:pointer}
+.result{background:#eff6ff;border:1px solid #bfdbfe}
+.big{font-size:34px;font-weight:900;color:#1d4ed8;margin:4px 0}
+.big small{font-size:16px;color:#374151;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
+td,th{padding:9px 4px;border-bottom:1px solid #e5e7eb}
+td:last-child,th:last-child{text-align:right}
+th{font-size:13px;color:#6b7280;text-align:right}
+th:first-child,td:first-child{text-align:left}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tr.total td{font-size:17px;color:#1d4ed8}
+.note{font-size:13px;color:#6b7280;background:#f9fafb;border:1px solid #e5e7eb;border-radius:10px;padding:12px;margin-top:12px}
+.warn{font-size:14px;color:#92400e;background:#fef3c7;border:1px solid #fcd34d;border-radius:10px;padding:12px;margin-top:12px}
+.warn b{color:#92400e}
+h2{font-size:20px;margin:0 0 10px}
+h3{font-size:16px;margin:18px 0 6px}
+ul,ol{padding-left:20px}
+a{color:#2563eb}
+footer{text-align:center;color:#6b7280;font-size:13px;padding:24px 16px}
+footer a{margin:0 8px}
+.table-wrap{overflow-x:auto;margin-top:12px}
+.table-wrap table{min-width:560px}
+@media(max-width:480px){header h1{font-size:22px}.big{font-size:30px}.nav-top a{font-size:14px}.nav-sub a{font-size:13px;padding:7px 12px}.field-row label{font-size:14px}}
+@media(max-width:752px){nav{margin:0 -16px;max-width:none;padding:0}}.ad-slot{background:none;border:0;margin:0;display:flex;align-items:center;justify-content:center}
+.ad-slot:not(:empty){min-height:90px;margin:32px 0}
+input[type=range]{padding:0;border:0;background:transparent;accent-color:#2563eb;box-shadow:none}
+input[type=range]:focus{box-shadow:none;background:transparent}
+.table-scroll{max-height:440px;overflow:auto;margin-top:12px;border:1px solid #e5e7eb;border-radius:12px}.table-scroll table{margin-top:0}.table-scroll thead th{position:sticky;top:0;background:#fff;padding:10px 12px}.table-scroll td{padding:8px 12px}textarea{width:100%;min-height:220px;padding:14px 16px;border:1.5px solid #e5e7eb;border-radius:12px;font-size:16px;line-height:1.7;background-color:#f2f4f6;color:#111827;resize:vertical;font-family:inherit}textarea:focus{outline:none;border-color:#2563eb;background-color:#fff;box-shadow:0 0 0 3px rgba(37,99,235,.12)}.bar{height:14px;background:#e5e7eb;border-radius:999px;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:#2563eb;border-radius:999px;transition:width .15s}.bar.over i{background:#dc2626}.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.stat{background:#f9fafb;border:1px solid #e5e7eb;border-radius:12px;padding:12px}.stat .v{font-size:24px;font-weight:900;color:#1d4ed8}.stat .k{font-size:13px;color:#6b7280;font-weight:700}</style>
+</head>
+<header><a class="brand" href="/">⌂ 생활계산기</a><h1>DTI 계산기</h1>
+<p>총부채상환비율 DTI와 지역별 한도, DSR과 비교한 실제 한도를 바로 계산합니다</p>
+<nav><div class="nav-top"><a href="/salary" class="active">계산기</a><a href="/subsidies">생활</a></div><div class="nav-sub">
+<a href="/salary">연봉</a>
+<a href="/monthly">월급</a>
+<a href="/retirement">퇴직</a>
+<a href="/customs">해외직구비용 계산기</a>
+<a href="/loan">대출이자</a>
+<a href="/juhyu">주휴수당</a>
+<a href="/used">중고거래</a>
+<a href="/yearend">연말정산</a>
+<a href="/vat">부가세</a>
+<a href="/acquisition">취득세</a>
+<a href="/incometax">종소세</a>
+<a href="/cartax">자동차세</a>
+<a href="/capitalgains">양도세</a>
+<a href="/jongbu">종부세</a>
+<a href="/interest">이자</a>
+<a href="/annualleave">연차수당</a>
+<a href="/dsr">DSR</a>
+<a href="/gifttax">증여세</a>
+<a href="/brokerfee">중개수수료</a>
+<a href="/pyeong">평수</a>
+<a href="/age">만나이</a>
+<a href="/parentalleave">육아휴직급여</a>
+<a href="/electricity">전기요금</a>
+<a href="/gas">도시가스요금</a>
+<a href="/charcount">글자수세기</a>
+<a href="/stockavg">물타기</a>
+<a href="/insurance">4대보험</a>
+<a href="/dividend">배당금</a>
+<a href="/cheongyak" >청약가점</a>
+
+<a href="/ltv">LTV</a>
+<a href="/dti" class="active">DTI</a>
+<a href="/youth-future-savings">청년미래적금</a>
+<a href="/youth-monthly-rent">청년월세</a>
+</div></nav></header>
+<main>
+<nav class="crumb" aria-label="경로"><ol><li><a href="/">⌂ 홈</a></li><li class="sep" aria-hidden="true">›</li><li><a href="/salary">계산기</a></li><li class="sep" aria-hidden="true">›</li><li aria-current="page">DTI 계산기</li></ol></nav>
+
+<div class="card">
+<label for="income" style="margin-top:0">연소득 (세전, 증빙 기준, 원)</label>
+<input id="income" type="text" inputmode="numeric" value="80,000,000">
+<p class="hint">근로소득자는 원천징수영수증 총급여, 사업소득자는 소득금액증명원 소득금액이 기준입니다. 부부 합산이 되는 상품이면 합계를 넣으세요.</p>
+<div class="field-row"><label for="region">지역과 상품 구분</label>
+<select id="region"><option value="40" selected>규제지역, 서울 전역과 경기 일부, 한도 40%</option><option value="50">조정대상지역만 해당, 한도 50%</option><option value="60">수도권 비규제지역, 인천과 나머지 경기, 한도 60%</option><option value="0">지방 비규제지역, DTI 규제 없음</option><option value="60p">정책모기지, 디딤돌과 보금자리론, 한도 60%</option></select></div>
+<p class="hint">규제지역은 2026년 12월 기준 서울 25개 구 전부와 경기 과천·광명·성남·수원·안양 동안·용인 수지·기흥·의왕·하남·화성 동탄·구리 등입니다.</p>
+<div class="field-row"><label for="status">차주 구분</label>
+<select id="status"><option value="general" selected>일반 차주</option><option value="special">생애최초 주택구입 또는 서민·실수요자, 규제지역에서도 60%</option></select></div>
+<label for="loan">새로 받을 주택담보대출 금액 (원)</label>
+<input id="loan" type="text" inputmode="numeric" value="400,000,000">
+<div class="field-row"><label for="rate">주택담보대출 금리 (연 %)</label><input id="rate" type="number" inputmode="decimal" step="0.01" min="0" value="4.5"></div>
+<div class="field-row"><label for="years">대출 만기</label>
+<select id="years"><option value="10">10년</option><option value="15">15년</option><option value="20">20년</option><option value="30" selected>30년</option><option value="40">40년</option></select></div>
+<div class="field-row"><label for="repay">상환 방식</label>
+<select id="repay"><option value="annuity" selected>원리금균등, 매달 같은 금액</option><option value="principal">원금균등, 첫해 부담이 큼</option><option value="bullet">만기일시, 이자에 원금을 연수로 나눠 더함</option></select></div>
+<label for="existing">기존 주택담보대출 연간 원리금 (원)</label>
+<input id="existing" type="text" inputmode="numeric" value="0">
+<label for="other">기타대출 잔액 합계 (원)</label>
+<input id="other" type="text" inputmode="numeric" value="30,000,000">
+<p class="hint">신용대출, 마이너스통장 사용 잔액, 카드론, 자동차 할부 등 주담대가 아닌 대출 잔액입니다. DTI에는 원금이 아니라 이자만 들어갑니다.</p>
+<div class="field-row"><label for="otherRate">기타대출 추정금리 (연 %)</label><input id="otherRate" type="number" inputmode="decimal" step="0.01" min="0" value="5.65"></div>
+<p class="hint">실제 약정금리가 아니라 한국은행 가계대출 평균금리에 1%포인트를 더한 값으로 계산하는 것이 규정입니다. 기본값은 2026년 10월말 기준 연 5.65%입니다.</p>
+<div class="result" style="border-radius:12px;padding:14px;margin-top:20px"><h2>계산 결과</h2>
+<div class="big"><span id="dtiVal">-</span> <small id="dtiVerdict"></small></div>
+<table><tbody id="rows"></tbody></table>
+<div class="note">계산식: DTI = (새 주담대 연간 원리금 + 기존 주담대 연간 원리금 + 기타대출 잔액 × 추정금리) ÷ 연소득 × 100. 기준일 2026년 12월 26일, 은행업감독규정 별표 6과 감독업무시행세칙 별표 18의 산식을 따릅니다. 최대 금액은 만원 단위 절사입니다. 실제 승인 금액은 LTV, 주택가격별 금액 상한, 스트레스 DSR, 은행 심사에 따라 달라집니다.</div>
+</div>
+<div class="ad-slot" aria-hidden="true"></div>
+</div>
+
+<div class="card plain">
+<h2>지역·차주별 DTI 한도 한눈에 보기</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>구분</th><th class="num">일반 차주</th><th class="num">생애최초·서민실수요</th></tr></thead>
+<tbody>
+<tr><td>투기지역·투기과열지구, 서울 전역 등</td><td class="num">40%</td><td class="num">60%</td></tr>
+<tr><td>조정대상지역</td><td class="num">50%</td><td class="num">60%</td></tr>
+<tr><td>수도권 비규제지역, 인천과 나머지 경기</td><td class="num">60%</td><td class="num">60%</td></tr>
+<tr><td>지방 비규제지역</td><td class="num">규제 없음</td><td class="num">규제 없음</td></tr>
+<tr><td>정책모기지, 디딤돌·보금자리론</td><td class="num">60%, 상품 기준</td><td class="num">60%, 상품 기준</td></tr>
+</tbody></table></div>
+<p>DTI는 기타대출의 이자만 보기 때문에, 신용대출이 있어도 DSR보다 부담이 작게 잡힙니다. 그래서 은행 주담대는 DSR 40%가 먼저 걸리는 경우가 많고, DTI는 규제지역과 정책모기지 심사에서 함께 확인하는 기준입니다. 위 결과의 DSR 어림은 기타대출 원금을 5년 분할로 보고 스트레스 금리는 더하지 않은 값이라, 실제 스트레스 DSR 한도는 <a href="/dsr">DSR 계산기</a>에서 확인하세요.</p>
+<h3>연소득별 DTI 기준 최대 주담대</h3>
+<p>지금 입력한 지역·금리·만기·기타대출 조건 그대로, 연소득만 바꿨을 때 DTI 한도 안에서 받을 수 있는 최대 금액입니다.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>연소득</th><th class="num">연간 허용 상환액</th><th class="num">최대 주담대</th></tr></thead>
+<tbody id="incomeRows"></tbody></table></div>
+</div>
+
+<div class="card plain">
+<h2>자주 묻는 질문</h2>
+<h3>연소득 8,000만원, 주담대 4억원을 받으면 DTI가 얼마인가요?</h3><p>금리 연 4.5%, 만기 30년 원리금균등이면 연간 원리금이 약 2,432만원입니다. 신용대출 등 기타대출 잔액 3,000만원이 있으면 DTI에는 추정금리 연 5.65%를 곱한 이자 약 170만원만 더해져 DTI는 약 32.5%입니다. 규제지역 한도 40% 안이라 DTI만으로는 최대 약 4억 9,841만원까지 계산됩니다. 다만 같은 조건의 DSR은 기타대출 원금까지 들어가 약 40.0%라, 실제 은행 한도는 DSR 40%에 먼저 걸려 약 3억 9,973만원 수준입니다.</p>
+<h3>DTI와 DSR은 무엇이 다른가요?</h3><p>둘 다 연소득 대비 연간 상환 부담 비율이지만 분자가 다릅니다. DTI는 주택담보대출 원리금에 기타대출은 이자만 더하고, DSR은 신용대출 등 기타대출 원금까지 더합니다. 신용대출 3,000만원, 연 5.5%라면 DTI에는 이자 165만원만 들어가지만 DSR에는 5년 분할로 본 원금 600만원을 더한 765만원이 들어갑니다. 그래서 대부분 은행 주담대 한도는 DSR이 먼저 걸리고, DTI는 규제지역과 디딤돌·보금자리론 같은 정책모기지 심사에서 함께 봅니다.</p>
+<h3>서울에서 집을 사면 DTI 한도가 몇 %인가요?</h3><p>2026년 12월 기준 서울 전역은 투기과열지구이자 조정대상지역이라 일반 차주 DTI 한도는 40%입니다. 생애최초 주택구입자와 서민·실수요자는 규제지역에서도 60%를 적용받고, 디딤돌대출 등 정책모기지도 상품 기준 60%가 적용됩니다. 조정대상지역만 해당하면 50%, 수도권 비규제지역은 60%이며, 지방 비규제지역은 DTI 규제 자체가 없어 DSR로 심사합니다.</p>
+<h3>기타대출 이자는 실제 금리로 계산하나요?</h3><p>아닙니다. 은행업감독업무시행세칙상 DTI의 기타부채 이자는 실제 약정금리가 아니라 기타부채 총잔액에 평균 대출금리를 곱해 산출합니다. 평균 대출금리는 한국은행이 매월 발표하는 예금은행 가중평균 가계대출금리(잔액 기준)에 1%포인트를 더한 값입니다. 이 계산기는 2026년 10월말 기준 연 5.65%를 기본값으로 두었고, 직접 바꿔 입력할 수 있습니다. 대환 예정 대출과 예적금 담보대출 잔액은 기타부채에서 빠집니다.</p>
+<h3>원금균등과 만기일시는 DTI가 어떻게 달라지나요?</h3><p>같은 4억원, 연 4.5%, 30년이라도 상환 방식에 따라 첫해 연간 원리금이 다릅니다. 원리금균등은 약 2,432만원, 원금균등은 첫해 약 3,106만원으로 더 큽니다. 만기일시는 이자에 원금을 대출 연수로 나눈 금액을 더해 약 3,133만원으로 계산합니다. 연소득 8,000만원, 기타대출 잔액 3,000만원 조건이면 DTI는 원리금균등 약 32.5%, 만기일시 약 41.3%로 규제지역 한도 40%를 넘을 수 있습니다.</p>
+<h3>DTI 한도 안에 들면 그만큼 다 받을 수 있나요?</h3><p>아닙니다. 최종 한도는 LTV 한도, 수도권·규제지역 주택가격별 금액 상한, 스트레스 금리를 더한 DSR 한도, DTI 한도 중 가장 작은 금액입니다. 선순위채권과 임대보증금, 방공제, 은행 심사 기준이 더해지면 실제 승인 금액은 더 줄어들 수 있습니다. LTV 계산기와 DSR 계산기에서 나머지 기준도 함께 확인하세요.</p>
+<p>함께 보면 좋은 계산기: <a href="/ltv">LTV 계산기</a>, <a href="/dsr">DSR 계산기</a>, <a href="/loan">대출이자 계산기</a>, <a href="/acquisition">취득세 계산기</a>, <a href="/brokerfee">중개수수료 계산기</a>, <a href="/cheongyak">청약 가점 계산기</a></p>
+</div>
+<div class="ad-slot" aria-hidden="true"></div>
+</main>
+<footer>© 2026 DTI 계산기 · 계산 결과는 추정치입니다. 대출 승인을 보장하지 않습니다.<br><a href="/salary">연봉 실수령액</a> · <a href="/monthly">월급 실수령액</a> · <a href="/retirement">퇴직금·실업급여</a> · <a href="/customs">해외직구 총비용</a> · <a href="/loan">대출이자</a> · <a href="/juhyu">주휴수당</a> · <a href="/used">중고거래</a> · <a href="/yearend">연말정산</a> · <a href="/vat">부가세</a> · <a href="/acquisition">취득세</a> · <a href="/incometax">종소세</a> · <a href="/cartax">자동차세</a> · <a href="/capitalgains">양도세</a> · <a href="/jongbu">종부세</a> · <a href="/interest">이자</a> · <a href="/annualleave">연차수당</a> · <a href="/dsr">DSR</a> · <a href="/gifttax">증여세</a> · <a href="/brokerfee">중개수수료</a> · <a href="/pyeong">평수</a> · <a href="/age">만나이</a> · <a href="/parentalleave">육아휴직급여</a> · <a href="/electricity">전기요금</a> · <a href="/gas">도시가스요금</a> · <a href="/charcount">글자수세기</a> · <a href="/stockavg">물타기</a> · <a href="/insurance">4대보험</a> · <a href="/dividend">배당금</a> · <a href="/cheongyak">청약가점</a> · <a href="/ltv">LTV</a> · <a href="/dti">DTI</a>
+<a href="/youth-future-savings">청년미래적금</a> · <a href="/youth-monthly-rent">청년월세</a> · <a href="/subsidies">정부지원금</a> · <a href="/license">자격증 일정</a> · <a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a></footer>
+<script>
+function num(id){return parseFloat(String(document.getElementById(id).value).replace(/[^0-9.]/g,''))||0;}
+function fmt(n){return Math.round(n).toLocaleString('ko-KR');}
+function monthlyPay(p,annualRate,years){const r=annualRate/100/12,n=years*12;if(p<=0)return 0;if(r===0)return p/n;return p*r/(1-Math.pow(1+r,-n));}
+function annualPay(p,annualRate,years,repay){
+  if(p<=0)return 0;
+  if(repay==='bullet')return p*annualRate/100+p/years;
+  if(repay==='principal'){const r=annualRate/100/12,n=years*12,prin=p/n;let sum=0,bal=p;for(let i=0;i<Math.min(12,n);i++){sum+=prin+bal*r;bal-=prin;}return sum;}
+  return monthlyPay(p,annualRate,years)*12;
+}
+function maxLoan(annualBudget,annualRate,years,repay){
+  if(annualBudget<=0)return 0;
+  let lo=0,hi=annualBudget*years*2+100000000;
+  for(let i=0;i<60;i++){const mid=(lo+hi)/2;if(annualPay(mid,annualRate,years,repay)<=annualBudget)lo=mid;else hi=mid;}
+  return Math.floor(lo/10000)*10000;
+}
+function calcDti(income,region,status,loan,rate,years,repay,existing,other,otherRate){
+  let limit=parseInt(region,10);
+  if(status==='special'&&limit>0)limit=Math.max(limit,60);
+  const annual=annualPay(loan,rate,years,repay);
+  const otherInterest=other*otherRate/100;
+  const dti=income>0?(annual+existing+otherInterest)/income*100:0;
+  const budget=limit>0?income*limit/100-existing-otherInterest:Infinity;
+  const maxByDti=limit>0?maxLoan(budget,rate,years,repay):Infinity;
+  const dsrOther=other/5+otherInterest;
+  const dsr=income>0?(annual+existing+dsrOther)/income*100:0;
+  const maxByDsr=maxLoan(income*0.4-existing-dsrOther,rate,years,repay);
+  return {limit,annual,otherInterest,dti,budget,maxByDti,dsrOther,dsr,maxByDsr,monthly:monthlyPay(loan,rate,years)};
+}
+function render(){
+  const income=num('income'),region=document.getElementById('region').value,status=document.getElementById('status').value;
+  const loan=num('loan'),rate=num('rate'),years=parseInt(document.getElementById('years').value,10),repay=document.getElementById('repay').value;
+  const existing=num('existing'),other=num('other'),otherRate=num('otherRate');
+  const r=calcDti(income,region,status,loan,rate,years,repay,existing,other,otherRate);
+  document.getElementById('dtiVal').textContent='DTI '+r.dti.toFixed(1)+'%';
+  document.getElementById('dtiVerdict').textContent=r.limit===0?'규제 없음, 참고 비율':(r.dti<=r.limit?'한도 '+r.limit+'% 안':'한도 '+r.limit+'% 초과');
+  const rows=[
+    ['새 주담대 연간 원리금',fmt(r.annual)+'원, 월 '+fmt(r.monthly)+'원 어림'],
+    ['기타대출 연간 이자',fmt(r.otherInterest)+'원, 잔액 '+fmt(other)+'원 × 연 '+otherRate+'%'],
+    ['적용 DTI 한도',r.limit===0?'규제 없음':r.limit+'%, 연간 허용 '+fmt(income*r.limit/100)+'원'],
+    ['DTI 기준 최대 주담대',r.limit===0?'DTI로는 제한 없음':'약 '+fmt(r.maxByDti)+'원'],
+    ['같은 조건 DSR 어림',r.dsr.toFixed(1)+'%, 기타대출 원금 5년 분할 반영, 스트레스 금리 미반영'],
+    ['DSR 40% 기준 최대 주담대','약 '+fmt(r.maxByDsr)+'원, 실제 한도는 이쪽이 먼저 걸리는 경우가 많음']
+  ];
+  document.getElementById('rows').innerHTML=rows.map(x=>'<tr><td>'+x[0]+'</td><td class="num"><b>'+x[1]+'</b></td></tr>').join('');
+  const incomes=[40000000,60000000,80000000,100000000,120000000];
+  document.getElementById('incomeRows').innerHTML=incomes.map(inc=>{
+    const x=calcDti(inc,region,status,loan,rate,years,repay,existing,other,otherRate);
+    return '<tr><td>'+fmt(inc)+'원</td><td class="num">'+(x.limit===0?'규제 없음':fmt(inc*x.limit/100)+'원')+'</td><td class="num"><b>'+(x.limit===0?'DTI로는 제한 없음':'약 '+fmt(x.maxByDti)+'원')+'</b></td></tr>';
+  }).join('');
+}
+document.querySelectorAll('input,select').forEach(el=>{el.addEventListener('input',render);el.addEventListener('change',render);});
+render();
+</script>
+</body></html>
