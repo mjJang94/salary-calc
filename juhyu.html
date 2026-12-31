@@ -230,12 +230,12 @@ footer a{margin:0 8px}
 <nav class="crumb" aria-label="경로"><ol><li><a href="/">⌂ 홈</a></li><li class="sep" aria-hidden="true">›</li><li><a href="/salary">계산기</a></li><li class="sep" aria-hidden="true">›</li><li aria-current="page">주휴수당 계산기</li></ol></nav>
 <div class="card">
 <label for="wage">시급</label>
-<input id="wage" type="text" inputmode="numeric" value="10,320">
+<input id="wage" type="text" inputmode="numeric" value="10,700">
 <div class="quick">
 <button type="button" data-wage="10320">2026 최저임금 10,320원</button>
 <button type="button" data-wage="10700">2027 최저임금 10,700원</button>
 </div>
-<p class="hint">2026년 최저임금은 시간급 10,320원(고용노동부 고시), 2027년은 10,700원으로 2027년 1월 1일부터 적용됩니다. 실제 받는 시급을 입력하세요.</p>
+<p class="hint">2027년 최저임금은 시간급 10,700원으로 2027년 1월 1일부터 적용 중입니다. 2026년은 10,320원이었습니다. 실제 받는 시급을 입력하세요.</p>
 
 <div class="field-row">
 <label for="dailyHours">하루 근무시간</label>
@@ -443,10 +443,10 @@ function calc(){
 
   // 최저임금 미달 경고
   const ww = document.getElementById('wageWarn');
-  const minNow = wage < MIN_WAGE[2026];
+  const minNow = wage < MIN_WAGE[2027];
   if(minNow){
     ww.style.display = '';
-    ww.innerHTML = '<b>입력한 시급이 2026년 최저임금(10,320원)보다 낮습니다.</b> 2026년 최저임금 미만의 시급은 최저임금법 위반 소지가 있습니다. 2027년부터는 10,700원이 적용됩니다.';
+    ww.innerHTML = '<b>입력한 시급이 2027년 최저임금(10,700원)보다 낮습니다.</b> 최저임금 미만의 시급은 최저임금법 위반 소지가 있습니다.';
   } else {
     ww.style.display = 'none';
   }
